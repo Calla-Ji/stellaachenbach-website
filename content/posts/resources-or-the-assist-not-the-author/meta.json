@@ -1,0 +1,54 @@
+{
+  "id": "htqbyDCiDG7uuB3b6OFI",
+  "title": "Resources | The Assist, Not the Author",
+  "subtitle": "Running Local AI as a Design Sparring Partner",
+  "slug": "resources-or-the-assist-not-the-author",
+  "publishedAt": "1790690400451",
+  "updatedAt": "1790514954171",
+  "imageUrl": "https://storage.googleapis.com/papyrus_images/092847db7ff524487e43476ac895428de88be4dd2839ffb6e27396f95bf080f0.jpg",
+  "categories": [
+    "branding",
+    "brand",
+    "identity",
+    "design",
+    "ai",
+    "agents",
+    "agentic",
+    "omlx",
+    "open",
+    "source",
+    "qwen"
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/092847db7ff524487e43476ac895428de88be4dd2839ffb6e27396f95bf080f0.jpg",
+      "file": "092847db7ff524487e43476ac895428de88be4dd2839ffb6e27396f95bf080f0.jpg",
+      "bytes": 245328
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/bcf1c513573db3ec13899faafb63e3bda0f3a0be78963672665d499a6cdfad4b.jpg",
+      "file": "bcf1c513573db3ec13899faafb63e3bda0f3a0be78963672665d499a6cdfad4b.jpg",
+      "bytes": 58102
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/2f37b981855e77589575b04b2781437f38519e13397d0e5bf27b13bd96b5d1d8.png",
+      "file": "2f37b981855e77589575b04b2781437f38519e13397d0e5bf27b13bd96b5d1d8.png",
+      "bytes": 213051
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/bcb5e816f1a11438dae225925907f54d76ae43da321071dfeea449f4cd2e4780.png",
+      "file": "bcb5e816f1a11438dae225925907f54d76ae43da321071dfeea449f4cd2e4780.png",
+      "bytes": 1203672
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/a1cbd5afcf0d3c6fbd19c3d220710bf4e8907d33c362f5920f3db09cda9863c4.png",
+      "file": "a1cbd5afcf0d3c6fbd19c3d220710bf4e8907d33c362f5920f3db09cda9863c4.png",
+      "bytes": 649325
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/f5615dc3054ba9c786ef56a76a1a1fe03760bcd1401d7a79abd34bbd9ecf524a.png",
+      "file": "f5615dc3054ba9c786ef56a76a1a1fe03760bcd1401d7a79abd34bbd9ecf524a.png",
+      "bytes": 99355
+    }
+  ]
+}

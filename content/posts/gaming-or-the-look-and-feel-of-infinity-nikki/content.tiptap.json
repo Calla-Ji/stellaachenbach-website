@@ -1,0 +1,1362 @@
+{
+  "type": "doc",
+  "content": [
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "At this point, I have played Infinity Nikki for over 250 hours of my lifetime. Some of you may ask why I am spending all that time on something like an RPG computer game. The truth is, I needed an escape. I felt burnt out, and no other recharging strategy had worked. For me, gaming is the secret weapon that always gets the job done. With that in mind, I was about to just play "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/Cyberpunk_2077",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Cyberpunk 2077"
+        },
+        {
+          "type": "text",
+          "text": ", but then I discovered "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://infinitynikki.infoldgames.com/en/home",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Infinity Nikki"
+        },
+        {
+          "type": "text",
+          "text": ". "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "It was free, and for a change, it looked wholesome rather than bloody. In retrospect, it was exactly what I needed to keep my drained battery from complete depletion. Fair warning: I am definitely lightly obsessed with the astounding, glimmering beauty this immersive game rolls out on my screen. The world building, the continuously evolving narrative, and, of course, the incredible outfits. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Last year,  as I began my journey in Infinity Nikki, I "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://paragraph.com/@stellaachenbach/gaming-or-what-is-infinity-nikki",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "published a general onboarding guide"
+        },
+        {
+          "type": "text",
+          "text": " to the game that provides an overview of how it works and how to play. For a long time now, I have been planning this second article, but I have wondered about the right angle. Finally, I decided it should be about the game's incredible look and feel and how it actually impacts my real-life hustle. Enjoy!"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/b999ffcf85ed559dd51cbb7e2fc92525b27e730d2e371adcb27c57237d20f18a.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAASCAIAAAC1qksFAAAACXBIWXMAAAsTAAALEwEAmpwYAAAG1klEQVR4nB2SbVTS9wLHf286t7OdVSu1sl3bvLd0163Wbg93rW65u5y6Njt10z3orettnXROj9lQywcQBZ8QQcDwb2JiQwm0/hKJCCJCIChPIhgqGKCgoG4iohh6j735ns+r7+fF9wtupqVHfngo+N2Qowd25qZ8Q8KSuJ1C2aSrXaZCNzXSOBxYIuMpFF1icY9SyddqB4wmm2d9cWNDyuzkt7JnV9ZtqwHr8mvbakDhWuW9WuJMLnAnFvlTf/Atv/PNC+C/19J3A7AdgH8cDi36IQ7CksW6KY1tkasapfEF4hHDoOElX6bo0+nEo0apwSg2Gi1/rM7YXaPCASb+fl/9A6dr0b2x4fYHJj3rMueyxL6kcSxrnV6lwyud9oBj74WHALADgLNRB0uSE1qQlQMKfZ9SK560PRrScDV6oXJIIlHIunpsZot9Znb0hdoiVBhFMuvYmEGpZiLRLSk3Zp0u7+bmxO/+kQWf1r1imPfp530694rO7QMfh4XvAWAnAF989H7xrWRUQQlTIFFPOXpNZopA8EAgahsY6BXL2jBEWRffIpdzCis7cspMLNgqEDv0YwpOd8aOg5zyWu/mpsmzPrbkH1vyT7yB8TcAvo5L2AFAEADnPgwjlRUwJGqWXDNotnXq9S0KJXN4mK3W9Y7oZSKpmMXl4esfZ+Z1o8tVFNpES6eK/FDZ1VWVk8epglyLHvva1hjW5dd272urZyttvgAIe9MeDMCXR/7CbqLMbmwM2BYgQV+rQtlhHIdNk1zjhNBkfq43DQqkz/KwMlz5DJctLEMpakmzndx+PK65GOUcmVzZ3HSuBZyrgbm1wMxKwLkScKwEtgSJ8Re3A7B7G7jw6eE+uMPs8VNEg7hn3fW8XuawRjRukZunHqlG0ZQmSjaCmV3IuJ4kRuUOEXB3Pz8z0sQQYSpaLl0S4ajWuXmnd23Bv+FaC8z6Am5fYM63ZQLnjp/YCUDwn7Z9dTxSyIWVNlcVp7uC203lix4KBx6LpLDWIJx2MVlPiiOOlFz84d758xw08pVEwSNDqsZWVh6qLCaWWYC12OyulS2BczUw7V13+wJWz+uppXVwOuLQLgBC3nk7/tTf6I33nw8ZGnr6SFwegy9m90vbBgbJfDGZ1/t9bi7m6Anmz/kMFJaPQRqoZGsnU0WkCAjNEJY62COf967N+7fOOrMSkNoWlDa3btajn/WAiLfAnrfAvj27vj39UQOJwOqX0/niNr6oW6rkKnWZNHpqDelqXvGtqlqoiiBAk0hpiM47mYN5Wbr6WtavRaY22GGbc9pd8/Oeef+G07tuci/3jVmVVpdxzmN0LYPwd0DIjm3v7Qu6cu4YnUbjvNC08yVwv1Jlnm4UDWZCrQkFJamVxFI2lymUNTU0M1k8LsSEi3OfliLo90p5pSR5C9tqmnJ7/fNe//SCVzlhlY5b5eNW1YR9wuUF4fve3Rv89vsHQxNjTkHQA/iF9qlU1fVCg/kNzmPAhY9Yt2qoFS10AsyFu6UNGCKric3BEdiYYkYpgksm9Dc/6SLQ9Lx+s2XateQTD+s5Sp1m0m6ZcRvtc1qbGxwI3v7nsP0RUREpCdF4Irmc1kZiceuYnDRCfQEFwtxD1mTlUq79xGd3SuugkWa6jEgUoPL7sQUd6LtyGlXd3ibFk+W0dkF6trYcJ9aOqq2OsRmXyuo0zy0YHC6wP3RPeGT4xyc/uZHyTU1paQW2Ek+i1j8VFlOakLFx7VGn+J+d70pMfk5sVOOrHT3wnIDzkt/zksdRVyHE5XelDZRpkVALPeREx/M+PatqaOgdUgtGxxUWh3baNeZ0gX2hQR9Ehh85fTztf1cx1bXIalIZrraGwaxNz3x24nMz+s5oUYbsNoKTfQe+clmEzlc34GVP4Pvpv8pzMgyobFFOmhxTKsNWq7J/6k440xp6iFRQ3C5Tal85FNZZxaQN7A0NCvtr2NGTx9JvJFWRoAKIjiBDCPrjImS19ErSRF1u25U4URGy7uRnHclpvTdTqV+dvRn9z1+i4+HrPxpa7xmhfEF+qhaqGCWmC2+n0ePjnv58W2axayx26bj12cgkCArdHXQgODzyg9SUSyV4IrKORKQzymiPC3/JbdobNXgtSV5Wyvk+CX/wwG+xF4crUOx/X70QEno5JjbvXzGS8qwBKJ//AC0gZAgrM6Bb/yk4HMXILRSPGMVjFolxqk4yBHbtD4r77iqioqIMj8XiKutqqqkkArMW14HFQtFfK/LzGJcvkML3dl0+w0v4uyA9sePSd5gvY1BfJGTEJpCuxcPY26LqktbsREYOApd8nZCV1tzXT+vu5Q6P9Bqmspjw/wER5TiBn5qbjQAAAABJRU5ErkJggg==",
+            "nextheight": 2160,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Setting Foot into Florawish"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Infinity Nikki carries an incredibly unique charm, and it shows as early as the animated intro plays. The fantasy outline feels rich and sparkling, and the glowing animations, supported by powerful musical segments, instantly reminded me of the finale of Sailor Moon at the end of the 1990s, when it aired on German television. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The animations keep players moving with small interim tutorial sequences. Additionally, they provide an initial idea of the overall narrative and upcoming mission, which naturally makes players like myself long for more. The environment, especially in the opening scenes, is largely fantastical, unfolding in a surrealist version of space, yet it leaves viewers with a very real sense of empowerment through the narrative."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/7f2f8ec5541d48c51d8bf7daff6e0e0d95038b5b5b3aec0bd9a7ec34fca45999.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2160,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Nikki, a slender female character with pink hair and frilly outfits, is immediately introduced as \"our\" heroine who transcends time and space, with some powerful and cute allies on her side: The Seer (image above) is a powerful and godlike mentor, while MOMO, our constant companion, is a cute little fluffy white cat with their own set of stylish coats. "
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/a03caacc520ecfbe1c26f1d3b58564b6f85a2a46f8937846ee78235ebaa05914.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2160,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Once the game starts, players are introduced to Florawish, a pastel-tinted town on the \"Miraland\" map, the game's main open-world map. The town, with its rich, blooming flora, bright blue butterflies, fluffy bumblebees, and even fluffier, free-running little dogs, immediately draws one in. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "It helps that most elements in this world are accessible to players. Insects can be captured for crafting, animals groomed for resources, and NPCs (non-playable characters) can be interacted with, or we can at least listen in on their conversations. All of these individual elements lead to a well-rounded world with its own rules and quirks."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/926e571228370788c4aafb75ce728d09013b3c51692c9a3c48090da7f7be4e2c.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2160,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Florawish is the place we all currently miss in the real world. A place that radiates harmony  and belonging. The warm color grading, calm, relaxing weather, and NPCs complete this feeling beyond player-initiated actions. The overall landscape lets you start up a hill, where the Stylist Guild is located, and work your way down to a coastline that is equally charming as the town's center. Less busy and more wholesome with its colorful variety in foliage, insects, and animals to discover. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "My favorite spot is the Swan Gazebo (image below), but Nikki's world comes in many layers, and Florawish is just the beginning of a much more fascinating and surreal universe of physical realms, dreamlike cosmic alternations, and worlds that go beyond bending a player's mind."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/117eae90741a1a4853d2cdd9e7eb1a521d7d8a5c17656e9a3f9e56578145a43e.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2160,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "A Deeper Leap"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "As mentioned, Florawish represents just a very small portion of the game. Since Miraland is an open-world map, each new release keeps expanding it, opening up new regions and stories to players. As stories and environments unfold, so do Nikki's range of outfits, abilities, and world knowledge. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Aside from the open-world map, there are also special realms and parallel worlds that are not open-world but equally fascinating to explore. Let's begin with the locations the main map offers before leaping even deeper into alternate universes, knowing that the order is not the same for every player:"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "MIRALAND"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Miraland is an ever-expanding open-world map, tinted mostly in pastel hues, where blooming fields, quiet villages, and ruins all share the same soft, breathable light. Its landscapes are dense with detail but never visually harsh, so even busy scenes don’t feel overwhelming. But don't be fooled: Miraland features distinct climate zones, diverse civilizations, and a healthy mix of reality and fantasy environments. Boring isn't vocab that will ever come up while players explore, float, glide, or just spend a day wandering."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/63013ed7ace47dbc412ed2cf1402febf4b17033e8d1549504434b72615323f47.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1080,
+            "nextwidth": 2160
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "SEA OF STARS"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The Sea of Stars feels like drifting through a dream, with pink and purple hues and an endless space atmosphere. The currents at the coastline glow in the rhythm of the waves, and the night sky never ceases to amaze with a golden rain of falling stars. While the background of this world seems to stand still amid the endless meaning of the cosmos, many daily activities await, and sometimes even a deeper conversation with The Seer, Nikki's guiding force."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/332f0f8747c5f23f812194518c5f26e93993295a44e05373a9a1eaa28c5e620f.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1080,
+            "nextwidth": 2160
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "FIREWORK ISLES"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Firework Isles is a chain of celebratory islands lit by sizzling fireworks and floating hot air balloons. The architecture, water, and sky all conspire to frame bursts of color and light in a  sheer endless firework season. The whole map has a playful, fun charm, evoking a circus-like atmosphere. The landscape itself is diverse, especially because the island has a second layer to it, made up just of floating hot air balloons and a balloon castle. "
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/ff5e018bd95fee0799e9ef6b0db909f47099fdd81eef42633207872787e548c0.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1080,
+            "nextwidth": 2160
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "SERENITY ISLAND"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Serenity Island is Infinity Nikki at its most meditative: soft rainbow sands, still water, and gentle vegetation arranged like a spa for your nervous system. Colors stay close to nature, yet are applied in new ways. The three little islands feature a rainbow beach, many pastel-colored bubbles (some of which can be used to take a sightseeing trip), and rock trees partially made of pink crystals. A neat side feature is a cave with a runway where players can stage professional photo shoots for their outfits."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/17e0db3cd50f66dee8f7611699ca8def67537352f4f66c8082c573ae6b69ada0.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1080,
+            "nextwidth": 2160
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "WANXIANG REALM"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Wanxiang Realm feels like stepping into an alternative reality. While it reminds one of an ancient Chinese village where red packets are an everyday occurrence, the richness of the Cai Ye Market area can’t be denied. At the same time, the outskirts are surprising, with surreal color grading and world elements that defy logic, including floating rock islands, white, snow-shimmering flower fields, and humongous purple trees."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/7931682ede9dfc4d5b572afba2fc0109bf76b45eb7e4c88d52dad29ce4dc09c5.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1080,
+            "nextwidth": 2160
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "DANQING ISLAND & REALM"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Danqing Island and its associated realm exist in an alternative Miraland reality in which everything is made of living ink. The landscape and traditional Chinese village are layered in mist and mystique. At the center of it is the Loong Pagoda and a peak carrying the same name, opposite the island, which is beautiful to explore."
+        },
+        {
+          "type": "hardBreak"
+        },
+        {
+          "type": "text",
+          "text": "Colors lean into carefully tuned palettes of warm naturals, deep river greens, crimson red accents and soft paper whites to take Nikki’s brushstrokes with ease."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/24fdfd1178aa6b91b47641b823c4076ff1ffe408d1e97aa22f0ac465b90fcbba.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAQCAIAAAD4YuoOAAAACXBIWXMAAAsTAAALEwEAmpwYAAAFg0lEQVR4nG2Ta0xTBxiGzx8XTdyMYtgPb5sMAZ06h6iZiuIUZ1zwAnQYcUTdMmHoFrN4IUaMQxTYBB0bIgoIaKVQyqWUS0eBrgWktvZyzuntnNKentMbp6c3WkqLO0uZJsbty/v7e/K93/sC5xmJRWcPFeYe/LUgp640t/rnkz1NFX9P2oNWbNZhC1mIsM1CU6QfQ9xaVQCFZjHtjFHnN2o9COjVqzwI6NKqKK2S0iq9evC/AgpzjwzzmF2Py3lPywfb7nAbi573N4ZtliCOUYjMb4FcRiks7AoQphmTXiL+s4HDfCbgWWViDwK6tQoPAoYnoDmBPr3qfwDVxXmDnCrp0GNhe4VCUCvi3VeLOUEco13kxdwzqUmxCVFAypoP6IBP/lySkff17ozdG7MZjbV3aJuJ0iqdagW7W9zMHWPxJJhS7kehucveADT9dqG7/pqYWyHm/iLsKO16dBkafjpni13AYT+quFV97UpvQy0d8NYyGxMzDuZ8tfNo2qf7878VCXpfmvVOjTLlxKVViZ+tSdrWy2LOEshbXgENt89zG4vH+uukf7Gfizji3hpUygvb8CBuor1OOuCjp/20m6Qd1hY2c0V21r7ML9KSVyYxDsw7kXP2xnW3WtZUeef+jYtPyi5phH0Bg9qtVc7plV1AdVFebXlBJ6tGyGeJB1iwvB+DRV4UDlpNQdwUIIzhSYL2knTATbsdebdubj20b3vWoY05x1ef/gZIy/yprIz22mmXnSbtAaPOrVX6UdiPwlMo/ArAqinuZNX0dTSMD3eODbaOC9kYLPZoQQ8CBnFjyI4rhWLOvYdNN0s0Q3y3GWGc+25Z9rHYM7nxmelRW9bFHdheV10aMukpROUxwF4UdkAK7IWEkI9Tc6cAnczfu1pqe9h1HcyqDmYVr6XaoBRPR0Kp9CDgDG44k3FyKRCZymtF9GzgXEnZkszjcVmMd1YtWBjzXvzepHWfx/E7G6ZQtRuBXQiYnnb89Mnzt6raWPVPwmYd0M36o535B7elpofzgMd+MNTXTOhkYRvuNWi8etUUCjPvVlSWXL1+4bJKJJwiJvbk5a/NORW785Po+MUxyWtj04/OX/3uzi+TzDKxWw+5EWjvjv1p+1LKymta6x9HAKOC1oHOhqFepniAIxnhSSUDtgkobCOCuMlr0HgQMIQjtNMeebjXWc9kLjrK2HSMEZ0QvTg2aumGZatTtwHLgYzsVJda7p6rG6VRUOoXJChxz8UJEPY/7Wbd7+toEPSxRoS88RE+gYKzk5YZOx60Yj6ThlLLnWqZxwDTDjyvqHhl1omPc04vWf8hsBQAFgHzVs5bELPwdmnBLGGYtRloh5l2WkK44d/tkR+MDzaPDDDHh9vlUgGkGNXrpCShD9vwkD2iIG6cMmo8iJKEpC8thqy8U/M3JazLTI/ZnwJERwBANBC7Zfkov50m7VvXxx1O3ZG49qPCH/NpykpCsghAIagR99aOCloQ9YjdorHbUS+JB63moNUcskQUJFAvCpOQdBoFqypvRm1Y8f7mNfGM7PUHdiUkb1iRmryZcdiJQDTlAF7PkdQ99LTLDsu8KAwIWVcFnLt8zj0EGrJgSqdzwkfiM7gpZMFey+jHEA8CUmqZT6961se6dOPKrvwfojKzgLR04HDm99cLZ3BjyIIZ5CKFiDvEadSJBqYMcCS1Bg3Q8zCX31oyPszWq/ikReGm9FNO7C1AgDD6MJ0HAUlI6kehkElnVo63tTUXlBbzuJxpDI1YajHTrkmaImnSNm3URVqGRmoBtN1mdFaflQjqEGU3ZZEG/dg0ZX4TELSaAoQhQKA+UyRUJCQl5GNOSOrXK8MmXRhHfUa9Z0LnMegoFHYhaieidkAvHKDUrooE6R/wQTebHMjqWwAAAABJRU5ErkJggg==",
+            "nextheight": 1080,
+            "nextwidth": 2160
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "In a nutshell, Nikki's world is not only quite literally infinite but also features multiple realms and even alternate universes that have yet to fail to amaze and inspire me. Every location has its own rules and a specifically tailored narrative players can follow. But what would be world-crafting in a dress-up game without a befitting wardrobe?"
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Nikki's Never-Ending Wardrobe"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "As players start their journey through the lighthearted town, they will keep seeing Nikki from behind as the game plays from a third-person perspective. The wide-angle perspective helps complete the game's tone, with Nikki and her wardrobe remaining the center of attention amid a fantastically evolving landscape. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The first looks players can fit on Nikki's slender, almost androgynous figure are quite cute and grounded, with little extras that make them stand out in a quiet yet charming way. Furthermore, the wardrobe provides not only combinable clothing pieces but also accessories, makeup, and an additional extension called \"Eurekas\" to complete outfits. The different makeup variations collected throughout the game help make Nikki's large, clear eyes and tiny nose stand out even more. Accessories help with \"Styling Duels\" and, of course, to round off looks in a balanced manner."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Nonetheless, Nikki's fashion pieces are not just about the looks. Let me show you how the wardrobe works and the different functions it contains in the following video demo:"
+        }
+      ]
+    },
+    {
+      "type": "youtube",
+      "attrs": {
+        "videoId": "k7cyiL9BQIo",
+        "alt": null,
+        "title": null,
+        "blurDataURL": null,
+        "float": "none"
+      }
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The beauty of Nikki's wardrobe aside, and as mentioned in the video above, every piece has a score. To raise that score, players have to take part in \"Styling Duels\" and \"Mira Styling Contests.\" I put together a little cheat sheet to explain how scoring in Infinity Nikki works:"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/87a3b635eb098c51cc0a5b28eea72a37a9a9ee42b86e373be2a89b9dc8973a7b.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1080,
+            "nextwidth": 2160
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Scoring comes in three categories of \"Average,\" \"Good,\" or \"Perfect.\" Depending on which one is achieved, players receive more or less rewards in the form of Diamonds, Bling, Threads of Purity, and sometimes even Shiny Bubbles or Outfit Sketches. These rewards can be reinvested into further upgrades, which in the game are called \"Glow Ups\" and \"Eureka\" upgrades. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Probably the feature in the wardrobe I enjoy most is the custom dyeing option, especially when an outfit set is complete. With that function available, players can dye their favorite outfit pieces in their favorite color shades and reinvent original sets to something entirely new:"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/a8c9440404f5288969b525dbf8bbd8ff20922f5c1ebbab9af4332f173b9e4f7b.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1080,
+            "nextwidth": 2160
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "To be honest, sometimes I just log into the game to compose some new outfits and dye them the way I see fit. It is such a small thing to do, but it can make a huge difference and really bring an outfit together, as you can see in the screenshot above and"
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://youtube.com/shorts/4dgmg98_FCY?si=siD8vvX_WGYAJ4r6",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": " this little shorts video"
+        },
+        {
+          "type": "text",
+          "text": ". "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://youtube.com/shorts/EAxVc7bHyk0?si=9OubLCM1KmZGFpQs",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Here"
+        },
+        {
+          "type": "text",
+          "text": " are some of my favorite outfits I have composed from the more than 1,000 pieces I now own, which make me feel happy and satisfied every time I outfit Nikki with them for another adventure."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Needless to say, with a game like Infinity Nikki, officially declared a dress-up RPG, the wardrobe is at its center. But the way the developers made it work, compared to other dress-up games on the market, feels like a huge step forward, especially from a digital fashion designer's perspective."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Capturing Memories"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Almost as important as the wardrobe is being able to carry its memories with us as players and show them off to friends or on socials (kind of what I am doing here). "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "With that comes one of the most endearing and intimate tools in this game: the built-in photo studio. It comes with several other features besides \"just\" taking a picture or filming a short video. The photo studio includes different lighting modes, a collectible, expanding pose gallery, and, to round it off, a picture album. The automated scrapbook is a sub-section of the album and definitely my favorite part. In there, the game compiles key moments into a little photo story, creating memories that are not easily forgotten. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Here is how to make the best use of MOMO's little pocket camera, aka the photo studio:"
+        }
+      ]
+    },
+    {
+      "type": "youtube",
+      "attrs": {
+        "videoId": "0NjdyxhO-jo",
+        "alt": null,
+        "title": null,
+        "blurDataURL": null,
+        "float": "none"
+      }
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The truth is, while it might seem childish or trivial, framing shots in the game actually does train the eye. For me, this becomes applicable in the graphic design and layouting I do (e.g., ALANAmagazine), as much as for the render shots I create for ALANA and other 3D projects in Blender. Especially when I am tired and need new ideas, Infinity Nikki has often inspired me for work I had to get to the next day."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "From Escape to Engine"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "As some of you know, my work requires a lot of self-drive. It demands that I build my own routine and stick to it with discipline. While it provides me with some flexibility, the underlying sentiment is constant doubt. Was it enough to work 50 hours this week? Can I be more efficient? Do I need to charge more or less? Is what I do relevant? Should I even have a weekend? The imposter syndrome isn't something novel that just popped up in 2016 on socials; it is what freelancers have been dealing with forever. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "That said, here is how Infinity Nikki plays into all of that:"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "My routine doesn't allow playtime until I finish my work for the day; if I don't finish, there is no playtime. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Exceptions are usually weekend days unless I have urgent work that needs to be finalized first."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Once I enter the game, I first focus on the staples to bump up my stats and gain some in-game currencies that allow me to play for new outfits or Glow Up the ones I already own. These things follow a light routine and can be accomplished in under half an hour."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Only then do I start engaging with the game narrative. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "I never overplay. When I feel tired, I log off. When it starts to feel exhausting, I am already in bed, not running around Miraland anymore. I believe this is an important difference between entertainment and addiction, especially since Infinity Nikki features a system that allows users to gamble for in-game items."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "While 250 hours of gameplay may sound like a lot, in fact, since I started playing the game at the end of last year, a total of 5,040 hours have passed. This means I spent a fraction, actually less than 5%, of my total available time gaming. Others may use it to read romantic novels or host elaborate cooking sessions. For me, gaming gives me a surge of energy, and honestly, most of my best ideas pop up either during or after gaming. You could say gaming is the secret productivity engine that keeps me powered while also permitting my brain some rest. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "There is a thin line between reset and avoidance, and while I framed it as an escape at the beginning of this article, in fact, for me, gaming is a reset mechanism. The sounds, structures, even the routines, and of course the low-key narrative in Infinity Nikki soothe me. Infinity Nikki sets that calming tone right from the get-go. It puts a cozy blanket around the player and says: "
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Welcome to a piece of the world that is still intact, enjoy your stay, and know you can solve problems if you set your mind to them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Gaming, especially Infinity Nikki, motivates me to pursue the missions I have in my real life. It is the one thing, aside from my dogs, that lets me walk through the next week with ease and excitement, even though the world around us is slowly eroding at its core. In my opinion, this is the type of energy we need to preserve because it drives innovation and new foundations we can build upon again once the old systems are out the window. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            },
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "So, what activates your reset button?"
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Support Me"
+        },
+        {
+          "type": "emoji",
+          "attrs": {
+            "name": "pink_heart"
+          },
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If you enjoy my writing, please consider supporting me. There are several ways of doing so, and not all of them cost money:"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "start": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Subscribe to "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://paragraph.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "this blog"
+                },
+                {
+                  "type": "text",
+                  "text": ". Share it with your friends."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Follow me on "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.youtube.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "YouTube"
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": ","
+                },
+                {
+                  "type": "text",
+                  "text": " and/or "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.tiktok.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "TikTok"
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Buy me a "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://ko-fi.com/stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Ko-fi"
+                },
+                {
+                  "type": "text",
+                  "text": " so I can keep my energies high."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "gQ86GN0G2wXLPtlN5126",
+  "title": "Resources | UE5 Course by Bad Decisions Studio",
+  "subtitle": "Cinematics are 🔥 in Unreal Engine 5",
+  "slug": "resources-or-ue5-course-by-bad-decisions-studio-1",
+  "publishedAt": "1736192419537",
+  "updatedAt": "1755784525687",
+  "imageUrl": "https://storage.googleapis.com/papyrus_images/3a37e06b6a4ec05b11e9c9e6d433a582.jpg",
+  "categories": [
+    "ue5",
+    "unrealengine",
+    "gameengine",
+    "gaming",
+    "tombraider",
+    "laracroft",
+    "gamedesign",
+    "gamedev"
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/3a37e06b6a4ec05b11e9c9e6d433a582.jpg",
+      "file": "3a37e06b6a4ec05b11e9c9e6d433a582.jpg",
+      "bytes": 589290
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/c4521c851176abd4dc71ecf0c86cd233.jpg",
+      "file": "c4521c851176abd4dc71ecf0c86cd233.jpg",
+      "bytes": 100829
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/9d400fb52e01902d391050c8efdad5bf.png",
+      "file": "9d400fb52e01902d391050c8efdad5bf.png",
+      "bytes": 2474491
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/94442ffc36d0af6bb3d39e37c80e6b95.jpg",
+      "file": "94442ffc36d0af6bb3d39e37c80e6b95.jpg",
+      "bytes": 32459
+    }
+  ]
+}

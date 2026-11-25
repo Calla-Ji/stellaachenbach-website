@@ -1,0 +1,2054 @@
+{
+  "type": "doc",
+  "content": [
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Creating is fun. Maybe this is why to the general public it often doesn't look like work. But behind the scenes creating is personal and requires a lot of experimentation, energy and knowledge. These two points are also why a lot of people who used to be bystanders or observers think they can easily replace creatives with AI and on the other side creators think that AI can shoulder a lot of that energy loss for them. The truth is simple and yet complex, neither of them are really getting it right."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/bcf1c513573db3ec13899faafb63e3bda0f3a0be78963672665d499a6cdfad4b.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAALCAIAAACRcxhWAAAACXBIWXMAAAsTAAALEwEAmpwYAAACjUlEQVR4nK1Tz2sTQRR+0ItFsAfBgzfBH9j6Byi0BxXao3go4k0QBQtCpFFBkYI9FEwJWzZIShtTrbqaJggibaS0iHgo9BAPaw9iY5tudrPZX9nd7GYyk+3IbmKNtdCLHx+PYd689+3O+wYopYQQjDFCyPM8QghCiARwHAdj3Mx6nkf3Aw5AKW0/DJTSbDYbiUSi0WgsFkskEuPj4/F4PBaLjYyMsCybTCZZluV5XhAE27b3bN3syDDM4OBgOBweGhoKhUKFQqElkMvlEolnMzMz8fgkx3HTU1Ozs7OLi4sL8wvpdHoulVpeWppLpT5ms4aut/p527tIt6llWqIg5tfzhY0NSRTrqN4S2Kb+zWBcr+NaMxJC6H8CUErtClIFWy+7muToZbcSLNSiqRRtUyy54s+aUqzJQsAiUkWkSqJolUpVWfZZkqtW0XG2HFdwXcGtbJVMQbYEmbi1lsDDy+8A7gDcAxgGuBvE4WDnUQg6pwHifzMKAHAL4CbAdYAbANf6geEgw0HmFby4CoevQNclgC9jz1sCT+8vDxyZOH8o2tcR6e2IXDzI9HexA10T5zonmZN9Hy7A3HHIdAc8A+lu4E4fOHqWgZ4ncGwUTozBqdEwvM3Aew4yb+D1Yxh4AL23oYd/Od8SqJhGWZU0XRZLhbImtZtMN60fm1u6abVfKyFkdXWF579+43P59e+U0vzm+qeVz2sba2bVFCRR0hTLrf6ZgW+Khj9n4pu+OXD/AWBMgpSfo15jhwRjWZYVRW2SUmpWzKJQ1DXdN0yj0cB+q+aH+gKGYaiqatu2oihGAF3Tm5uu42iqihDa1y0IIV33qwzDUALUg6rffxCo7cT2xZ5veCe16+S/Jb8AyShc0t2vx88AAAAASUVORK5CYII=",
+            "nextheight": 608,
+            "nextwidth": 1800
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://manychat.com/report/#intro",
+                    "target": "_blank",
+                    "rel": "noopener noreferrer nofollow ugc",
+                    "class": "dont-break-out"
+                  }
+                }
+              ],
+              "text": "@manychat algorithm fatigue - 2026 Creator Report"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "While it is fantastic that designers get access to novel, powerful tools, it also risks automating away that messy, vital iteration phase. In my opinion, that feels backward rather than future-driven. If a machine hands you a polished answer at the first click, you lose the friction where real conviction forms. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I am writing about this now since I recently read an article by fellow designer "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://buzzusborne.com/about/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Buzz Osborne"
+        },
+        {
+          "type": "text",
+          "text": " called "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://buzzusborne.com/writing/ai-operating-principles/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            },
+            {
+              "type": "underline"
+            }
+          ],
+          "text": "AI Operating Principles"
+        },
+        {
+          "type": "text",
+          "text": " that articulates this tension very clearly: "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "the why matters more than the how"
+        },
+        {
+          "type": "text",
+          "text": ", and "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "AI should act as an amplifier, not the missing ingredient."
+        },
+        {
+          "type": "text",
+          "text": " "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "At the same time, I read a "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai#/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "McKinsey & Company"
+        },
+        {
+          "type": "text",
+          "text": " report to get a wider view outside my creator bubble on predictions, actual adoption, and feelings around AI from a bird's-eye perspective. One of their findings from a more corporate level was this one:"
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "“A striking finding [...] is the gap between individual gains and enterprise impact. At the individual level, AI is clearly a boon… Yet, only 37 percent of organizations report any positive EBIT contribution, essentially flat compared with last year.”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Both represent, to me, a timely reminder that makes it worth taking a deeper, resource-driven dive into that whole topic. Especially considering that most big AI tech companies this year are looking to do a so-called "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/Initial_public_offering",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "IPO, or Initial Public Offering,"
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": " "
+        },
+        {
+          "type": "text",
+          "text": "on the stock exchange. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "So let's dive deeper to understand this problem from a human perspective, considering at least more than one angle along the way."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The Context - Escaping the \"Slop\" Binary"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Right now, most creators I speak to are somewhere on one end or the other of that spectrum. Either they refuse AI entirely, or they adopt it in everything they do. Rarely do I speak with people outside The ALANA Project who find themselves where I have been at home since the beginning of all of this: "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "the messy, uncomfortable grey zone"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I dwell here for a reason. I refuse to just agree or deny because none of this should be seen as binary. I think sometime over a decade ago we started to believe as a society that there is only "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "for"
+        },
+        {
+          "type": "text",
+          "text": " or "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "against"
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "black"
+        },
+        {
+          "type": "text",
+          "text": " or "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "white,"
+        },
+        {
+          "type": "text",
+          "text": " while in truth there are millions of grey shades in between. It is not that different when it comes to the complete story of AI. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "From McKinsey's broader view, AI adoption is a transitionary curve. Most companies that used to believe the hype over practical application are now realizing that, in fact, it needs both ends: the machine plus the human. One without the other is, in the end, rather useless:"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/2f37b981855e77589575b04b2781437f38519e13397d0e5bf27b13bd96b5d1d8.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAZCAIAAADfbbvGAAAACXBIWXMAABYlAAAWJQFJUiTwAAAFCElEQVR4nK1WX2zbRBw+3nlCvIDQ0CQmpEktPCANDSR4A6aJBwSPIBCCTduExKZtDCFNE+xlD4DE2AuaYEKiG39WNGjWqvUSnDlNvKRN3dpZ5pp68eLZiRu79uzexU5+yL4ubbMwQOJ7OJ1Od/fd7/t9v7tDABCGoeu6vudHUdT9J0Qb5gycD5uBACAIgppaM00ziiL4v4EAwDTNVCrFMEw6nU6lUhzH8Tw/NTXFcRzDMNlsluf5TCbDMMzY2Fgmk8nlclMJJicn8/k8y7Lj4+PZbHZ8fJzjuL5TxgS+7wuCMDs7K0lStVpVVVVRFFEUK5XKUgJN0yoJisWiLMuLi4uyLAuCUKlUFEWRJIkuF0VRkqQBBJZlFYvF+fn5UqnE83yhUGBZlq5Jp9O5XK5QKNQTyLIsSZKiKBjjPil66velISawbXtiYoLuxbJsNkGpVGIYplAoMAzDcVw+n+d5PggCTdM4jpNEQZLmZ2dnisViPp+PVS3kb9yo8Py0LMsbadYkMk3T8zzf94MgoC3tYIzpuOd5QRBgHIRhe7nljI7xF1NF3VgmJJ6AcZAv3RgZnZ7mrwPcE0HPc/ciTAAAhtlYEOWZstSJQt2w9xw5t/fIuT9VCwCiqAMA352/+urbn58+O+k4LV3XDcOgC9cICCF91t7gcQgCj+XKFfn2su11OqHRXNl76Jt9R89q9VaPYGSUf+vA19+O/OHYy41mDELIGgEhxHGcMAwJIbTtAcfJ7JZmr3MFic7sRKFhOgePjxw+caGmLcd1mhCcOn15+JUTn31xqUe5LhENguqBcdAThwaBMSkv3MSkHUURIW3odmr11uvvnXnj/TOyYtCLAACOfPojenLPgWPfA3QJafestB4BleMKW0ry6YvSYptgQoiy1PB9THMUE0BHVozHX/h464uflBdu9giOnvwZbXtn30fn9HrNMIyekdaTbNvOrCDfNlfYaYEriNfl21lujs0JfFGCJI44vljWzuJS45GdH255/tCcqPUIjp/69cEdh4+d/Kk3sslFAKDdagqiGrs2wH4Q19EdP+5EUTvqdOghkpUdZakx9PLxp3edoAS+HwDAa+9+hdBLu978khJsqgN6m9Y0C8eSxCeNohBjTLNC+nMO18pLCO1CaPdEWgAAx3EB4IFnDiL0GNq+f0AE9LCx5+5WQ5zfQcA4dl6aqyC0HaHtlybmoIt/GDkPAA/vPIrQE2hoPwAxzYZlWfQ0VKJoRlBcb7VHEN2X4MrVCkI7EHr2l9+vmYaWzrBk1Xv0uWMIbUND+9vEq9W0er3u+/56DjwvIP8CQbAKAJlcFaEhhIYvTZRXg5U5QQSAh+IItqDhDwZL1CvdvkqOEvQ6iU0pwTBCT11MlQAA4/ZdibZSgqQONiQ5qSbs+77rulEUua7reV6323Ucx/fjd9S2bRqBbdvQ7d7x8eWpmd/Gedu5Q+0A0C0vLF0YzQpSLdlw82VHN202m5qmeZ6n6zq9XDVNsyzLdV1VVU3TtCxLURTLsjzPdd2W1TRs2261WrR1HLth6itO3G+1Wq7rrhNgjIvFoiAIoiiWy2VRFKvVqiiK8/Pz1Wq1XC7ruq4lMAyjXq9rmlar1ep1PWnruq7T9lbyKKmqqmlxktcrOQxD27Yty2q1WmaCZrNpWRbtNJtNqtjfPev3x9qvQlVV+ijSa+Re9H1MBv5WBv5f1iNwElDt7v/V+U8R/AVAGFsITZdxPgAAAABJRU5ErkJggg==",
+            "nextheight": 1252,
+            "nextwidth": 1586
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "At the same time, designer Buzz Osborne frames it in his short article as follows:"
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "\"No doubt, AI is magical."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "The leverage is enormous… but spending time in this space has taught me that using more AI doesn’t automatically produce better design. Instead, AI is most powerful when designers treat it as a tool to bend to their will [...].\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "He also states what most of us creators probably are thinking right after reading the first quote:"
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "\"But that balance is hard to strike, especially when we’re being asked to move at lightspeed.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "It also relates directly to creator realities right now, which many feel are tiring and almost like losing their identity, as stated by fellow designer "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.linkedin.com/in/alyona-briukhanova/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Alyona Briukhanova"
+        },
+        {
+          "type": "text",
+          "text": " in a "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://lnkd.in/p/dhXWzXFB",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "LinkedIn post"
+        },
+        {
+          "type": "text",
+          "text": " I came across today while writing this article:"
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "\"And then came AI."
+            },
+            {
+              "type": "hardBreak"
+            },
+            {
+              "type": "hardBreak",
+              "marks": [
+                {
+                  "type": "italic"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "Another reason to question whether the skills I had spent years building would still matter. Another feeling that perhaps the industry would move faster than I could, and that there would always be a new technology making what I do faster, cheaper or easier."
+            },
+            {
+              "type": "hardBreak",
+              "marks": [
+                {
+                  "type": "italic"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "Rebuilding your confidence is probably one of the hardest things to do as a creative.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "All of these claims and thoughts probably ring true to you, whether you are a designer or not. But this is where I found I needed to d"
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "isagree with Buzz' claim that the why matters more than the how."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I strongly believe both matter almost equally and contribute to finding, as he states a bit later in his principles. I feel that whether you read this and lead a company as a C-Level executive or hustle in your little at-home studio to make a living, the how matters even more than most creators and workers think right now. Let me elaborate."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The Setup - Why Local Models Change the Dynamic"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I don't want to sound like a broken audio device, but open-source matters in this conversation. I know it often doesn't sound or even feel straightforward how to engage with these alternative tools, but as Buzz mentions, AI is supposed to be a tool in a toolbox, so we should start treating it as such."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If we don't change the narratives, let's just say big tech companies have no reason to shift them for us. They scraped the internet with all of our work, be it from authors, artists, designers, and developers, and are now selling that work back to us in the form of subscriptions. What they put together here is pretty involved, but let's face it, it is also kind of ridiculous."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I guess this is also one of the main reasons in an average month 80% of my AI usage goes through local models instead of paid subscriptions. It’s offline, private, unmetered, and doesn't push me to do anything. It is my sparring partner depending on the project I am facing. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I decided to push my exact setups in the Resources section below but just to give you an idea what I use AI for:"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "research"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "sparring partner/second pair of eyes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "coding tools and websites"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "mood boards"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "social media posts (still images and video snippets)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "What I don't use AI for should be obvious: the final artwork. Anything I feel needs a soul or even reliable data, like a brand identity, is not for AI to sit and dwell on. Design is about iteration, yes, but it is also about sitting with uncomfortable and hard questions until you find "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "YOUR"
+        },
+        {
+          "type": "text",
+          "text": " solution to the problem. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I felt this practically screamed for walking through a specific use case. So let's get into that next."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Case Study - Re-Building a Brand Identity in Dialogue"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "When it comes to my work, I can be a bit particular. I believe most fellow designers can relate to that. It is not always about perfectionism; it is about reviewing a problem from multiple angles and sitting with it long enough that the solution you come up with makes sustainable, long-term sense. I am not someone you hire to design or create something hyped. In fact, I can't do that. Timeless design is my strength."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "That said, for my new website, which I'm planning to release next month, I needed to tackle something I wasn't really eager to touch: my personal brand identity for Stella Achenbach."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "My friends at "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "Betty + Betty "
+        },
+        {
+          "type": "text",
+          "text": "did the original branding in 2018, but since then my work has shifted about 180 degrees. I still felt connected to it, though, so I didn't want to scrap it. It's timeless and beautiful. As a result, this meant touching the bits and pieces that held the original identity together and figuring out a new design system without harming the old one. This is quite an undertaking, especially if you are doing it for yourself:"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/bcb5e816f1a11438dae225925907f54d76ae43da321071dfeea449f4cd2e4780.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAATCAIAAAB+9pigAAAACXBIWXMAABYlAAAWJQFJUiTwAAAGXklEQVR4nFVVe1BU1x2+TRTGZkJmGuWxDwzCvXt377nnep/7AsHNFMn4iNHGmFCEmUbTpnYa05lmJp1ObOqYZNQkRAhJtiirSzB0CApEssEnQhZxQZKxFDWwi/vgJQvLCvIQTufs0s70m9/cOfP743znO9/5fpcwMCzP8xaLxWg0CjyvTU9/tWhPsKvnbnvHYGfXhdq61vqGYFfPgPuG39Pju94V9PR4vr3Q4Kge/bHX77np9/T0d3gCsWbT6ZrW+gYAgI6mGV2mOns7UXiEYPhcjpcgZHU6HU3T2vT0N373OgpHlwIjKDTW39nd2+qeG/Av+YfQ5DSKzqKHjx4MBNobm1FwDI2E0f3I3IAfRWYWh8ftpcef37xFlDAAACxjYA06AkLIsizDMBRF0TStUqv3/2Yv3mh8CkVnfZ3dd1rdS/4QGptAQ+F5XwBNPZy64+0434xGwyiEOabveFE4Oj8Y+rqy6u03DnAxMAwDIWQYhgAAQG49vh+BhxCqNZrfFpeg4OjMT/eW/EM3Wy7futy26B+e7ffPeQPR2wMLgwFfh6f1bAMKjc0OBOa8gam+/nlvwHe9293kunejh2VZkiSzYtDpdARkWUk25uZuzLZa45wGg4HS69eR5DOZWQaGlWWF5yXIree49QyAegMALJRlheNE3OQFFnJ6A2AhFETZYGBFUVQUheM4g8FAkiTBMgwvKiazmed5mqZJkjRK8u6dLxbvLny1qGTTL/N/kZySqtImJD1FrEggEhKJx1esfDIpPWNdmkrz1Oo1xIoVxOOxSkgUBHHfnhIYuyIIoV6vjxGwLIT4yuKiKIqCEAqCKPCSJCosCzVr165JTUtRadXatclpmvRnMp5OSS3I3/Tyzpd273xx1/YdL2zZumv7js0Fz2VkZq3LImVZNpvNsiwzDIMJGIZhWdZisVitVrPZnJOTk5GVRRAEkfBzgvhZcpr66VTVY088QSQmrnwyCYtIXLUyKWkdSSarNClqXKvT0lanpqWo1er0takqjSAIoijyPL+sgCRJAIA1BovFIsnSjm3bTpWVP5u3MdtkAgAce/eQs/yzE6VlJz8usx8rtR8r/fjvh//21tunyirsH31i/+iTL458WPHB0fIPjhYUFOC9Yx7IsgwhxCZTFMUwjNlszo6B4/m3DhxAs0v79hS7TjjWc/CO24MiD1FkBk0v4FpAEV+o6+IVND2PJh/g78wCml1CkZmS4mJ8REmSZTnus16vJ3Q6HUVRLIvdlySJ0tN/+v1+NBIu+tWuS9VnGJp2NzbPeQOLg6FFfwgv7g3fv9XXdOrLf7e2Lw6Glu4Nz/sCC4P4vRYXFhpNJiEGjuPiTwYTkCTJcZzJZDIqCq3X/3n/H9Hk9DsH3qwuLd+cn++73oWmHuKg3Y/g6IajU339F2rr5rwB3Byfwv2JB2jofklRkdVqjZssSVL86MsKAACCIECW1Wq1L72w48a3312qq3fV1DrKy78+6fC4LrqbXO4m17WzTW3nvjnncFYdL7vZcrm98by7sbntXNPVsw0Xauu3bdnK8QKEkOdxZpdN/p8CRVEkScKjYu8+fOTRMJpZ6O/svtvagYbDj3xBNIYnD5qanuzt62hyodEJFBhB4Sgaj2IF4xFbni05RaXIstVqVRQFALBMEFcQH0fajIxfFzw3/X0n+mlwsq3D7XC2Nbr6rrRN3fZGb/vmvMHgv0LDt+42V5/5seVy93eXAp6eib7+SF//RO/dgvxNa1LTYjHCHsQ3XFYgCAIAgKIolUbz2suvoMEgCo5Fr1zrdpw+/Y/TRw6+39ve1VLl7G753umKdN0ccVZ8fvgvfz188NA/nV9ev3rtm+qalro620bbY6tWybJsillN0/T/eRBHZmZm0SuFP1xtdZ933TjfUl9ZWXroPWeFvep4uf3oh1XHy2s+tZe9d/T9dw7Wn3TU2k/UflFZU2Gv+czu/PRzW25eJklKkqQoiiiK+Meg0y0TcByHTYYwIyvzD3v3oaFxFBh65A185TgjmLJ5gcdPWJZFSRJEUZIlWZF5URAkUZRl2ajEKy8vLzc3F0IYTzIemhSFgwYAMJlMZrPZYrEAln3z9f04VmMRNDHxbuXFVMtWI8/i6SQI/H9hVBSLNSc7Oyd3wwabzfZsDDabLWfDBo7jeJ4HABgMBp1O9x8NjhVokiQKqQAAAABJRU5ErkJggg==",
+            "nextheight": 1822,
+            "nextwidth": 3012
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "As some of you know, I was diagnosed in the middle of this year with two autoimmune diseases, which have been wreaking havoc in my body over three decades. Two diagnoses are still in progress for two additional diseases of the same kind."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "So my life has been shifting from overachiever-lightningstorm-workforce to my-calendar-is-mostly-empty and when is my next doctor's appointment."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Meaning an undertaking like the aforementioned is hard to do with just two to four hours of work allowance per day and a slightly disabled mind. I needed a sparring partner. At the same time, I didn't want to feed my work or that of Betty + Betty into a centralized AI for them to crawl even more ideas."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "So I opened up my OMLX dashboard and started typing:"
+        },
+        {
+          "type": "hardBreak"
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "\"Hey, I am putting together my brand identity for Stella Achenbach. And I am struggling with some elements. Let me give you full context by providing you with the slides I have already figured out of the brand guidelines first. These are the first three I would check off unless you see something crucial there.\""
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/a1cbd5afcf0d3c6fbd19c3d220710bf4e8907d33c362f5920f3db09cda9863c4.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAASCAIAAAC1qksFAAAACXBIWXMAABYlAAAWJQFJUiTwAAAEHElEQVR4nG1VQWgbRxQV9KCLQQKTMZqAVlQy9ZqyAbNgtHFnHUkbswr2JkZjjNYYrY1HFl4ZtKbVOqA19aqgNWmkUDmhFSUlF5kQ2kMMpT4FesghaaG51JgStQfrEHQovvRaqrFXkht4DB+kmTf/vf9mPQjFIpExAAIQBiEMctzEdeEGz0cFAfF8VFFShORUdTmTWUUoRv/Th6uh0OgYy42MQAiDipJ6/vxHhKYjkTEKnp/0QBhyNwAQwDhdLn+Zz29Z1heGsW0Y2wAEfL5hAAJXroz4fMOXAGGQYcJ0ryCgvb0HpmkJAqIQxbin/0YABEQxniV6luj5/JamkSzRZXlWUVKKMi9JciIxI0kyxmlFmafg+WgoNEr3SpJ80PzeNHckSb6VvEN3DRD4fMMYp09P37Va7Xa7c3z8R6dzdnr6rt3utFrtTufvVqt9dvbP69e/HR4evXz5y9HRC1Vdphq4BI5T299vZImeTM7J8uzlDhgmjFAsGp0SBJRIzCQSMwjFRDGOUIx2IIrx0VE2FBplmDDDhKnWbvflsqMoKUmSTXMnmZxDKNYjGB+/Rs2k4LgJKj24gN8P/H4AQGB8/FokMkalpxwugaYRSZJpoSipAQ9YltM0srS0IopxUYzTKeLfB0FA09M3OW6CdkwJIAzyfDSZnJMk+fbtBUFAtJVzAgAgz09SezFexDiNcVpVNbpmMqt9xaIsz3LcBD2XYcIXJkNBQIZhRqNTn6CYYWyrqtbrAIBAIjHjOPer1bpl7dp2xXHuOc69UunzarVer39tFkv0V7NYkuVZluWot/0SSZL88OG32ezm0tJKxanl859inO4RiGLcMD6z7UqxeLdQ2DKLJcvarVa/qlbr3aP/KxRlvju1dzBeoBe/RGBZZUmSp6dv0hAMEMjyrG1XbLtSrdZtu9JsPs1kViG86gYNgIDXO+TxfNDF+cZBglvdoO24yBLd05eAxRcvfj48/On4+OTNm9/fvv3z1atfi8W7mcwKIblMZpWuul5YW1snJBeNTvWbTD3oxnPdBcaLAxJRNRqNx43G464H95vNZ7ZdISS3tra+sZEnJKfrBV0vbGzkBQENTtF53Fz4fMORyNiAyd1zzwmazWeNxneE5LzeoffikkS0puGgNQCQZbmBHBCSo96axZJtVyxrV1WXMV5gWY4mlhYs+/H/gwZhCADY/w56vUORyEc9AoYJu0O5v/+NrheoIOn0EsaLdH5UdZmuijJ/cdmQ+5peF25oGqFZU1VNUVLJ5FyPAOM0DRrPRzlugmU597VxG+8HjZgkyXRefb5hw9g+OfmrVnvkOLWDgx/29h6Uy06PQJqR6fvH85PuF8MFJXNVTibndN3QtPXN9c0PQxEIg34/0DRSqz0yjG3TtJ48edqdovS/Wq3aGjXKLr8AAAAASUVORK5CYII=",
+            "nextheight": 1736,
+            "nextwidth": 3022
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The Qwen model is not powerful enough to do the work for me, which wouldn't be any fun anyways, but it is powerful enough to be my invisible colleague. The one that challenges you, points out what you missed or didn't consider at all. A great example was this one:"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "\"Work Sans is 'safe' but 'generic.' It lacks the 'Design Alchemist' edge... It makes Stella Achenbach look like a "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            },
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "generic SaaS company"
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "italic"
+            }
+          ],
+          "text": ".\""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I was about to use "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://fonts.google.com/specimen/Work+Sans?preview.script=Latn",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Work Sans"
+        },
+        {
+          "type": "text",
+          "text": " for my digital work to keep it easy, since my print typeface requires licensing for additional usage. I wanted to avoid that, specifically for the open-source web tools I have been designing. Instead, I shifted to "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://vercel.com/font",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Geist"
+        },
+        {
+          "type": "text",
+          "text": ", which feels much closer to "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/Akzidenz-Grotesk",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Akzidenz Grotesk"
+        },
+        {
+          "type": "text",
+          "text": ", thanks to my little sparring partner."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/f5615dc3054ba9c786ef56a76a1a1fe03760bcd1401d7a79abd34bbd9ecf524a.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAASCAIAAAC1qksFAAAACXBIWXMAAAsTAAALEwEAmpwYAAADCklEQVR4nKVVXUvbYBQO3sx/4P8YDHaxm8EuRGR328V2PdRZu1aoX1itrZVZrCJ+MZxYJ2WwD4WqxU4rcdpF2hmbpH0TkjZrje0WmhFjqFmR4ajv7GrbscrCQ3jzJs95zjl5coJkuUT1UACnAO5aFKSw0vhDjT8svld2KbBogEUDGi/8M65EAJjKbwGVicsUK1OsAmIqE1dADCJ7labxQjXRSytQQOw4EsuE6EyIlnD6BPCZEA13steJVVkgl0xjSyuTfdbVeZejo9s7v+gem3A5Rq1thok+i8LEc8n0dbMuFdh9u2w3dnQ/aXF29vQ26Rymrv6nzx7cq7e0GuxG0wvr4GSf1T02oQBO4wWViV9bIOhZsxtNNn27tc1g0xudnT2WVv3y9GyWSwjYfioYTgXDIk7B0BovnB2J1deEnMYOZZJed7nXXW4WDYg49Q0nBWxfIoDKxCFgXHgWsP2Pb5ajm9vQsuUoFYCcG0j+yBAABjqNHWa5LzC6cklTmfjPr9KgwYQgyMOGxvPjrEzShSQg4M4VAUh73HB/emAwFQyXt1i90CjYNLazV3/7zuuxyaBnLZdMlzysAK5UQOMFEafqamoRBKmrqeV390po6qWAysTPjsTFkfGLapG7N2+dqz9KelJZIBUM858+uxyjj+obRZyCviy8RrWogiyXIH1+kQDmlrZ3Uy/Ov59ovJBLpi8oKY0XKgtIBFgYHl0cGX8/Pesem4hubgM/Svm2Cr5UiloU8nhn7cMZAiSwEOnzE94NyrdF+bZInx96pMJLlg4izi6zs8s8ZDQ5TN02vdGmb7fp21k0kEumSwSwpRVzs663SWdu1tn07ZZWA/T36tyCdBCpLCCTtHfuFeHdiG5u5fEhn350cxt6XybpqwKeqX7bzMDQ/HPnzMDQ6ktX0LOGLa2kguEsl5DJ/HQp7jCiAA5aXibpYkB3ykXrv6HgZokAIk6JOAUXcKDmbSodRFg0APxobAeDAxn40eIPrXrwu3ssGhCwfRYNSAcRlYn/+R8U8D+jrXye/wJxxo3onkkg6AAAAABJRU5ErkJggg==",
+            "nextheight": 1080,
+            "nextwidth": 1920
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I believe this case study clearly shows where the assist comes in and who remains the author of the final 26-page strong brand identity of Stella Achenbach, which now enables the brand to emerge to its next level."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "This type of groundwork and the knowledge of how to put it together are crucial. If that data is missing in the end, you get a non-unified system that feels rather average and doesn't truly connect to a brand at all."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "It goes without saying that there were many times I felt the Qwen model was off and suggested things solely for the sake of suggestion. This is where human authorship matters most, because we shouldn't feel intimidated by these tools. We are still who we are, and our unique way of seeing the world as creators makes all the difference in our output. Surprisingly, the one who said it best was this guy, in my opinion:"
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "“Technology alone is not enough. It’s technology married with the liberal arts, married with the humanities, that yields us the result that makes our heart sing.”"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "— "
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://en.wikipedia.org/wiki/Steve_Jobs",
+                    "target": "_blank",
+                    "rel": "noopener noreferrer nofollow ugc",
+                    "class": "dont-break-out"
+                  }
+                },
+                {
+                  "type": "bold"
+                }
+              ],
+              "text": "Steve Jobs"
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ],
+              "text": ", Co-Founder of Apple"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "This brings us back to you. If you are a designer or creator, the next section can be seen as a direct copy of your needs. If you work in an office or do a different kind of work, take what you need from that section and ignore the rest. But remember, shifting a narrative means being involved and knowing what the talk is all about."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Resources"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "This is the most fun part, where I usually give you templates or files to work with. This time, the resource section is a potpourri of things to help you build knowledge and prepare for this new era of design. First, the knowledge part, and at least a 210-degree scope, cause information bias is one of the biggest problems out there to avoid binary opinions:"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://drive.google.com/file/d/1wko_ocuBRU7Ggv3Pir10Q_WR9s9hrdqf/view?usp=sharing",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Read McKinsey's full report if you're more interested in corporate strategy. I downloaded it for you and put it on my Google Drive for you to read."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://drive.google.com/file/d/17pKLua5Ck2GVWC8uFwOBGL7eCnQyJOgo/view?usp=sharing",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Read Figma's State of the Designer 2026 report to understand how mostly digital designers feel about the current situation, including AI."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://drive.google.com/file/d/1IuedLnr0YsNWbWcdkMSPQIpKnTHJ6nQP/view?usp=sharing",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Read Figma's 2026 AI Report to understand again how mostly digitally engaged designers feel about AI and its influence on their work."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://manychat.com/report/#intro",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Scroll through ManyChat's Algorithm Fatigue - 2026 Creator Report to understand how social media creators currently view their work."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Now let's go into the practical application section and the big question: how do I get started? As with everything, I recommend gradual change. I didn't do this any differently. Back in 2023, I still had a ChatGPT account. As soon as I caught it lying to me, I was out of there. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "But finding alternative tools I felt good about and confident using took me a while. So no worries if that shift is gradual for you, too. Here is what I use and recommend frequently today, and not all of these recommendations are open-source and run locally:"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "I use "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://comfy.org/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "ComfyUI"
+                },
+                {
+                  "type": "text",
+                  "text": " locally for image and video production. I only use those images and videos for social media or as mood board images, not as a replacement for my actual design or artworks! If your computer isn't strong enough to run ComfyUI locally, Comfy Cloud is still cheaper and offers more freedom than any other service. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "I use "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://omlx.ai/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "OMLX"
+                },
+                {
+                  "type": "text",
+                  "text": " paired with two Qwen models locally on my MacBook. I use Qwen3.6-35B-A3B-4bit-DWQ (20.20 GB) to analyze documents. If I need something to review images or graphics to spot improvement ideas, as mentioned above in the case study, I use Qwen3.6-35B-A3B-oQ4-mtp (21.14 GB). Both are available for direct download from the OMLX dashboard. Copy and paste from this article, and the search window will point them out for you to download. These are my sparring partners when my brain is sadly not working as fast as before, for the moment."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "If you don't have an Apple device, I can also recommend downloading "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://ollama.com/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Ollama"
+                },
+                {
+                  "type": "text",
+                  "text": ". Again, it comes with a simple interface and lets you install any open-source model for different purposes. I use this one: qwen3.6:27b (16 GB). It covers general chat, reasoning, and code, and makes for a great sparring partner and second pair of eyes."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "I started using "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.figma.com/make/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Figma Make"
+                },
+                {
+                  "type": "text",
+                  "text": " to code my web tools, such as Creator Pricing Calculator, and it has worked really well for me. Btw. I mostly work in there with their default model and only activate Claude models for troubleshooting or very skillful tasks. Would I have used it if I didn't already have a Figma subscription? Probably not. So if you don't already have an active Figma subscription and get some AI credits along with it..."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "... I'd suggest "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://platform.claude.com/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Claude Console API Credits"
+                },
+                {
+                  "type": "text",
+                  "text": ". They are a bit cheaper than using their full platform and give you access to your computer exactly how you define it. I have been working on my new website this way, and it's been able to do some pretty advanced, detailed work for me. You can also choose between Anthropic's different models, each providing slightly different expertise or output quality. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "I still have a subscription to "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.perplexity.ai/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Perplexity AI"
+                },
+                {
+                  "type": "text",
+                  "text": ", but I'll pause it soon until I can pick up my PhD work again. Nonetheless, if you need verifiable sources and do a lot of investigative research online, I haven't come across a better option."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "And that is it."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If you think about it, I use all of the aforementioned for very specific things. That alone makes it rather a tool than anything else. This made me think of something "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/Freeman_Patterson",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Freeman Patterson"
+        },
+        {
+          "type": "text",
+          "text": " said before in the context of transitioning from analog to digital photography:"
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "“Photography is the art of observation. It has nothing to do with the machines you use. It has everything to do with the way you see.”"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "— "
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ],
+              "text": "Freeman Patterson, Photographer & Author"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "That said, remember to protect your work and don't get "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "intimidated"
+        },
+        {
+          "type": "text",
+          "text": " by these tools. We are the user base; we can demand a shift in the narrative if enough of us understand why it matters."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Equally dangerous to intimidation is"
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": " ignorance"
+        },
+        {
+          "type": "text",
+          "text": ". If you just turn a blind eye, it won't help shift the narrative either, because eventually you exit the conversation due to a lack of knowledge and understanding."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Find "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "YOUR"
+        },
+        {
+          "type": "text",
+          "text": " grey zone, the uncomfortable, messy one that makes us designers and creatives come up with our best work. That is where we should find and see ourselves, if you ask me."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Until the next one!"
+        },
+        {
+          "type": "hardBreak"
+        },
+        {
+          "type": "text",
+          "text": "Stella*"
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Support Me"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If you enjoy my writing, please consider supporting me. There are several ways of doing so, and not all of them cost money:"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "start": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Subscribe to "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://paragraph.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "font-medium underline underline-offset-[3px] decoration-[1.5px] hover:opacity-80"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    },
+                    {
+                      "type": "underline"
+                    }
+                  ],
+                  "text": "this blog"
+                },
+                {
+                  "type": "text",
+                  "text": " . Share it with your friends."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Follow me on "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.youtube.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "font-medium underline underline-offset-[3px] decoration-[1.5px] hover:opacity-80"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    },
+                    {
+                      "type": "underline"
+                    }
+                  ],
+                  "text": "YouTube"
+                },
+                {
+                  "type": "text",
+                  "text": " and/or "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.tiktok.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "font-medium underline underline-offset-[3px] decoration-[1.5px] hover:opacity-80"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    },
+                    {
+                      "type": "underline"
+                    }
+                  ],
+                  "text": "TikTok"
+                },
+                {
+                  "type": "text",
+                  "text": " ."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Buy me a "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://ko-fi.com/stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "font-medium underline underline-offset-[3px] decoration-[1.5px] hover:opacity-80"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    },
+                    {
+                      "type": "underline"
+                    }
+                  ],
+                  "text": "Ko-fi"
+                },
+                {
+                  "type": "text",
+                  "text": " so I can keep my energies high."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    }
+  ]
+}

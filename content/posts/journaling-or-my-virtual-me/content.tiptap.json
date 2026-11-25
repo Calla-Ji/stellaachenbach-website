@@ -1,0 +1,1308 @@
+{
+  "type": "doc",
+  "content": [
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I've been thinking a lot about what it means to exist digitally. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The first time that topic piqued my interest was in 2019, when I created ALANA within a digital fashion community. It didn't take long, and many designers wanted to dress her. This is when I realized a digital character can mean so much more than I originally anticipated. Eventually, ALANA became the unification symbol of a community I founded, and we continuously decentralize: The ALANA Project."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "A bit later in that journey, "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.thefabricant.com/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "The Fabricant"
+        },
+        {
+          "type": "text",
+          "text": " asked me to lead a workshop on digital character creation for their community. In that process, a new character emerged, and soon they became part of ALANA's world as well. Every character I built, whether visually or through storytelling, seemed to be 'swallowed' by ALANA's world because it felt they belonged there."
+        }
+      ]
+    },
+    {
+      "type": "youtube",
+      "attrs": {
+        "videoId": "GRaYjGVOD0k",
+        "alt": null,
+        "title": null,
+        "blurDataURL": null,
+        "float": "none"
+      }
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "The Idea of a Virtual Self"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ALANA and her world are what got me started to think about digital forms of self-expression. Of course, over time, I created my own Spatial avatar, but, in all honesty, I didn't put much thought into its styling. I won a Hugo Boss suit at one of their events, added pink hair and white glasses, and was basically done. It didn't seem important enough to spend more time on it."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/2c6b1f4ff19bcd3bdb32e25c97e434a8ecdef686e51bc3b464511be5c20ca5fa.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 970,
+            "nextwidth": 1920
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "And then something interestingly scary started to happen: "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/Deepfake",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Deepfakes"
+        },
+        {
+          "type": "text",
+          "text": "; synthetic forms of media (images, videos, or audio recordings that are generated/manipulated using artificial intelligence (AI) and deep learning to convincingly mimic real people or events). They had been around since about 2017, but with more end-user-facing AI applications emerging, they became more common. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "While the most visible portion of these results is funny meme-like videos on socials, the larger and hidden portion is used in a very scary way. According to a 2026 UNICEF, ECPAT, and INTERPOL "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.unicef.org/press-releases/deepfake-abuse-is-abuse",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "study"
+        },
+        {
+          "type": "text",
+          "text": ", at least 1.2 million children across 11 countries had their images manipulated into sexually explicit deepfakes in the past year. These are only the visible numbers for kids. Considering that the study reveals that 90% to 99% of all deepfake pornography victims are women, the numbers of this novel form of abuse and exploitation seem sheer endless. The problem is not only that they were never given the right to consent to this, but even worse, adult women reflected in there are not even the beneficiaries of the business models behind all of it!"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Roughly during that time, when all of this became a topic of public discourse, a friend sent me a list of the latest scams. Working with novel technologies naturally makes you more wary about digital security and safety. One of the scariest examples was a voice scam in which a scammer impersonated a family member (a daughter) to get the parents to pay a large sum of money. As I read more on the topic, I became crucially aware that, with all the data on the web about my face and voice, it is really easy for someone malicious to do the same to me. I didn't like it at all. Soon after, I discovered I already had an impersonator on X and also on Discord and Telegram:"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/7fd4fd27840cef285e210304f11020a91c094db27896f5b0290c50219eaa1ee1.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAASCAIAAAC1qksFAAAACXBIWXMAABYlAAAWJQFJUiTwAAAEI0lEQVR4nJWUTWwbRRiGZzM/nrVnZ2Z/vOvdjdf4N7tZx6n/i2PTqpXaVAICpIEWKUllKeJSleRQWgQqQnBDCCTgjsQBVOgB1AsXrhyReuPCuRcuCIkbQWvTJE4aJN7baGb2+eZ99/sAmIhSamezCGGM8fx8PoqiQqFQLBYLhYKmaeCEVFWlqqooSjqdppQqigJPaOYCxtg0TQCA8kQHW8pTNdmAEDk5Jx8EQspkiQ51HEAIMS0L/E8hTJabnU6vp+vGsa2jJU6OQigmVgyHw2vXrvf7/Y2NjZ2dndXV1fF4fOf27bW1ta2tre3t7fF4vLm5ORqNAAApqvYH56q1muf7nudDNFfNR53w7Dw30yh1yAIAZJzAH10FADQag6++/HF3955lmblcTgjhum4QBK7r2raNEGKMWZalca4oCsIoisJ6vd5ud3q9Xoapcak1bF3MS+sIYGqRyoTlYkIe3n+0/9cfj3/db5x5CQAAITrNn2kWtdpCv99dDPNZ2zZNM5POqIikEcHHLmKMOWPSNH55vP/nz/t//7Z/5cW9xDqEj6ergK0bN+5/96Df7wMAuv3+YDA4f/7cyspKq91iVF3KFdtOWRKWFHGYAUKG7QIAXh1ff/TT7x+98zXC6Wmh4DC0BDAH4cvr6x9/8mmj1QIA9MoLC1FUrVYrlQohalRqNOKmbZcwmV4/AhBCUkqX4jOtVrNeX4zrcb2+pKrqqf+QomCEGmG4GCeq12PBRb3SyXs1L1dJpTKzGRBimiYhJIrCcrlUqy3kklSzjMs5lRNVkyKRxjlMC5TRiaZDhClF3bOL3W57OQyk1BVlzpTC902NaXPKiUaTUhKqZmstoxTb5VgIrkvJpDnHzJSm23bWsizDMDG3ILcwN+Gk74fD4XA0unTpcru1iBFcuzB469Zav/McQXwGACEUQiCEuZCMiwzTNI0TQk71Z2IRQsi0LCmlbhhZO5HQk3c8ZVRQSqcWFUslIaVpWk4ux7nAhCSNMjMjkuUkfAVjXC6XwzBsttuNRiOMojiOMcbTio8DHMdRFEXTOMaI0hSlNJlolP7HCyCE6y88vxiGGj805P0PPnzw/Q/FUmlmYBBCDMOcdrX7TJXr/84lJUEKTUv69qCUSZ7JOyBC3VbD97xCoaBLfXpgfWPjzt23DcM4DuBck7rx+mtvVJY75WgpCALPzwupS93QDVPjXEgppCQkRUiKMYYQRghebpWDeb9aW/A8b/qpd++99839b/NBMANACKkqNYzszfHdC89GzeZyt9u7crHjeq7n+Y6TcxzHdV3P923bsSzLtu1kFiHERdYwLN/3D0x/Zf3q7t5e1rZnAJzzOI6n4di2Pf1cqeAwxtLpdNIBmpZ+IqZpjDEIISY45xYNI+u67gHg5q03P/v8C9/3p4B/AJA7keeRYD7rAAAAAElFTkSuQmCC",
+            "nextheight": 1432,
+            "nextwidth": 2488
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ],
+              "text": "This is not me! Unfollow and block!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "This was a less creative and more scary moment that piqued my interest in the topic of digital identity again. I also asked myself whether that virtual version of me would eventually evolve into its own existence and what that might look like. If she has her own environment, how would that look and feel? Does she have a story from before she met me? In short, a face, a world, a story that isn't just content. Something that might outlive me and become something 'real.'"
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Who Is NOVA?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "In the design and creator space, we talk a lot about personal branding, about avatars, about digital identity. I believe most of the time, what we all really wish to figure out is how to create an optimized version of ourselves that becomes a hook for an engaged audience we can build up on. Curated, Cropped, and in the end filtered. Not fully us, but close enough."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Whenever I was prompted by others to give this thought, I felt like a liar. Like someone who wouldn't be authentic if I were to pretend to just be 67.98% of my actual self. When I considered splitting my identity and sharing an optimized version through a virtual avatar, the story became an entirely different one."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "So, on one long weekend, I sat down and created NOVA V 1.0 in Epic's Metahuman creator:"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/d159ee27e8698b30add14b0e790929ad94bf625132b863f699b21505aceb6e00.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1690,
+            "nextwidth": 2968
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "As I was constructing her, mixing and matching different ethnicities, and even creating her first Unlock Protocol-inspired outfit in Marvelous Designer, I realized once again that NOVA was never meant to be me in its entirety, but a version of me. She was meant to be partially herself and partially me, so she never has to perform, and neither do I. "
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "The thought that stuck with me was the following: A virtual self isn't an escape from who you are. It's actually a really direct confrontation with it. I just wasn't aware of how much!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Why Is There A New NOVA?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "As you saw, NOVA Version 1.0 turned out to have quite a few Asian like features. Where did this come from, you might ask. The truth is, I have been a huge fan of different Asian cultural elements for a loooong time. It all started with Japanese animation and manga in the 90s, and eventually evolved in 2001 into Korean drama with Dae Jang Geum, or "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/Jewel_in_the_Palace",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Jewel in the Palace"
+        },
+        {
+          "type": "text",
+          "text": ".  These days I feel a strong pull into Chinese fantasy series currently obsessing over "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/Pursuit_of_Jade",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Pursuit of Jade"
+        },
+        {
+          "type": "text",
+          "text": ". "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "As I started working more with my first version of NOVA, I used a lot of "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.comfy.org/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "ComfyUI"
+        },
+        {
+          "type": "text",
+          "text": " to experiment with her. From little thought pieces to fully animated snips of telling a color story with her on TikTok. It was fun, real fun, and felt light."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "// add some video links here or images of NOVA experimentation"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Around Christmas, I decided now was a good time to experiment more with NOVA's 3D avatar, and that's when it hit me: I could export the mesh from Unreal Engine, but couldn't export most of the textures in a usable way. That was a bummer. After researching, I decided the best course of action is to redo NOVA in "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.reallusion.com/character-creator/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Character Creator "
+        },
+        {
+          "type": "text",
+          "text": "to enjoy more freedom in where I bring her."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "That said, on another long weekend, I sat down and started doing just that. While I originally composed NOVA from a place of genuine love for Asian culture, during the rebuild, I had to stop and ask myself: "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            },
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "Is this admiration, or is this appropriation?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Sitting with that wasn't comfortable. But I think that's exactly why it mattered. Even love can overstep, and I didn't want NOVA to be built on something that made me doubt myself. So I changed direction. I think when I first built her, I confused being white with being Asian. The skin color may be similar, but it is not the same thing by far, which is what I realized in that moment. So instead, I let her look more like a white, Caucasian person."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "// Showing a view of NOVA from within Character Creator"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Not a realistic copy. More like an "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/Uncanny_valley",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "uncanny valley"
+        },
+        {
+          "type": "text",
+          "text": " echo, as my friend "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.linkedin.com/in/darja-gerova/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Daria"
+        },
+        {
+          "type": "text",
+          "text": " mentioned when I showed her NOVA Version 2.0. Now she is carrying my essence, but feels slightly "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "off"
+        },
+        {
+          "type": "text",
+          "text": ". The moment I switched directions mattered more than I expected. Something clicked, and NOVA stopped feeling like just a character I was designing and started feeling like a self I was discovering."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "What Your Virtual Self Actually Reveals"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The process of designing NOVA taught me that the choices you make for a digital self can be both surprisingly honest and scarily dishonest. While I couldn't hide behind a client's brief it made me ask who is this other me really?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Now that her physique is finally set, I find myself asking more and more questions about her: Where does she live? What might be her favorite dish? Is she vegan like me? Would she like all the fashion pieces I have started lining up for her? Would she want to switch styles like a model, or does she have her own recognizable fashion identity? "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "In a way, I began to realize I was asking questions about myself, so I started answering them:"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "What is my favorite place in the world?"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "The only place on earth that ever let me calm down my brain has been a secluded island in the Maldives. This is what decided I will build NOVA her own Island Paradise."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "What food do I like?"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "I am a vegan, and I love everything that is plant-based and tasty, so this is what NOVA will also promote. Plant-based food is healthy and yummy after all."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "What fashion style does she like?"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "I like switching styles, but not the way a model would for shows. I like certain styles more than others, and there are elements that ring through in each of them. I love combining black with a highlight color. I think for NOVA I will be more experimental because, the truth is, I want to be more experimental but lack the confidence. "
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/20c20067414696949c0e29e19b33313a59f7a0b2504d46492f1222ec589ea3b1.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1702,
+            "nextwidth": 2962
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://pin.it/Y28UTW3cH",
+                    "target": "_blank",
+                    "rel": "noopener noreferrer nofollow ugc",
+                    "class": "dont-break-out"
+                  }
+                }
+              ],
+              "text": "Inspirational Dressingroom"
+            },
+            {
+              "type": "text",
+              "text": ",  a Pinterest board I've been collecting on for many years now, featuring the styles I would like to experiment with."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "As you can see, many questions started to emerge about what "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "I"
+        },
+        {
+          "type": "text",
+          "text": " actually find beautiful. What feels like "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "me"
+        },
+        {
+          "type": "text",
+          "text": " versus what feels like who I think I should be? Where does inspiration end and identity begin? Whenever I started to feel stuck in that process, it occurred to me that it wasn't a technical problem but, in fact, a self-knowledge problem. I also came to understand that it is worth staying in that discomfort for a while to become more aligned with oneself."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "What's Next For NOVA?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "A while ago, I started building something called InterSTELLAr Paradise in Unreal Engine. It is a virtual island I began developing for my game development portfolio, not even realizing I might have been subconsciously designing it for NOVA. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The plan is to pixel-stream it directly from my website so anyone can access it in their browser, in real time, with no downloads needed. Sadly, the original file broke, but now I have a new motivation to pick this project up again."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "In fact, last Friday during my new streaming series \"Design Alchemy,\" I started rebuilding the space and will continue to do so for the next few months until it is ready:"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/10251e152c261936878d4ea29cc88fbcdf1d9883efe3ed2724fb91b8fed6be34.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2077,
+            "nextwidth": 3853
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Which brings me to a quick announcement:"
+        },
+        {
+          "type": "hardBreak"
+        },
+        {
+          "type": "text",
+          "text": "Design Alchemy is a new weekly livestream series exclusively happening on "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.tiktok.com/@stellaachenbach",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "my TikTok channel"
+        },
+        {
+          "type": "text",
+          "text": ". I am trying to prove that almost every problem has a solution, and that it can come from the principles of design. We are starting light with actual design problems and will eventually move into more complex social/society and system-solving measures."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "In my first session, I had "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.tiktok.com/@lavandacontrabanda",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "@lavanda.contrabanda "
+        },
+        {
+          "type": "text",
+          "text": "with me, and we solved a digital fashion problem she had: trying to construct a corset in Marvelous Designer. In the second session and in today's third, we are rebuilding InterSTELLAr Paradise."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If you have a design problem you wish to discuss with me or even come on the stream for, let me know a few details through "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://form.typeform.com/to/uYMQJeRu",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "this form"
+        },
+        {
+          "type": "text",
+          "text": ", and I will make sure to get back to you within a few days."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "emoji",
+          "attrs": {
+            "name": "calendar_spiral"
+          }
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Design Alchemy happens now every Thursday, 8 pm EST"
+        },
+        {
+          "type": "hardBreak"
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "( I had to change the day from Friday to Thursday and will have to switch to 8 pm CET for the 16th and 23rd of April, as I will be traveling in Europe.)"
+        },
+        {
+          "type": "hardBreak"
+        },
+        {
+          "type": "emoji",
+          "attrs": {
+            "name": "bell"
+          }
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.tiktok.com/@stellaachenbach/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Follow me on TikTok"
+        },
+        {
+          "type": "text",
+          "text": " and turn on notifications so you won't miss an episode of Design Alchemy anytime soon."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Support Me "
+        },
+        {
+          "type": "emoji",
+          "attrs": {
+            "name": "pink_heart"
+          },
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If you enjoy my writing, please consider supporting me. There are several ways of doing so, and not all of them cost money:"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "start": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Subscribe to "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://paragraph.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "this blog"
+                },
+                {
+                  "type": "text",
+                  "text": ". Share it with your friends."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Follow me on "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.youtube.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "YouTube"
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": ","
+                },
+                {
+                  "type": "text",
+                  "text": " and/or "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.tiktok.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "TikTok"
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Buy me a "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://ko-fi.com/stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Ko-fi"
+                },
+                {
+                  "type": "text",
+                  "text": " so I can keep my energies high."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    }
+  ]
+}

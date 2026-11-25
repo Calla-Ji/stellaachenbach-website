@@ -1,0 +1,1716 @@
+{
+  "type": "doc",
+  "content": [
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "▼"
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Background Story Of The New Gaming Vertical"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "For those of you who don’t know, I’ve basically been gaming since Lara Croft first clambered onto my monitor in 1996, thanks to a graphics card my dad and I installed into one of our DIY PC builds. I never outgrew gaming, no matter how many times I told myself it was time to \"grow up.\" Eight years ago, after a jump across the globe to Peru and swapping physical fabrics for digital fashion, I dove headfirst into learning Blender and re-orienting myself toward game asset design."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Did I ever end up applying to work in the game industry? Nope—turns out, Web3 got to me first. Founding The ALANA Project and helping shape creative communities allowed me to pour that same imagination into wild new places. Still, my way to celebrate or relax hasn’t changed since the Tomb Raider days: while others might go on a quick shopping spree, I treat myself to whatever's waiting in my Steam wishlist."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "So, yes, there’s a professional side to my enduring love for games, such as the fact that ALANA will eventually become a game. But mostly, it’s the same spark and excitement that have powered me since childhood. Expect plenty of passion, a dash of professional curiosity, and a hint of pixelated joy in this brand-new vertical on my blog."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "About The Witcher"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/a9a08ad384cd874c90ac856dac0720e9.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1080,
+            "nextwidth": 2160
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Source: "
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://stillunusual.tumblr.com/post/190064951061/fantastyka",
+                    "target": "_blank",
+                    "rel": "noopener noreferrer nofollow ugc",
+                    "class": "dont-break-out"
+                  }
+                }
+              ],
+              "text": "stillunusal Tumblr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The origin of The Witcher series lies within a short story competition run by the Polish fantasy magazine Fantastyka. In 1986, "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/Andrzej_Sapkowski",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Andrzej Sapkowski"
+        },
+        {
+          "type": "text",
+          "text": " was 38 years old and a peddling fur salesman. His son, Krzysztof, was a massive fan of fantasy novels, which is why Andrzej wrote short stories from time to time for him. His son, being knee-deep in everything fantasy, urged Andrzej to submit a short story for a competition run by "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/Nowa_Fantastyka",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Fantastyka"
+        },
+        {
+          "type": "text",
+          "text": ". It took about a year before he got the notice that his story had placed third in the competition. Considering the overwhelming popularity of his piece, he went on to publish more short stories, culminating in the publication of five novels between 1994 and 1999, collectively known as \""
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/The_Witcher",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "The Witcher Saga"
+        },
+        {
+          "type": "text",
+          "text": ".\""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Much of the story relies on Slavic mythology, political intrigue, and moral ambiguity, a remarkable blend that keeps the spirit of the story alive throughout. With no surprise, the books were adapted into comics by Dark Horse Comics in 2013 in direct collaboration with "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/CD_Projekt#CD_Projekt_Red",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "CD Projekt Red"
+        },
+        {
+          "type": "text",
+          "text": ", a Polish video game company. The first \""
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/The_Witcher_(video_game)",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "The Witcher"
+        },
+        {
+          "type": "text",
+          "text": "\" video game was released by the studio in 2007, followed by the sequel, \""
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/The_Witcher_2:_Assassins_of_Kings",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "The Witcher 2: Assassins of Kings,"
+        },
+        {
+          "type": "text",
+          "text": "\" in 2011, and the one we are about to discuss in 2015. Sapkowski had no involvement in the making of the games and provided the company with a full license, which allowed them to develop entirely new stories using his characters. To understand the immense popularity, \""
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/The_Witcher_3:_Wild_Hunt",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "The Witcher 3: Wild Hunt"
+        },
+        {
+          "type": "text",
+          "text": "\" has sold over 50 million copies as of 2023 and continues to generate sales. So, no wonder I am clearly obsessed with it, having played for way over 200 hours by now."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "CD Projekt Red was founded in 1994 by Marcin Iwiński and Michał Kiciński. According to Iwiński, the motivations for founding the company were quite personally driven, which might be part of their continued success. While the studio is most famous for The Witcher games, they are also well-known for a 2020 release called "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/Cyberpunk_2077",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Cyberpunk 2077"
+        },
+        {
+          "type": "text",
+          "text": " (goes without saying, I have played that one as well)."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The Witcher 3: Wild Hunt - Story"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/a12cd604401b999345eb2d3cdb8db8d4.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAASCAIAAAC1qksFAAAACXBIWXMAAAsTAAALEwEAmpwYAAAFMElEQVR4nIVVfUwURxQfEbU2KKIiItKEohBbFSOCYFsCqTZ+tGKsUq1UFKuptn5wEb8o2KLYhmLARi0tVmqu5pITo6A1IoEQlAM5ODnD6cXjQxCwx+HeB7vj7s7sTLO7cMU2Td8fm+zMvPd7897v/QbQUXbp56JH5vuUUozR8+d9HMtihOj/maTYv5YJpYgQAXgPUUoba+801NyilA467HXVt4qLz6RtT202Gb0HZD9CpFeNEKKuq1uEECx/pVcAiOJvbTNdKT1LKe3p6ezv7iw5W7hwaeyxb44o/nIIL4Y3T14QTGZzVW0Ny3FK2t4tQqmE8csRABmQ9tgeFx7awwv849YmxDKmspK0tXH5uZmjAXr7+mydnZ1Pn1qs1rv3GxubjdV3665UlPc+77c7HPdNpkc2W2Nzc3tnhwI/5AWQnV0M890XWzts1oay0hetNZfz9qYkRRYqAJIkYYwppTq9fsfOXYcOH809ceKX0lKtTnfuwq+mtrbMrK9P5udv3pZ+Wa+PTUyqqaujlIoi9wpAf2/fxoSEglPfni8uarpaXLQ7OTt9VWPlZUopQkg943A4srNzCgoKDQaDoaHhQWtr/b172ktaQ0PDjZs3r18vL6+ouKTV6nQ6EUEI3cMAlFJB4HXa304cP5yZdeC9FUmpKasP7tigSVut1Z6DiFcxrpSV2QcGKKXV1dXNzS22J08qa2uh7ir8407L3fo6g6GpyVhVVcVxHIRQEOAQywA1L7fLfe3GtZLCnMqLeaeO701Iig+YNTsyMnxZzIK5sbHJ6Zsv/l46YLdnZ+dwEFJKjUaj2Wy2Wq1t7e3Pjp/szvveUl9v7egwmx9aLBZBEAghHOd0uQeHATjI6kvP5O3bptm/Y8uWj9d9tHzevLnA1z8oJCw19dPwJVFJa1aVXCjV68uUKcEj3JN9nS0trpYWtdBevhAiieKoG/T3d2UdPrBl986DORqD4XZ/n6Wy4twGzZE5+04naPIXb9qb/OEHCdHRpgcP1YbLZMd4mPjKr7qCEBIEAckmQMhC6AJqOrfLry1dMH/tqqST2XusT+5VVeuPZW2PWhYDotaAlV+C8OXzwiPiIt+0WtoopRBCZe6IIIiiKMqhEZIkCUKOZYdY1o2Q4PYwHDdEiDTSA6erIDNjU/SClJXvHj2y66uMzxa9Ew2ALwATAJgydnJwQtRbO9ev46CL5RgIPaqXx+O2WKwYY0nCoijIxOd5hnnBQZZhBhEWMcbAO8b2zrbkuJiwSQFvTJ8WEBgIwGsAjANgyjj/kMTE95cuidHs3y8RPMQybg+jOMmXYBhmwDGgkhhjpJSF5XmZQliSgVWaqgmJP+ZmxoeG+oMxMydPneQXBCYEAb8QMHF2dGx8fGJsXW0lJcjtHnS5BiHk1KDd3d29fX1KY7BaLoREUZRZpAYdngMsyORz2IyaFXEJYWEhYycGjfcLmjEbjAueGrbQPzgibevG1qa6lzzHQ8jzPMcNYYycDNPV1aV2mxC51SPa97dYKSUiROBfQugWOef57IzVERHzA4IiZswKmR463i80ZMacyNCIHzI+b2uqpQTxPI+xrOEsy9rtdqfTqYiI3GQ169FSKANgxQQBOhn54i1VVz9Z/HbMlCA/4DsRvB44dabfmOmLpgXmpqcM9HQQASIeEkog5OQ2DpNHNq9i/+NZAJIkCYLgdr74s6u9w1BrK/vpdHLS+skBwWDsGOADgI8P8A328a1XxMsz8AwJECHodg1C1uVyOT0ejyiK6L/fpb8AsOczZnDqCLoAAAAASUVORK5CYII=",
+            "nextheight": 484,
+            "nextwidth": 860
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The Witcher 3 is a so-called RPG (role-playing game) in which the player roams around the vast lands of \"The Continent\" as Geralt of Rivia, a Witcher."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Witchers belong to a specific trade and are part of distinct schools. Geralt, also known as Gwynbleidd ("
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/Elvish_languages#Other_Elvish_languages",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Elder Speech"
+        },
+        {
+          "type": "text",
+          "text": " for \"The White Wolf\"), was given away by his mother as a young boy to the School of the Wolf (one of six known Witcher schools) based at Kaer Morhen (in the mountains way up North, in an area known as Kaedwen). At the stronghold, Vesemir, an older Witcher, turns into his father figure and mentor. He guides Geralt through intense training, all while surviving multiple mutations, providing him with superhuman abilities and leaving him with abnormally pale skin and hair (hence his Elven nickname). The goal of it all is to birth a group of monster-hunting professionals that make The Continent safer and earn their keep by providing that service to nobles and peasants alike."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The Continent can be understood as composed of four distinct regions: the Northern Kingdoms, where most of the story takes place; the Nilfgaard Empire, which has forcefully expanded its territory from the South to the North; the eastern parts; and overseas countries with which the other regions conduct active trade. The world we gradually get to know as players has a feel to it that can be compared to the European Middle Ages, ranging from Scandinavia to Tuscany. Since I am a sucker for context, I believe it is essential to understand that The Continent is part of a much broader fantastic world-building, where parallel dimensions surround it, some magical, some occupied by monsters, humans, elves, dwarves, and unidentifiable creatures. We enter this complex world setting right when The Continent is caught up in an excruciating war initiated by the conquering schemes of the Nilfgaardian Emperor Emhyr van Emreis and the Redanian ruler King Radovid V."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/c5d834dc8e3d21f1657ed1f8abcbada1.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2160,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Map of The Continent pre Extension Packs (DLCs)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Geralt is a calm and quiet character who tries to stay out of human squabbles and politics as much as possible. While he communicates actively and the player will have to do for him, he prefers to stick to the facts and generally keeps to himself. His story takes a surprising new turn after helping the former princess of Cintra. As a reward for his help, he thoughtlessly invokes \"the Law of Surprise.\" This is how his destiny becomes linked to the soon-to-be-born princess of Cintra, Cirilla (more commonly known as Ciri). While he keeps his distance at first, she soon becomes an integral part of his life and destiny to the point that he takes her to Kaer Morhan for training, and she becomes the first female Witcher. Ciri is born with immeasurable powers, one of which is the ability to travel between the different parallel worlds at will. While Geralt and Vesemir prepare Ciri for her life as a Witcher, Yennefer, a powerful sorceress in close and intimate relations with Geralt, supports her in training with her magical abilities."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/52b0cf48682da4c6a79bff4c957051ec.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1080,
+            "nextwidth": 1920
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The Witcher 3: Wild Hunt takes place after Ciri has grown up and is actively fleeing from the "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/Wild_Hunt",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Wild Hunt"
+        },
+        {
+          "type": "text",
+          "text": ". The Wild Hunt is inspired by "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/Wild_Hunt",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "folklore originating across Europe"
+        },
+        {
+          "type": "text",
+          "text": ", but in its specific context, it describes a group of spectral elven warriors led by their King Eredin. They seek to claim Ciri for her immeasurable powers originating from her Elder Blood. The ancient elven bloodline she was born into allows her to manipulate time and space at will, a power unseen and unheard of in her time."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/8b764f958c9530321f3c6dde99bd6ac7.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2160,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Ciri, as an adult, when we first meet her in The Witcher 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/3a39db851a67ac3dac2b6249d0aac0b7.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2160,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Leader and King of the Wild Hunt, the elf Eredin in The Witcher 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Ciri is in constant movement, escaping the Wild Hunt, but every time she leaps through space, her aggressive elven pursuers can read her location. Yennefer is currently working for Emhyr, who turns out to be Ciri's biological father. Both of them bring Geralt into the picture as his tracker abilities are known to be superb. He gets tasked by the Nilfgaardian Emperor to return Ciri to her rightful home to become Queen of Nilfgaard, and if Emhyr has his wish, the entire Continent."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/42d8a422b37299fa0d7d42f1a5e0cad4.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2160,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Geralt and Yennefer are discussing the next steps while being on the Skellige Isles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The main story and quests are therefore dedicated to the search for Ciri, leading Geralt across the war-drowned province of Velen, the free city-state of Novigrad, and the Skellige Isles. As he tracks Ciri's whereabouts, the player gradually becomes familiar with the relatively complex user interface and its continuously expanding elements."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/ec5a994608a2a178d1c8e5e5b5ca8311.gif",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAASCAIAAAC1qksFAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAE6UlEQVR4nI2Uy46bVhzGrcoZKleMMcbAAXzBgMFg4Aw3w4DHGM9M5uJOMvFc4sm4tmY6UtImUZJN1aqq8gR9gS7SRffZdtdF+wrtO3TRfaUuUgHuNFI3/eno6Aid8//OB/y/Ap5BEISma33PaTY417a7slQulwmiiuM4hmHlf0AzyuUyhmH5QRzHK3iFJMlGndVUtavIBI4BisTxiii0+VajgGWQZM3zvL27O12lMxxuWWYPRVGCIPD/QGTkdXMZDMNJssayAEKoqd0agfc0VVW7HUHoCEKhXC7nJ0ulUrG4hmH4OlqpVmqAAjRJ02Q+0xRJAwqwgGUBy7F1BjA0TQMAGvUGz7cpkiYJqlqp1aoUTQJAMxzDMYDhWO5fAYIgKIpKn4J6NjiOqXPsajRy6o18LUqiqqqapvV0QzdMQRD5Fi+JkiSK7Xab59uikG3QtcL77kmCSu/IcGmVeqNeT2ulu0VBlmUloyN3OnKnqyiGYW5YzoblOI5jQmhCqBuGruuZcM+EGz1d13VjJUDgBKCZFtfMy/F8U8xQFEVb0UuvqxvpMAzDME244fW9IMPzPN/3vX7fdd20rmG6nuc4jtfvrwQoMn05VYICgKUoliTorixrmibLcmrUMA0ILdu2LNuy7fSk53n9fhyPdnd39/cPdna2gyDwfd+20w2WZdu27QfB1nC4+gYYhjfrzNnH0f274exoy4Vqo8WLgtjKZk1TFUXJ7auqCiHcDILhcLi9szOZTGaz2WKxOD09HY/Hlm33dB1aVk/XTQgh3EgFCIK4g6DxZu/dXz999+0X7/785ZtXZ4aq7Y0GRJWUBPH60QNREFiO67u251odRT3Y2/7q1ePJZDKdnjz+dLmYz5fLq6efPblefDJKEghheiHDUBRl5eDDUjmw5T9++/7Xn3949/uPz5b7mqwNfI+q0ZIgxcNQEqVWi4/CIAo3dcNIktHZyfHJyclyefXs6ZOb66vL+fz5s89fvng+ny+Ojo6CYFNVVUmSCiiK5v1CkmSzAcRWnQFgHa0id3CaZFiGa9SbQlvgWI5jOVmWdcOwbDdJxnt7+8fT6cXF5XKxOH/4cD5fPL65ub6+Pj9/OJlMxuNdy7JEQUwFblsBw7A1ZD2J4JcvHn398nJ74PKtttzptFu8JIiyKMmyvAFhHA8nk8m9e0fn5ycXFxfL5dVyubxOuZlOT46Pjw8PD7eGQxPCZqNZKJVK75mofYRii7Pk7ZvXb9+8vjwdd5WubZmSKLrWhufamqZuBv7+3t3Dw4MHx/fnl48uLmaz2ezs7Gw6nR4d3Rsl26MkGY93wzBSul0GMCuBPMvyfkbRygfFtTVkvYJXKZKiqTQSAAA0RfMtXul2g+z/2xoO43i0k/1Ih4cHg4wwjEbJdhiGXr/fbrfxCp4KIAiCouj7VlaJVqncdjlJkAAAURR1XU/bKgiiKBoMtkZJEkaR67qDwVYcx1FGEAS6brRaLQzDCgiCFIvFUgaCILeGblMazcAwjCKpjtTJ2thwXTcrNQiCTcdxwjCK43g83o1Ho80wxYSQomgURQvFYhHJKGbk61tyvRyKog29B6GZJoZh+L7vOI7rukEQxHGcJMlORhQNXNfT9R4AAEGQVOB/guO4JArdjsC3+CyyJF03VsnR7/u+n+eS63kmhJIkEwRRLBb/Bv0AHdK75kkZAAAAAElFTkSuQmCC",
+            "nextheight": 1080,
+            "nextwidth": 1920
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Along the leading story, players can tackle several \"Secondary Quests,\" \"Contracts,\" and \"Treasure Hunts.\" All of these lead to accumulating more experience points, which can be distributed across several skills, and growing financial resources, which can ultimately be spent on upgrades for gear and weaponry."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "My Favorite Secondaries"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "While Geralt follows Ciri's footprints, the player comes across many characters of the original story and engages with them in more personal and sometimes even intimate quests. Some of my favorite quests aside from the main story have been the following:"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.youtube.com/watch?v=pSvpmxTobdU",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "A Towerful of Mice"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "This quest is part of a longer storyline, alongside the sorceress Keira Metz. It requires Geralt to travel to Fyke Island, which has been haunted for years, and lift the curse that sits at the source of it. This is also where we receive a magical lamp that allows us to view the remnants of the past at specific magical locations (even later in the game). I remember this quest so well because the moral choice felt more like a dilemma to me and proved challenging. Beyond that, the story of the curse in \""
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://witcher.fandom.com/wiki/A_Towerful_of_Mice",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "A Towerful of Mice"
+        },
+        {
+          "type": "text",
+          "text": "\" is both tragic and creative. This quest requires a level 6 character for successful completion and must be completed before starting \"The Isle of Mists.\""
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/c59aed37519a6c934c92d255691c0c12.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2160,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Geralt is listening to"
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ],
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "Anabelle's heartbreaking story in A Towerful of Mice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.youtube.com/watch?v=z7x_QY_PZn4",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "The Play's the Thing"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "This one is one of the more fun ones, as it will ask Geralt to be an actor for a stage play. He is many things, but not an expressive character, which makes this one quite fun to watch and navigate with him. In \""
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://witcher.fandom.com/wiki/The_Play%27s_the_Thing",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "The Play's the Thing"
+        },
+        {
+          "type": "text",
+          "text": ",\" Geralt works with Priscilla in Novigrad to bring together a theatrical play to draw out Dudu, a doppler who has been in hiding. Many choices are involved in the quest; it is fun, unique, and even brings out a more political theme, highlighting discrimination and the need to hide oneself by adapting to the foe's disguise. Level 11 is suggested for this secondary quest, and spoiler alert, many experience points can be gained with it, depending on your level of perfectionism."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/f370012142b379e1e160b3a486111970.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2160,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Top view of the theater before the play begins in \"The Play's the Thing.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.youtube.com/watch?v=Zave_nz_Ylg",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "The Last Wish"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "This secondary quest brings us full circle in Geralt and Yennefer's complex romantic relationship. As many might recall, Geralt wished to be with Yennefer when she used the powers of a djinn to become fertile again. While he claims to have done it for her protection, we never get to understand the whole truth about his intentions. In \""
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://witcher.fandom.com/wiki/The_Last_Wish_(quest)",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "The Last Wish"
+        },
+        {
+          "type": "text",
+          "text": ",\" Yennefer seeks out a powerful djinn off the coast of Skellige to undo Geralt's old wish and ultimately discover if they are truly in love or just bound by magic. The suggested level for the quest is 15, and it is essential to know that this quest will fail if not completed before the quest \"Ugly Baby.\""
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/b745b4662045b252c048aec5d1bc19fd.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2160,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Yennefer and Geralt at the end of \"The Last Wish.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "That said, it was extremely tough to narrow it down to those three quests, as there were many enjoyable ones among them. Take a look at the resource section. I found a real treat when it comes to learning more about the quests and keeping track of them."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Lastly, one point of personal critique and one of ultimate praise:"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I do not enjoy Gwent, the card game that was invented by CD Projekt Red for the game. In fact, I dislike it and have not enjoyed one of the challenges. Maybe because I am a gamer, but not a gambler. After spending many hundreds of hours, I have not warmed up to the sub-game and wish it had just been left out of the narrative. I enjoy the races, though."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The ultimate praise goes to Geralt's character development. I love everything about being him in this incredible world, even though he is a male character. I used to struggle with playing male characters before, as it was a bit hard for me to identify with them. His strong composure, in contrast to his constant help to others, is portrayed at its best. If one listens to the NPCs (non-playable characters) in the game, one learn fast that humans in the game are no different than the ones in our world: full of judgment by only knowing half of the story. A lot of hate is directed toward Geralt in the game, yet his character tends to remain objective and focused on the task at hand. I can appreciate that, as well as the choices provided by the game developers. Thank you for making Geralt shine even brighter than in the novels or the Netflix series!"
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Expansion Pack - Hearts of Stone"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/50f20604bd8c7a3a075402f9ad5cc4be.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2160,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The \"Hearts of Stone\" expansion pack was released in 2015 and adds more than 10 hours of story content. As it plays primarily in Novigrad and Velen, it integrates seamlessly into the world players are already familiar with. What makes this expansion pack so playworthy is the truly unique assembly of quests and the rich addition of new characters. Every quest is unique, fun, sheds new light on the characters, and sometimes makes even use of new graphic aesthetics."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Geralt is hired by a former noble, now chief of roughnecks and bandits named Olgierd von Everec. It turns out he has cut a deal with someone of power that he shouldn't have, who we get to know as the \"Man of Glass.\" As a result, Olgierd has become immortal yet immeasurably unhappy. While solving Olgierd's problem(s), Geralt finds himself under duress and unknowingly cuts a deal with the same powerful being, leading to an excitingly entangled storyline."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Expansion Pack - Blood and Wine"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/7e0e8bece3c6427ef9b8cc854787bc43.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2160,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Being currently on level 51 in the game, I have played a fair share of the \"Blood and Wine\" expansion pack. In fact, this expansion was the one I started with, as it introduces an entirely new world that made me feel incredibly curious. Truth be told, I was not disappointed. The sun-soaked vineyard-rich duchy of Toussaint is a feast for every player just to roam around and freely explore. Your eyes will never get bored. I promise!"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "In the main quest, the Duchess Anna Henrietta of Toussaint personally hires Geralt to solve some gruesome murders wholly unbefitting of the beautiful duchy. The deeper we get into the pursuit, the more entangled circumstances become. Every step of the way confronts Geralt with moral choices, their potential consequences, but foremost the philosophical question of what makes a monster monstrous."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Initially, the expansion pack was released in 2016 and feels like another world; in fact, it is an entirely new map. Higher-resolution textures, a more advanced lighting system, and enhanced environmental details set new standards for the entire DLC industry. The richness of the story, characters, and the fact that this pack arrives with 30+ hours of additional content demonstrate that CD Projekt Red outdid themselves."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "External Resources"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Curiously enough, even though the game offers a very complete user interface (tool tip style explainers for all items, mini tutorials for every portion of the UI that gets added, etc.), sometimes it serves us gamers better to look for external resources to stay on track and understand the most recommended flow of a game. Agreed, every gamer has their own unique style, and even though I leave most of what I do to chance, there have been countless times when I felt the need to look for external resources. Here are some of my favorite ones I discovered over time."
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://witcher3map.com/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Interactive Maps"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "There are a few interactive maps available, but this one has been invaluable, allowing players to search for specific locations. As the map grows and the places you have visited, it sometimes becomes challenging to remember the locations. This will help and do the trick."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://docs.google.com/spreadsheets/d/12H5lZC6vLFj0JToLSD2ZE7EcMN6MrmltL9SM_G6EUNU/edit?gid=1459403317#gid=1459403317",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Witcher 3 Quest List"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "This Google Sheet is an accumulation of all quests in The Witcher 3, including even more resources. If you take gameplay and flow very seriously and want to maximize your chances, I would consider this an invaluable resource."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.reddit.com/r/Witcher3/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Reddit Community Forum"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "Yep, I am not one to write much in community forums, but I do enjoy reading them or looking up the quests I struggle with. In my opinion, there is no better one out there than the Reddit one."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.reddit.com/r/witcher/comments/gun2k2/updated_my_list_of_60_tips_and_tricks_for_the/#:~:text=You%20don't%20need%20to,you%20are%20but%20a%20witcher.",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "The Most Complete Tips & Tricks Guide"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "Indeed, someone took the time and conjured all their passion for The Witcher 3 into this incredible Tips & Tricks guide. I wish I had come across it much earlier, but here we are, and you get the chance I didn't."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Enjoy The Journey"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I keep enjoying the story of The Witcher 3 game, and I want to take you with me on some of my favorite aspects of the game. This appraising summary is just the beginning; I have set my sights on more. Specifically, I aim to share a mix of usefulness for both current and future players, while also providing a closer look at the lore and technical aspects of the design. There are good reasons why the game retains its relevance even after 10 years since its original release. The following articles will be about these topics, which feel like they are right up my alley, considering my passion and professional background:"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://paragraph.com/@stellaachenbach/gaming-or-why-the-witcher-3-still-rules",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Why The Witcher 3 Still Rules - From Epic Acts Of Heroism To Moral Challenges"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://paragraph.com/@stellaachenbach/gaming-or-crafting-the-continent",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Crafting The Continent - The Creative World-Building Of The Witcher 3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://paragraph.com/@stellaachenbach/gaming-or-witcher-3-character-design",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Witcher 3 Character Design - For Players Who Love The Lore"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Fashioning Geralt of Rivia - Decoding The Witcher School Outfits & Gear"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Honestly, there is much more I could write about when it comes to Geralt's immersive story, but there are many more games out there that I have played that deserve an equally passionate and detailed look. I look forward to seeing you as a reader of the articles I publish; it might be one of the above or perhaps another, but I promise to keep it interesting."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/af489f8208f53ef7c618fbab4b06be13.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2160,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Beautiful environment design, including Geralt and Ciri"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Support Me "
+        },
+        {
+          "type": "emoji",
+          "attrs": {
+            "name": "sparkling_heart"
+          },
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If you enjoy my writing, please consider supporting me. There are several ways of doing so, and not all of them cost money:"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "start": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Subscribe to "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://paragraph.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "this blog"
+                },
+                {
+                  "type": "text",
+                  "text": ". Share it with your friends."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Follow me on "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.youtube.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "YouTube"
+                },
+                {
+                  "type": "text",
+                  "text": " and/or "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.tiktok.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "TikTok"
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Buy me a "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://ko-fi.com/stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Ko-fi"
+                },
+                {
+                  "type": "text",
+                  "text": " so I can keep my energies high."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    }
+  ]
+}

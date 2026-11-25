@@ -1,0 +1,1361 @@
+{
+  "type": "doc",
+  "content": [
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "As some of you know, we recently moved in "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://unlock-protocol.com/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Unlock Protocol"
+        },
+        {
+          "type": "text",
+          "text": " DAO from a more centralized model of leadership (Lead Steward, aka me) to a further decentralized one of a Council of Stewards. One of those stewards is my friend "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.linkedin.com/in/cecilia-contreras-castro/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Ceci Sakura"
+        },
+        {
+          "type": "text",
+          "text": ". She is our current Steward for Marketing and Communications at Unlock Protocol and is doing a fabulous job. Ceci is based out of La Paz in Bolivia, and is my geographic neighbor. When "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.ethereumbolivia.org/buildathon2025",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Ethereum Bolivia"
+        },
+        {
+          "type": "text",
+          "text": " in Santa Cruz was nearing, she invited me as a speaker and judge to meet her community. "
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/f9232e14bce7e90c9f454f60452ef2fb.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 4032,
+            "nextwidth": 3024
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Ceci shines in her role as a moderator, coordinating the panelists with questions from the attendees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Overall Impression"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "While I have been traveling quite a bit throughout the last decade, one of the countries I hadn't visited yet was Bolivia. The first mistake I made while preparing my travels was confusing the climate of Santa Cruz with that of La Paz (humans can be so ignorant sometimes). I was firmly convinced I would be heading into South American wintertime over the weekend, when in fact the climate over there is tropical. On arrival, I looked like a misplaced teddy bear "
+        },
+        {
+          "type": "emoji",
+          "attrs": {
+            "name": "grinning_face_with_sweat"
+          }
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The event was located at Univalle, also known as Universidad del Valle, which is a leading institution in Bolivia’s higher education system. The university seems to have a forward-looking mindset befitting the Ethereum Bolivia event and its intentions. The hackathon was held close to the main entrance while the workshops happened on the other end, divided into two auditoriums. Most presentations were very beginner-friendly, often focused on crypto, while others introduced more advanced topics that were an excellent breeding ground for interactive discussions."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "A quick addition for my fellow vegans: Santa Cruz doesn't provide a lot of options, but one I can genuinely recommend is a cute place called "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://share.google/xeCHm3SUCph2bROoW",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Coconela"
+        },
+        {
+          "type": "text",
+          "text": ". They make a mean avocado toast (their own oatmeal bread) with homemade cashew cheese and fresh juices, among many other yummy bakery products and sandwiches."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/5843870898846cac2f59d379fd174c49.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 3072,
+            "nextwidth": 4476
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Hackathon Highlights"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/f4bf3ad215b226810a60ad01d8210c63.webp",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAARCAIAAAAzPjmrAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAEJklEQVR4nLWUfUgbZxzHn+e5nMYlMTfTXGJigonWxXcTG2de1ERNjPGtrtXMEWmmzFSttBhK9lLZ7IZSakjUpL2pm+tU6uzcihNlrIxOHGWjDLtRNhi0QgvdWsYKsq0bjAzvcqna7c/Bh4fj7rnnw/fH7/cAAKx8nlNMNAJQRmMCwBgHgmcB0LPYWKw0JgBM7IZiALQ0eTTZOwC2jvaRE33npKJmtaJVIX3uvzVluwVlux2MIH+vAwHHCwffdLcOlWh7LcbjDY5XALDsSGPa4TAC6GAcEFgBtMQF9NdiCM3cxNqEJNteQRKnUchtAqBmdxEsT5oQcOCoHuM4Ie54MgTJ9eiV1AFNcJeAA+owUIeAI84Ok5U1xTRyfp9BM1lV/oG5YprdUBYPIcI9WjKcLxtmq0RruLCJC5tw2MChNSXG8UrbRbNpRl8wocumcsQjOYJhHNUDaIewSsY/oVdS5tz39LmjOHJCVMO8B9ACoZleqyAw7BG0JsHDSfAwYyrRhhtcq43etRrXZ9aGT8yWS0XiUK4gwJBPhAr3jRlUb9cbZg4aZmt1F+q0F+zPTFZnTdRkT1VnTWiI02xHFcQcBHTzoIsHXUrByXShrzhj7OrKwyuLD54vv8QcOtizTp3+LlcQOOu7bkiL5BOheu3sqc61qTM/FDw9mk9s65k1VxDIeOqNHR1FOwh4hIBuArp1opBOEtZJwtFH0Y21v65/8fvAS+ufLz5Ynrt388u/b30TjT6KBvxff3Xlt/Xlh7/ejW7dj26s/zEd+P7aytYCtfnLnejtm9Ei6fDuycgDJOoUoc4U5NHwh7IEQ3nCs58u3O89tHptZWuwZ3157t7FyOby7E/z528tRG6/H/pxdf7nsddujA/c+Gjq7hH75Y2rf77oXPr4nTsfUpvh17+t1IzTba1/7BCjbgnWHddk8get6sly1URhSrBCdc6sOG+QU4a0iDmDsmRSpYqIJZPSS0crMimTMqwlR/WpY5X7J/XS0VJFpFQRySGH2Z42xRwk1kfiPRKsW4q8JOqMm5jSpSBPsXS8WD6mTQ1oUwNFqcFC6UhRatCUET5knmmxzNUemO5qXmqrnu9qXtLJgwWKM2xPs/OfhvfL8D4JZ1vDpNGQb+0nTjEOEdZh1LxrLphOF/rIhK59WIcI61ALX2V8/0qedAhA++P7RpngV+C+NLw/LeG4DN/WqIiXlYKTTCAJftRmXax1XpYJewnYxvQbmdCVzvepk/3qZL8y2ccg5/fFwYCdncEyoOYOqBL9qkRWg/dLOLFAJN4jTTym14UNxgkZ7xidyR3X8KBLAF081MLMEKJHFQInfRfErxwLEGNeCX5UjHnFmFeE02AdBGe7FAQnRjLmScY8QtSeAtuFaBs+dPOhm3kQoLY4MTdqYUhELYD54f/jHykQXhoh8t0OAAAAAElFTkSuQmCC",
+            "nextheight": 656,
+            "nextwidth": 1250
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "It always warms my heart seeing people build, be creative, and involved in shaping our collective future. Nonetheless, this experience was different from my many previous ones. What captured my attention immediately was that many attendees were female. While the balance is still not there, it is definitely more present than, for example, at Ethereum Denver this year. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "On a personal note, I was super excited to finally meet "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.linkedin.com/in/juan-manuel-elias-soria/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Manuel Elias"
+        },
+        {
+          "type": "text",
+          "text": " in person, who was among the mentors of the hackathon. He was a massive help at Unlock Protocol with last year's Advent Calendar. I am looking forward to having him become a more permanent person of influence in the Unlock ecosystem as well."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/2d74b414a10a0a3d3cc8f6e48c121d92.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 4200,
+            "nextwidth": 4284
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "This is Manuel mentoring away!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "For the hackathon itself, Ethereum Bolivia utilized "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://taikai.network/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "TAIKAI,"
+        },
+        {
+          "type": "text",
+          "text": " which was a first for me. Even though we used TAIKAI, we ended up evaluating in a spreadsheet. I wish that this part could be conveniently an element of the TAIKAI system so that judging could be done in a much more efficient and transparent manner. But I am sure it will come eventually."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/bba36b8c30a3cb25e86a6c01a54c8a5d.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 721,
+            "nextwidth": 1167
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Judges left to right: Alejandro, Cesar (too bad we didn't take a selfie), and Sebastian."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "My fellow judges, "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.linkedin.com/in/sebastianlujan/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Sebastian"
+        },
+        {
+          "type": "text",
+          "text": " representing "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.arbitrumhub.io/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Arbitrum DAO"
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.linkedin.com/in/cesarcorvera/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Cesar"
+        },
+        {
+          "type": "text",
+          "text": " from "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "http://www.pagofacil.com.bo",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Pago Facil Bolivia"
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": ","
+        },
+        {
+          "type": "text",
+          "text": " and "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.linkedin.com/in/alejandro99so/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Alejandro"
+        },
+        {
+          "type": "text",
+          "text": " representing "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.avax.network/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Avalanche"
+        },
+        {
+          "type": "text",
+          "text": " come from very different backgrounds. Yet, our point distribution and final evaluation for the six (!) winners were extremely aligned. I was impressed by the variety of ideas that were shared with us and the enthusiasm with which they were presented."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "While I fully agree on the six winners we picked, I had my personal list of favorites, which I want to shine some spotlight on here. The intention here is to hopefully motivate them to keep building together on their ideas. Not all of the three I will be introducing made it to the final six, but in my opinion, they show a lot of potential for further development:"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://taikai.network/ethbolivia/hackathons/EthBolivia2025/projects/cmdtlnnpm00cag7e9hs85wb7k/idea",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "HireTree"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "HireTree was created by a dynamic trio at Ethereum Bolivia. It is an innovative hiring platform designed to transform recruitment by using automated interviews that quickly assess candidates' soft skills. The system generates a unique NFT with each verified profile, ensuring authentic and transparent credentials for job seekers and employers."
+                }
+              ]
+            },
+            {
+              "type": "youtube",
+              "attrs": {
+                "videoId": "rZV2xfaqD88",
+                "alt": null,
+                "title": null,
+                "blurDataURL": null,
+                "float": "none"
+              }
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://taikai.network/ethbolivia/hackathons/EthBolivia2025/projects/cmdtini5h00a2grc9zscv9rfv/idea",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "PachaCoin"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "PachaCoin is a Web3 application that turns saving in stablecoins into a gamified and engaging experience, making DeFi accessible and fun for younger users in Bolivia. The project leverages local themes and incentives to encourage participation and further financial literacy. "
+                }
+              ]
+            },
+            {
+              "type": "youtube",
+              "attrs": {
+                "videoId": "Kn7YiT_5GEE",
+                "alt": null,
+                "title": null,
+                "blurDataURL": null,
+                "float": "none"
+              }
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://taikai.network/ethbolivia/hackathons/EthBolivia2025/projects/cmdtjjk5h00bglkdil45aqc6c/idea",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "AgroCadena"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "AgroCadena is a blockchain-powered platform that intends to bring transparency to agricultural supply chains in Bolivia. The project addresses the issue of opaque supply chains, where farmers often receive low prices for their products due to information asymmetries. By leveraging smart contracts, AgroCadena enables all stakeholders—from producers to distributors—to view and verify transaction data, helping farmers gain fairer compensation and trust in the sales process."
+                }
+              ]
+            },
+            {
+              "type": "youtube",
+              "attrs": {
+                "videoId": "k17PJdod_Qg",
+                "alt": null,
+                "title": null,
+                "blurDataURL": null,
+                "float": "none"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": " "
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The Talk: A Conversation"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/5356cf5e67e85e0ab2b8d3089cdb205d.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1080,
+            "nextwidth": 1920
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "After observing some of the other talks and considering that ours was one of the final ones, we decided to shift our focus slightly. Instead of doing yet another talk, we turned it into a more comfortable conversation. That's a massive benefit of Ethereum events that don't span hundreds and thousands of people: you can actually have a conversation with attendees and make it about their questions. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "While we gave Unlock Protocol a nutshell overview to increase awareness, the primary focus was on explaining what a DAO is, how it works, why it is essential that more people become part of these organizations to govern decentralized technologies, and lastly, why people should give a damn about all of it. It was pretty fun to do it this way, and it seems social media agreed with us:"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://x.com/waralotito/status/1951770056423301435",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "@waralotito via X"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://x.com/SharyGutie61083/status/1951770231841735109",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "@SharyGutie61083 via X"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://x.com/Calejol/status/1951768923042611477",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "@Calejol via X"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://x.com/gigi34451/status/1951769494570815737",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "@gigi34451 via X"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://x.com/AngelJx21/status/1951770214531580231",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "@AngelJx21 via X"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Thank you, everyone, for sharing!"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/05bb0fdafbc20200136791992c083369.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1080,
+            "nextwidth": 1920
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Takeaways"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Since the panel of judges had good chemistry, we decided to collect some feedback for future Ethereum Bolivia hackathons that could further improve the event. Some of these ideas might also be useful to organizers of other hackathons, which is why I decided to share them here:"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Running an online workshop (or maybe two) about two to three weeks before the actual event with experts from the fields of business development, product development/design, and programming to ensure participants have a similar level of knowledge, guaranteeing high-quality submissions containing all necessary elements."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Organize the event into two sections. The first one could be two days that focus on workshops only, allowing participants to upgrade their current knowledge, get inspired, and expand their teams with team members from different professional backgrounds. The second portion would be the actual hackathon, lasting about three days. With a structure like that, projects would most likely see quality improvements across the board and guarantee that there is space to take in new knowledge."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Ensure that secondary evaluation criteria are an inherent part of the system. There is a difference if five people work on one project or two. It should help with final rankings, especially if the final points of two projects are the same."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "What's Left is Gratitude"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I feel so much gratitude for having been invited to Ethereum Bolivia and the very warm reception I received from their community. Thank you again for having me and for furthering the knowledge around Ethereum in South America! "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "For a read in Spanish and many more beautiful pics of the event, check out the official "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://substack.com/inbox/post/170646212?r=5eh5s3&showWelcomeOnShare=false&triedRedirect=true",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Substack of Ethereum Bolivia"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/159393259e0f828206ac2716f31c9b3f.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 5712,
+            "nextwidth": 4284
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Thank you for this lovely award. It holds a special place in my office and my heart!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Support Me "
+        },
+        {
+          "type": "emoji",
+          "attrs": {
+            "name": "pink_heart"
+          }
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If you enjoy my writing, please consider supporting me. There are several ways of doing so, and not all of them cost money:"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "start": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Subscribe to "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://paragraph.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "this blog"
+                },
+                {
+                  "type": "text",
+                  "text": ". Thank you if you have already subscribed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Follow me on "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://warpcast.com/stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "dont-break-out graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Farcaster"
+                },
+                {
+                  "type": "text",
+                  "text": ", "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.youtube.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "dont-break-out graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "YouTube"
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": ","
+                },
+                {
+                  "type": "text",
+                  "text": " and/or "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.tiktok.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "dont-break-out graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "TikTok"
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Get my "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://app.unlock-protocol.com/checkout?id=dee43974-75e5-46a3-9c77-748e091779ad",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "free or paid membership tier"
+                },
+                {
+                  "type": "text",
+                  "text": " powered by "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://unlock-protocol.com/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Unlock Protocol"
+                },
+                {
+                  "type": "text",
+                  "text": " (it will unlock special parts of my WIP website)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Leave a tip using the recently implemented system here on Paragraph by clicking the \"Support\" button at the top of the article. Thank you if you have already done so."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "H86zgjL3olpZ6Lq9PyAq",
+  "title": "Resources | ComfyUI vs Substance for 3D Textures",
+  "subtitle": "When to use which in a one on one comparison",
+  "slug": "resources-or-comfyui-3d-texture-sets",
+  "publishedAt": "1782829800430",
+  "updatedAt": "1785783171564",
+  "imageUrl": "https://storage.googleapis.com/papyrus_images/6b6f0b6b576904e7ea32baf6fe31b70c1bd1eef0cf0c4fd86e7a9e77ce26292d.jpg",
+  "categories": [
+    "gamedesign",
+    "game",
+    "design",
+    "blender",
+    "3d",
+    "comfyui",
+    "textures",
+    "materials",
+    "ai",
+    "workflows",
+    "resources",
+    "ue5"
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/6b6f0b6b576904e7ea32baf6fe31b70c1bd1eef0cf0c4fd86e7a9e77ce26292d.jpg",
+      "file": "6b6f0b6b576904e7ea32baf6fe31b70c1bd1eef0cf0c4fd86e7a9e77ce26292d.jpg",
+      "bytes": 1410943
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/ed5eb6764000afea3801b5609149063a68dc065bf25ac5cdf6f4c18acd6c38b6.png",
+      "file": "ed5eb6764000afea3801b5609149063a68dc065bf25ac5cdf6f4c18acd6c38b6.png",
+      "bytes": 2291020
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/64ce08161405a099caad048ced0d3b87ae5dbf6d82a2feb154015893215fa97a.png",
+      "file": "64ce08161405a099caad048ced0d3b87ae5dbf6d82a2feb154015893215fa97a.png",
+      "bytes": 1718630
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/f3f85d08f8dcd3c2d7309b2921e8df1bf1dfe2165832f7cf1772b5db3cfbd398.png",
+      "file": "f3f85d08f8dcd3c2d7309b2921e8df1bf1dfe2165832f7cf1772b5db3cfbd398.png",
+      "bytes": 2761133
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/aca503e532219e37b33a627ce9bb99a665694d90af948fea8dda729ec67910c8.png",
+      "file": "aca503e532219e37b33a627ce9bb99a665694d90af948fea8dda729ec67910c8.png",
+      "bytes": 794157
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/aac1eb4442d03ce33de77e790dd93ea40b3c10f1c5b18897d21eb7164e293973.png",
+      "file": "aac1eb4442d03ce33de77e790dd93ea40b3c10f1c5b18897d21eb7164e293973.png",
+      "bytes": 4421722
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/7d4188ff24be960b68328cb35da1c6e4a5ac6203a8e11a10a6e56a14ab6254f9.png",
+      "file": "7d4188ff24be960b68328cb35da1c6e4a5ac6203a8e11a10a6e56a14ab6254f9.png",
+      "bytes": 4265203
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/c00b3fcc68ff3476e920eebbc9d490aa1b0bdc538798d82bd3da11209f1dc5d7.png",
+      "file": "c00b3fcc68ff3476e920eebbc9d490aa1b0bdc538798d82bd3da11209f1dc5d7.png",
+      "bytes": 1414064
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/77661031c51012d31e84812fd66713ab327c6eea4e769f97c7fd64444d022ab9.png",
+      "file": "77661031c51012d31e84812fd66713ab327c6eea4e769f97c7fd64444d022ab9.png",
+      "bytes": 3759239
+    }
+  ]
+}

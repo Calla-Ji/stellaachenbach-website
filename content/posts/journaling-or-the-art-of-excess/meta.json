@@ -1,0 +1,52 @@
+{
+  "id": "PtanZ8jmdzwtd8jh5NP5",
+  "title": "Journaling | The Art of Excess",
+  "subtitle": "Rendered By Code",
+  "slug": "journaling-or-the-art-of-excess",
+  "publishedAt": "1748289287820",
+  "updatedAt": "1766096604238",
+  "imageUrl": "https://storage.googleapis.com/papyrus_images/650b48c13c616ef2cbeed325f763f62ccc8fcba8ef9c2363958921c82a397e3a.jpg",
+  "categories": [
+    "digitalfashion",
+    "fashionweek",
+    "metahuman",
+    "fashion",
+    "rococo",
+    "journaling",
+    "comfyui",
+    "ai",
+    "creatorjourney"
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/650b48c13c616ef2cbeed325f763f62ccc8fcba8ef9c2363958921c82a397e3a.jpg",
+      "file": "650b48c13c616ef2cbeed325f763f62ccc8fcba8ef9c2363958921c82a397e3a.jpg",
+      "bytes": 805878
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/13ca7067c578bad7c8d35e6d5dfbb238.png",
+      "file": "13ca7067c578bad7c8d35e6d5dfbb238.png",
+      "bytes": 587804
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/9be4b2d852c089bcb5ea9378f72aeefe.png",
+      "file": "9be4b2d852c089bcb5ea9378f72aeefe.png",
+      "bytes": 699054
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/95f24ae0420dd6b64daf5153fb215e2d.png",
+      "file": "95f24ae0420dd6b64daf5153fb215e2d.png",
+      "bytes": 390631
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/bf6341ca95c6d82d2469a05e4401d1b6.png",
+      "file": "bf6341ca95c6d82d2469a05e4401d1b6.png",
+      "bytes": 705487
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/d627f1b435b7ba93bcd04c1e7f3db6f8.png",
+      "file": "d627f1b435b7ba93bcd04c1e7f3db6f8.png",
+      "bytes": 810300
+    }
+  ]
+}

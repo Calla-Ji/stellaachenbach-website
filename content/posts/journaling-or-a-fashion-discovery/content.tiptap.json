@@ -1,0 +1,1996 @@
+{
+  "type": "doc",
+  "content": [
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Looking back, 2017 was a year of personal and professional changes for me. One of them was that I followed my partner's professional calling, and we relocated all that we had across the ocean to settle in Lima, Peru. While the decision wasn't easy, it didn't feel hard either, even though my Spanish was at the level of being able to say \"hola.\""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The truth is, Lima had a lot less of everything back then, and while some negative aspects might have grown over the years, others have improved. Peru has a rich history and heritage, as does the entire continent of South America, and I believe it is time to shine a spotlight on this aspect, with a particular focus on fashion design. After visiting a few more South American countries this year, I feel I can share a broader story about the brands I want to highlight, based on my own purchases and the stories connected to discovering them. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "Disclaimer: This is not a sponsored article."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Peru - Close to Home"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/70aa07d34ebafcebc43029fb7d5b8675f988f41a18b410bfbd99e1cd1b83ffaa.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAANCAIAAABHKvtLAAAACXBIWXMAAC4jAAAuIwF4pT92AAAElUlEQVR4nFVRa0wTVhj9li2ObESJGGXLlkxRkIyngyCIQhsJYHmU8ihIAQV5FESkoxQQobzl1fIoigPXQIFC5dVSChRboGh4TaEIFrAURWwWU4nB6DbZdpeL/llycvJ938095zv3AlrpRk970GoX0nZjbIjRSynSD6BXQ//HMMamFOl3TzFL0YYE6bqR9i5aFaGl9k8834xmmtD9m2j85o6yFrYkxR9GqtAED002oMcC9LQL3zcosBzmIWQY2VXf9dBLcftxYpDjoX7wE+sHsN+GFG+5ehdD04nUrTB8jdIS76HKD53nXtDeuWLoZr8Qst5KC9AcH610oKciDL0UPe9F+n70UoI2+nD7ZgxtKbHNlhLv8VFdL0NrfbvoRWtipBEhdRuIkgntCW5C+pmW2FNDLN/ZclpvKpHltl/XnPZGWvheXvZeXrajqEDTt5Gajx41YZ65/e9YNZq7gzRC3GqEaEWEeakdP8DSbrEmRs/7kbYXFNcDR3P9ey67S64QxnMDJotChzN9ZNl+T3ix2sakdf7VjTbGcgP9WcvVZ4L0zVbmZitDL2S96rq2o6zaUXI+jHH/HuP+pahACwKkbsbqy51ooQ2pBfh3N2Ww2JC0VJ/4uD5ecytuoTryQQFFxQ6YKglWZJMU2aTpUqq6NvoRN0rG8u1jeC/wLun4qasN9LVfU34XZeqFLENvno6f9rAq8r28fHvwxvbgjT9Ha/UdOe/knLfDnO1hDijLI7Rt6cvNzIHCiPJwJ3F2wCo/+Uljwiwn8mEVbY4bOV1KnbkRer+AssiLmSwOmSwOma+5uFQf+4hDmyqlStII6urIMTa5jnJ0viZmuTFlqZ6+3papE2SsNzPXWrPAGuAnYygIOaIoOy/ND5yopmkEqe/Gav6ZvP1WwflDyTWI2TpB2nIjfYF3Yb4ueqqU+qAwSFUQJEs/O57rxyGb021gIMOrgmx5L8dvopg6WxWtKqTOVETNcmOmK2PgtCnYArgdBLcD4GQMznsh1A5Y577jJbh1Znl2ZHnN/pL0Wla2rajeHql4LS15Jc7fEDIXbyVMlYer8snCFAKPdmKQ5X0vx1eW4XU36bQo8VTXZUJ3ClHC8Bpg+YLPD+C6Dxy+BNcDcPogNKa697EpTkZgBeBoBA4A545A7CkoCTvWwiBIC4NXO67rJSVbcg5mWdkz0bWXPbkGcaGumTFXE6MqCB7PDxrNo8izSAMZ3n0MH6BYA/FbCLYBF1OsmErcf4t+JtbN2PMw+B4DsiV4mGEb5704qIcZhNhCXcLJ7ECLiBOQ6XuoKNxBkH6uv+j8aOVFdRNDK7y+Lsp70cV+LsrV8Jm/1SdDxInPL7vvK6PZXXLZE+0IFCvIIVuG239GMofzjkYNyUS6u4m/JYQ5ANUO/C3A6wiu/SzA5zAOF33SOMAK6O4mZCuIcjKOctyTRDD9mXSUF39GVhI1XHkBQq2BchzCbCHR9Ys4l6/IFnD2G7hCMOHGukS7fu1pDlQboNlDe4YHk3TIwwwiHXGOQAtsRjoKnuY4aH3iSWV1HPF7sAOwAfhxl51NwB7gP/KKsJ5uQ1ZtAAAAAElFTkSuQmCC",
+            "nextheight": 608,
+            "nextwidth": 1555
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "emoji",
+              "attrs": {
+                "name": "copyright"
+              }
+            },
+            {
+              "type": "text",
+              "text": " Small Vicuña tribe in the Andes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Back in 2019, we rented a car at Arequipa airport and drove all the way through the Andes to Puno, at Lake Titicaca. Needless to say, the dirt and gravel roads are still there today, and my back remembers them well, but there is almost nothing as beautiful as spending a clear, starry night on an artificial island made by the Uros tribe on the lake that connects Peru with Bolivia. It is unique to say the least, and even on the small islands, artisan craft is in full bloom. I took a beautiful tapestry with me before returning through Kolka Canyon to Arequipa and visiting the leading producer of Alpaca threads. "
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/8ed5f95f744540b5e183641c81bd157994564b11061544ad541984250c638cab.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAANCAIAAABHKvtLAAAACXBIWXMAAC4jAAAuIwF4pT92AAAE+ElEQVR4nAHtBBL7AHiPq3uUsH6atoWgvImmwI2pxZGtyZWwzZi00Ju71qC92KLA26TC3aTC3qbC3qnF4KnF4KnF4KvI4q3J4qrF4KrF4KjC3KnD3afC2qS+2KS+1qG50Z61zp2zzZqyyZmuxQCJn7aOpb2TrcOVssebtMqgu9GlwNSnwtipxNutyt+vy+KyzeS10ue31Om71eq91+y+1+y+1+y+1+y+1+q+1+q91em81em81em71Oa60uW4zuG0y92yy9yvxdmswtWqvtAAnrLCobfHo7vKqcLQsMjXssvbuNLfu9Tgv9Xlwtvpxd7ty+PwzeXxzuXyzuX00ur31ez51ez51uz51er21er21Or00uby0ubx0OXwzuPuy97qyt7oxtjjxNbgvM7avM3XALTJ0rnO18HX4sTb5MTV3Mre5NDl7tbw+9v1/d71/N/z+t/z+uL0+eL0+OL0+OT0+Ob0+Ob0+On5/Of1+eX09+Ty9eXw8+Py9OPx8d7t797t7dvn6tfm5tPf4s7Z3MzW2ACaf2OPeF2jkHiji3CqgleyjGC3lm/ArY/HtJjOxbLX1sji4tbo7ujq8+/u+fX1//71/vv0/Pr1/Pj1+/f1+/Xw9u/u8+3t8ers7+jp7ubq7uTm6uLh49rb3tbX2NDS08sAUScARiEARx8AbDwNjVkmhlQjaT4QPxoATCYAc0schlkspnZFroNYupdx0a2Fz7KR5s2t6cuq582v7dq87tzC7NvD59rC59jB4tK93M+51sq00sWxz8Ouy76qx7mmvq2bADIcBz0mEDgiDXFMKodgPItnR3daPmFEJ3FMK4FgP5RwTaN8V6yGYreRbbqSabWJYdSqgNqtf9ytf+a5i+W5jd20ityzidethsyifMSffbWRc6eFaaeIb6qNdqeIb6B/aAB+ZFKHb1qPd2GSeGKbgWmjiXGjiXOcg22jh26vk3q4nIW7noTCpYzIrJTOsZTauZzsza3uz6321rL52Lb21rXpzK3fwafWu6HQuaG9n4Czl3i2o46zoJCpl4mhkYWekIQAbFVDb1lGcFtHdl1IfWJJgmlReWBKY0o2Y0ozeWBIhGpSkHRam4Rrp454uJ6Ev6iS0Lqf2MGl1sSp3cqv2cev1L6nx7Shu6uasqeZWDoYTyoAlIJnm5SJjYV6ioN4iYF4AEw2H0MtGUg0IEw3IVM7IFlAKVhCLFtHNFpKOGhcTm5oYHVyaXt3cIuIgZiWjp2clJybkZiYkZiYkZiWj5WUjJSSiouKhIKDf3+BfXZ2dXFybXJzcnB1c2hra2JmZWBiZQBBPzxAPzxGSklJTEpHRUFMTUpRVVRaZWdZZWlaZWlgaW1ibXBmbW5scXJudXZncHJgaW1dZ2tdZ2tYYWZXX2RTXWJSW2BPWF1MVl1MVltLVFpKVFtFTlRBSU8/Rkw9REsAIioyIywyIy40JC42KDM5KjU8Kzg9KzhALztEMj5HN0FIOEFJOkNKOkNLNj9JMD1HMT5IMj1HMj1GLztELTlCLDlBKDM9JjE6JTE5JTE6JC84Iy44Hyo0HCcxGSMsGSMsAAABEAACEQALFwAMFwAOGAERGwUTHAoWIA8bJA0ZIw4bJA8bJA0ZIwwZIwsXIgwZIwwZJQwZJQsXIgkXIgYWIAMTHgMRHAAMGAAMGAALGAAOGgALGAAHFQAAEQAADwAADm3vutPdxqDkAAAAAElFTkSuQmCC",
+            "nextheight": 1520,
+            "nextwidth": 3888
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "emoji",
+              "attrs": {
+                "name": "copyright"
+              }
+            },
+            {
+              "type": "text",
+              "text": " A baby island is being grown on Lake Titicaca."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Only after that journey across the country did my love for alpaca garments and the wider Peruvian fashion scene ignite. Here are my personal favorites:"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Kuna"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Kuna was the first brand I got in touch with, even before I moved to Peru. In 2014, my partner went to visit his friends in Peru and surprised me with an extremely elegant poncho made of baby alpaca. I think it was the softest thing I had ever touched, and the elaborate shine of the combed fibers only made it more pleasing. Therefore, it was no surprise to learn that even among South American alpaca brands, Kuna stands out for its luxury textiles, technical innovation, high-quality craftsmanship, and sustainable production. All of Kuna's collections pay homage to ancestral Peruvian textile techniques, blending sleek modernism with sometimes vibrant Andean motifs and natural colors. Each garment, especially their Vicuña series, shines with a sense of exclusivity and authenticity, all while prioritizing fair practices and preserving local traditions."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Website | "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://pe.kunastores.com/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "https://pe.kunastores.com/"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/f3f62857664d21d4d453aea35b72a957a045d26db29617fc44a6b84a2c8dd384.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 969,
+            "nextwidth": 1500
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://pe.kunastores.com/collections/luxury-vicuna",
+                    "target": "_blank",
+                    "rel": "noopener noreferrer nofollow ugc",
+                    "class": "dont-break-out"
+                  }
+                }
+              ],
+              "text": "Kuna's Vicuña Luxury Collection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Butrich"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Butrich is quite literally a store you can't miss. The whole brand narrative draws heavily on the aesthetics of the "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/Memphis_Group",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Memphis Group"
+        },
+        {
+          "type": "text",
+          "text": ", with its pink, geometric interiors and a design language best described as vibrantly colorful and playful. Of course, the first boots I got in the store were pink and featured a bold flower on the pointed toe. Butrich was founded by designer "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://butrich.com.pe/pages/acerca-de",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Jessica Butrich"
+        },
+        {
+          "type": "text",
+          "text": " in 2004. In the conservative Peruvian fashion landscape, Butrich truly stands out by blending retro influences, playful pop elements, and elegant Latin flair. Each piece is handcrafted in Peru by master shoemakers, celebrating traditional manufacturing techniques while embracing a contemporary sense of fun. Each collection expresses a dynamic, colorful “Butrich universe” designed for confident women who love to experiment with fashion. With flagship boutiques in Lima and an international following, Butrich stands for lasting quality, creativity, and the joyful spirit of modern Peruvian design."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Website | "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://butrich.com.pe/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "https://butrich.com.pe/"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/8462a610b6a83b6f1f5a7bf3accf906ed0042044357c64e891a341b578c7990a.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAANCAIAAABHKvtLAAAACXBIWXMAAC4jAAAuIwF4pT92AAAEyUlEQVR4nE1Ue0yTdxT9qSydLlu1trSl5d2WUhWGAkXCdGMP/0CN4mDIw6JC5dGCYgTLFJiwoHMKCk6n21CjMnlI+SjVDmeQiK2QuaFQalWK0vbr9+j3tcWCJU6Wolt2cv84yU3OSe695wL7HIg5/McxDHN7PL3NLWsASALvplN8UwA9g8LKonJ30AJymSFSP763uGGZVI4WgtweD4bj/1Mg7fa3HLxRtNlslvEJgiBwDDebnqEI4vZ4+q62JIH5mRTfE2nivZH8DYDq9VjE2UkPyvENyWXxpFz+1kUsrVL5YsaDTjzFLONvdHGLCcdgDMffGqA4OXpT86D5/PPx56YRg/7XC0atzvXSc0+p3EULLGTzKj8SlST4b5jnsxF8sAks3gJoWVTuTnqQ1I+fQWFqldDUFDl0oc7Q0UQ6CNzyWH+l0dTbQbocOIYDgiBgK2zUqEzqlrHHpqejBtvtG8beW86Xnnud0A4Kp4gTlkcLWrcQ1OUD+XJaqg97/+rYdB+2hMrNZYakAYYW6nbC+qGmw0+6fyYdGAHrH7c3POo4g04YCYIEpIN8anhivN6l12gsVvTRsMGo6Tbc7EFx+yAESeaz8hkhuznhnwFQ+jnYH087+lXS8K2fsukBqYApWRKwBSzRQl3oA9WY8vJw63fPn4w+G+o3tNWNq68+G+wknW7wYsqtaunur6u6VLbv99aOtpOnm0vyOqsPDgyO/qlWpwPGjnf8ct/jyhiCYrZwG2DK10acLcvKonJTwNJMKicJUPraoWmLytB6WvdDoXXs/mhv28CPZQ8vN6Aj7YRj0juiM2ehqoLyqmz50W8aaxT138orK/bW3eo33O+G0gE9ZXHwOl9e8nzmLkZIKmDEAyAND5T4cKTBvJzg4GQK9U67cnYG6qnNGWmTTeI6h7lL317eU5vjsV3B7S7gcjqaLvZslhzLyjt14hS0r/yXlO3HM3Lr+3T6v1RdcQDQADOILdocyKpOXluwMjIeAIV4WTQAKesFWYmBifMWDLQ0zjobzHcOO0cq/rbWvEaPkQ9r8T+qZ8nvpzCt94pqai9n59XLSs7lF9dn7zoqlTUkpx9qVWmHrqvjAfAHgA1ALACfgAXrFy7NZLC+jo4SLwLhS8EXzPdTKH4PVCddI3svVSX0nd/02lY9M17ae27dhQNi20DBK0IFpqfdRXuOiNfkiaJSExK3CyM3JXycFymWdKj6hzQ30gBdQvFLA747aQEyf74sUFAUKtgfEbVn2QoJK0DGW1bICxtQdVrv12oaP9VdTEaM14ixlv6mTNXxjaa7NYQdA5OTTq1uOC2j8su0Sqjrdmvb7a2Zh2qPNCOE655SuRUwcplBUr9QeaCgiCcsEa7I54bKecID0XEV4tWKWLGMJxxU//Zyhph91fracQ22WnE7OTulmZ255MBGvTv4N8mI2WwjCAJFULMZNk+Y3Z5pnRLaRmEXcHjFocLi4LDdoYJSUUTp8ijFh9EVsfEHxavLY+LmDNQvpj0obEERZO5bECiKIBYThnlTDRAbDFutKILgGGqzwYgN9rZtMOly3lV25NADCv35RTzhHn54iUC0TxRZFrFSsSrmQEycYpVYESOW80U6CCJdTtscYKv1Tc1xC2y1/gNsY7rijJLCXAAAAABJRU5ErkJggg==",
+            "nextheight": 608,
+            "nextwidth": 1555
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://butrich.com.pe/collections/everyday-butrich",
+                    "target": "_blank",
+                    "rel": "noopener noreferrer nofollow ugc",
+                    "class": "dont-break-out"
+                  }
+                }
+              ],
+              "text": "Everyday Butrich Collection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Gabuteau"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I crossed paths with Gabuteau for the first time when I was still living on the other side of Lima in San Isidro. One day-that's at least how it felt to me- there was this beautiful leather goods flagship store, and I couldn't take my eyes off of it. The brand is celebrated for its timeless approach to design and craftsmanship. Rooted in classic style yet attentive to contemporary trends, Gabuteau produces truly high-quality handmade bags and leather accessories crafted by master artisans. Each piece shares the same minimalist approach while standing out with its individual attention to detail, often expressed in a specific color, unique shape, or modular addons. By now, Gabuteau has several boutiques across Lima and Trujillo, as well as an international presence in Madrid. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Website | "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://gabuteau.com/en/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "https://gabuteau.com/en/"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/42b117c4c30939f31172d27ccba43fc203ec8274ac3567c2708b6d3ca2fc40b3.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAANCAIAAABHKvtLAAAACXBIWXMAAC4jAAAuIwF4pT92AAAE+ElEQVR4nAHtBBL7APDZyda+q8u0otW+rcq2o8u0oMixmcqxm864o8qyodfEsdS9p93HttrGs/Lgzf/66//26v/w4P/x4fno0eXVtOrbuu7dvfHjwu7fvefVtKyYd7qgfr2lhcexkcOti7aggwC2oI6nkoLAqpXRuqXEqpTNtJvVvabYwq2kgmStelbPtJ3SvKbcxrXXwrbr2Mf/9+f+7Nv/8N/+7Nz87NHy5MXo17Xcyqni0q/u3brt2rSKdVqVfF6tlHTXxKPdx6e6pYUAn4l4sJmFuaKP0LiixayU0bqj2cCnyrKemGdGr2g6tpR51LqmyKh8r5pp4cuw/+zY/+3a/+3d/OnU8t3B8+PC8+bH5te57t++8uC8vq+TWEg5LhoNemFLxK6S8uLA4MutAKeSftC2nMixm860ncixmtG6pdi9p8utk5lmPX5CG7SUfti8hbShGZeLBsW2Xv/q1/7p1Pvp0/vp0+7ZutvGn+fVs/bnyOrev1h6hUVjbBAsPhArPDYmHriliubUtObRsQCumYXPtp/XwqrRuqPOtJ3QvKPVtpvWq4jOoX2telathnHSqlaHfAN7cgGbjQb86tT+7Nr+7Nr/79v348rv377s3b3/8MuboZgAPm4ANmAAQG4ARWoQHCRAMyivmoLk0bMAoIp5tp+J1Lqh1r2kx66Zw6qXz6WFf1c7gWhQ26R6TDsyg2MzaV0AbGEAnI0x/OnU++bR/+3a++fR7tm869i169u6+OPARF9uAD1yAEhzAXKjAG2bAChCIxgUQjEkn4tyAH5qV4FuW76lh8Wqi7SUaq+RVraPYFtAMicRCLpVMZRNMy4mJQAAAFBDMrigiuTOsuPLsOPLr9W7nN3Gpu/evPPiv9K+oQBCZgBHeQA/agBXiABuogBEbhkTEDMjHHJfTAB1YkxyX0qgh27TsoTiqRHoqhLbpFBNNi8PAABbJR5oODgCBBAHAwY9NjWZhnLfyq/u2b3w2L3nz7Pn0bHz48L25sKXiHUAIUgAQnEARXEAUoIAVYUASnokNDsrHRZENy8AcFtCeGBImHpYzZkc7K0T76oSuIJTKx8XABcxADSHADGHCTheMCQaIR8ij3hfzK6L79Cs9tm08dCr4sei5de16Ni2QTkzABk7ADNaAFaIAFiOAFOMAE99T2RoRTElQDMoAIhkQIBbOqFyJOKhD9GRC5lnNn9EKIA9FgA+fABTvQBNsiBfmzonFkM2MJ50R7mKVcKUXMSRVseWXNu+l+fXtdTFpzMpJQAZMwAdOgAmSgAnSAAoSgAxS1BWU4lvVYdyWQCjf1mWcVCcczOpcwNuRwQAAAyCORTXZSdPMDkAI3QAMYETNV5pQCKcblajelSkeEathFW+mGu1imDYupT/89Hby6wjGBQAAAAaICcmKS0hJSkmKSkRCAh/aleYeleXfl8AnYBiqIVhnndQnnVPd1UyOSYSaCUAgCQATSUaABY9Dh04V0hGqHI+d1IxYkYzkWY+qIBOrYZYqYBWx6eB+ObH8d+9h3dlfGZTo5SBtK2bm6CUU2FkVltWp4louZlvmn1dAJ6BYo5oQJRpO5ZqPZlxR62GXnhVNmZCH4tjN6B9VKZ8T59yQaV4S7GGWLaSaqOAV5RySJt2T5x7V72jg/Xfv+vSsu/Wtdu9na+dhsO6pv/72ceui7mbd7+igMSlgLmgfzcSnKOxwHJ8AAAAAElFTkSuQmCC",
+            "nextheight": 608,
+            "nextwidth": 1555
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Montage of their "
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://gabuteau.com/en/products/women/bags-2/bucket-en/",
+                    "target": "_blank",
+                    "rel": "noopener noreferrer nofollow ugc",
+                    "class": "dont-break-out"
+                  }
+                }
+              ],
+              "text": "differently sized bucket bags"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "M4T3RI4"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Sofia, the founder of M4T3RI4, and I first met online in the Web3 space. Like me, she is a huge fan of virtual try-ons via virtual reality. Since this is a niche space in Web3, it didn't take us long (still long enough) to realize that both of us live in Lima. I genuinely find her work exceptional, but what fascinates me even more is her approach to design. Sofia brings her designs to life as 3D models first, with all of them designed directly in virtual reality. To me, M4T3RI4  belongs to the realm of cutting-edge Peruvian brands that are pioneering the fusion of digital technology and traditional craftsmanship in contemporary jewelry. M4T3RI4’s innovation has earned recognition—including digital-only NFT earrings featured in Vanity Fair—and support from Startup Perú's “Emprendimientos Innovadores” program. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Website | "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://materia.com.pe/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "https://materia.com.pe/"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/05ca191adec2aa3edffbf37c1973b2512e6a816d7639309f1d137c0f286c2acc.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAANCAIAAABHKvtLAAAACXBIWXMAAC4jAAAuIwF4pT92AAAEZUlEQVR4nFWT+09TZxjH39Nzznvec8573tOWqy3tCggWsB2CUqWU+8UCoiCU+yUFpIp0olFAZSByFcJgVlGbyDZdYGwh25yZk+AMJlu2JW44cE63mWxLTJZlWZbsl/kDSy2a+PwDn+d7A4TIEpGxJGMsCyLhRYwEESLMIZ5hGAAAoCjIshyEHIQMy7IME0CE8A0hWo0mVC2/P9b5553ZZe/xr8bbrnU6ztWntmcay0wbdscGZRiINQwD2XdK4gdgwmMfAAkSzSKEUGGyKeGVEIamRYRkInGQwxynEviwQBWRJFts+IP5qXszY1ePOEaq0lwZsUlhsp7AjUpoDkGOBN0bNWmAENknQpJF7Hvfr0AQMaDoQ2W55+vyGrbqsqJDg9UqIooIchzLajGfpAumGZhtivy4t7mv3DZQlfNWR+1ITWaWUaMhKELJBQpscWLE95d7fQAsyQKWnpvDQ4SBAurCws4Uplg4ek900P7kiJNFllSjDlAKWkE74sOP2rcBQEWocVfBtu6S9CXv0KMPL3zaU3vInhil9gFklk41Gp58Pgew//dnzrCcwECe5QQAmJhI/WHTxq4sy3DxdmsA15VjmmjcCQDgadrbZH/bXWoIVqcZgvuKk+eO1lw81jzeVne6fpfDtmVTqEqvEjEFipPi/l6+DSSJiJj4FUCEWU7wAShWr9V2JBoHC1K6MjYZKKo4VnfjXLdSRJim5trLvhh1795h7i5JP7+/9NuLnfM9zo69aTmmCJNWbdYoYwJQdfKmhQv9T3//4ZlFeD0Av0UsJ0COB5DPi9J3W6I8DQWFsZoUleJ6nyvdvBHT1Iy7+Lfp4xW2+J5K+82JntUrg0tDzk9OVHiacg9mb94ZFdxhN/3yXv/T+4trj79ez+CFCH9Hn2EQYFGd1fTBvl0jripXxqvD+abW3ASZhwMO2x+XO4/vSdtljrw51rF8ZWhp0DnrLjxZtLXEHOa0GBZedzyZH/r3lnftu2uAyL4W4ZdaJEHEc0gAFB1jNE51Hjjm2HNib8akw9q1M15FxApL9P3Jllu99ZbwDftTTXcn2hZO1Y1XWisStOUJ+ska22JPxVJ/7YrHvfbzom8HkvySiBdhMJCHiI/ZHGNL2ubO3T5z6khPWWa4ko/TBn453LA82uhtKYwLVTcmGy85MwdKd3TlJwyWWt9x5b/bmj9SlLjYV7/232PgW5ms9I2ZvGSUP20WIoqiAACaQJW71F6dYg5BTHQg+ay3enm85e5ww0edjua8HQdyt7dYjUezzZOVaV5nzpny5KGiLbd7K9ceLTxfsqyUJP8g1iu7njbCWMS0QgEAgAyNGJpjmagg4tlnf+Q9/M1o073JlpVJ152+2hlX3nRj9tV9edPNOZfqM6937F3xHHwy2weUSpWsVK2L8BslkhdRM5DX6Q2EEAVFKSiKZRgOQsJDZ3rcj5faV6faVj2tK2cPPJxq+8n72sOptgeegytvtq562n+dPf3XjbP/LFz4Hy4mKn91jGUTAAAAAElFTkSuQmCC",
+            "nextheight": 608,
+            "nextwidth": 1555
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Colombia - A Neighboring Friend"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The first time I traveled to Colombia was to Bogotá back in 2019. We explored the city and the Museo del Oro (The Gold Museum) over a short weekend; it was over too soon. The second time I visited Bogotá, I attended Devcon 6, a blockchain developer conference held in April 2022. I barely had time to explore much else, as these conferences tend to be quite exhausting. But on the bright side, my Web3 friend Domingo attended as well and invited me to visit him and his wife in his hometown, Medellin. Soon, I took him up on the offer and got simultaneously introduced to a bunch of cool Colombian brands. Here are my favorite shares so far:"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "VÉLEZ"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Vélez is a leading Colombian leather brand celebrated for combining artisanal heritage with timeless design and innovation. Founded in Medellín in 1986, Vélez crafts handmade bags, shoes, jackets, and accessories that showcase expert technique, rich storytelling, and a commitment to quality. Each piece reflects sustainable values and a dedication to responsible production, blending the legacy of Colombian leatherwork with contemporary style. The first item I got from the brand was a men's backpack, with a sleek design in refined black leather and neon lemon accents. And apparently, the only backpack in the world that would fit my oversized laptop. It is an exceptional piece of leathercraft and reflects the quality Vélez continues to offer its customers. The clothing line has expanded as well, and makes me wonder what else they have up their sleeves."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Website |  "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.velezartisan.com/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "https://www.velezartisan.com/"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/3e5013dc365d9b736d7a3111ef8e4f5d64c59d57a18a0f06208b6d53993c0077.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 967,
+            "nextwidth": 2000
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Latest campaign by Vélez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Silvia Tcherassi"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Silvia Tcherassi is a name that rang a strong bell when I passed by her boutique in Bogotá. The colorful and vibrant prints stand tall against the otherwise relatively dry cityscape. I took a look but didn't have the opportunity to explore her designs in person. Hence I did my online research and next time I visit Colombia I will make sure to not miss out again on this trailblazing Colombian designer who effortlessly blends elegance, modern femininity, and Latin flair. She has been known for pioneering “casual luxury,”  and to no surprise, her garments have graced the official runways of Milan and Paris Fashion Weeks. She founded the brand in Barranquilla in the late 1980s, which has since grown into over 15 boutique stores worldwide and partnerships with premier luxury retailers. Clearly, Silvia Tcherassi has set a new standard for Latin American fashion, earning some of France’s highest honors and inspiring a new generation of designers with her commitment to artistry, sustainability, and narrative-driven style."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Website | "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://silviatcherassi.com/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "https://silviatcherassi.com/"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/2e27822f77ada4eaa24d572ebae716741e293d058644b2eea531ecc69b0441ad.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 430,
+            "nextwidth": 860
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Loto del Sur"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "While not a fashion brand, but a lifestyle and cosmetics brand, Loto del Sur stood out to me right away when I first saw its storefront. The brand is well-known across Colombia for specializing in botanical beauty, fragrance, and home care products inspired by South America's diverse landscapes. With a philosophy rooted in natural wellness and sensory experience, Loto del Sur crafts artisanal formulas using native botanical ingredients and time-honored traditions. The brand offers luxurious body care, perfumes, candles, and skincare essentials—each infused with rich storytelling and a deep respect for the region’s biodiversity. Renowned for its commitment to sustainability, authenticity, and sophisticated design, Loto del Sur has also become a staple in my household, greeting friends and visitors with fragrances inspired by the spirit of the South."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Website | "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.lotodelsur.com/cl/es/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "https://www.lotodelsur.com/cl/es/"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/0e2e4b16e893295dbadc72151ab80562bffa694e33bab9285ed1e27c18dafc58.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAANCAIAAABHKvtLAAAACXBIWXMAAC4jAAAuIwF4pT92AAAD+0lEQVR4nE2Ty2/cRBzHHXvH4/FjZvyasb272fW+swnZR3abTTbdpSHNgyrbpiFpISRKo0BACKhUpSoUDqgHpPYEIqitBELKoScOlGNvlAMSVw4cEBXqHwD/wSJ7parSV5Y9sr+f33e+YwEAUYESiiUDKQHEBJAgjBZlICEIFAhGN61iqpb1DQQy3JrOBZ6JZSABEL0GgCRJ4gu9/CjIQFKgpCoJDQIQuUcaAQCI1kcAA8EUM4muIAhMrGINuVgrWBhBAGNAIjYVX8JEEkVhNLuBAIIgAUQQKUKOZjcQVJUEjEmMaIFpcKLahoIRCLDCkVzxrBKjojQGoYjimUZ78CKEoCqRO9UhBIlRGgUCXZWVGKAqCQPBeMxEiuprBb6UYVMurXGrG9ieBscEocToQo5jVR4pDh2ZyDFDwAhQDRINykASxTFBECRxTAYS0SNfA0GiK1iVzfja8K1+0im7eC1ki4F9o5PbnwkzLnENyIlKMTIxYtTQY8wohEB1xcIIqzKCoJB0fjhc+ee7T1Z7TUEQHKLbRPMsg1tYQ/Dmau3PO1cul/wWM9fG3Ro1nt/dH/5yb/jTZ4fdsigInoWTzOQWJgaCcLTbosBMw8QIKQlTk7/d7f3+5cHwj9PhX4+2uhUefUC4jRk1vt87O7x/eH+jeS7tZk1jKeQ/v786/PHz4fPT4ePb/311basxrkE57zvMwgqMGh2dLsGlBkbAiFXldCbjli39o17p2TfvXe1WTay2Qu9kc+bfe1ee3dk63elcmghmU87tldqvn24/+fD1344Hj/a7X280Hmw1m0nbIbpnYTkRdQmjRoGAVdnCKtUVoisQAqzKzDQCZvZD9vj6IBc47Sw/qCd3qv47zeTFitdOO/2Qbdcz1/uV3Wa2m3IGZf7umcxKni3nmYGArSkw/jmiIg1FoBhRXRn1QzHSVdlz6GToBw598NbcycFSp+DvtvMtRo86ufVq0E7br2X5hSJ/NeRTnlVmtB5YU9ycTzurBZfTKEGa28W0n/TsShgINtFofEIcojlE4xau5/1Xct5k6NeT9tPj9S82ZvshWw7dk+3O33f3BhP+co73Mm7ewhlTzzskZ+OCQ6a42cs4W3OVuWrYLI23Ktmjy4s7K/OCTXSKkUuNgNEUN0tpNhn6s+X0pU65VfA2q/7TmxdvnSveaKeP5zOnb88PJvwKozkbhw4puaTIzNAhFU5LLukV/aMLne3F1rX13pvLs5v9xtWlM4JDNJdq5XFez/vlNGtXUjPFYLGWfaNb2V+qTafcjxfCJx+cv3U2/3CzsVrgBRcXXLqzUJ70bY7VgOqBaaRdXPSsdsE/38jvrXX31rqDhenpfFBK8/8BHqmkXjxbIaUAAAAASUVORK5CYII=",
+            "nextheight": 608,
+            "nextwidth": 1555
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Brazil - One Step Closer to Heaven"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "For all these years in South America, people just assumed I had been to Brazil, when in fact I had never been until this year (2025). We had planned a trip for my birthday in November 2024, but due to a family passing, it never came to be. Instead, we rebooked for April this year and then spontaneously met up with friends for an extended weekend in August again. So what had been neglected for years became a staple in 2025. While walking along the Copacabana, we discovered more than we anticipated. Here are some of my personal favorite discoveries:"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "HStern"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "HStern is not a brand you want to miss out on when visiting South America. Their jewelry pieces range from haute elegance to contemporary wearable pieces. Headquartered in Rio de Janeiro, Brazil, they are globally renowned for their highest level of jewelry craftsmanship. The luxury jewelry brand  was founded by German immigrant "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/Hans_Stern",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Hans Stern"
+        },
+        {
+          "type": "text",
+          "text": " in 1945. HStern elevated Brazil's native gemstones, such as topaz, amethyst, and tourmaline, to global prestige. Their catalogue is organized into distinct collections, often featuring vibrant colored gemstones, organic shapes in contrast to architectural design, but always with an innovative spirit. Today, the brand continues to set trends with its first island flagship store at Lima Airport. It's beautiful, it's open, and their staff is extremely welcoming, even if you just want to browse."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Website | "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://hstern.com/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "https://hstern.com/"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/05f99caffc64e309b6acef83adbb1e700d98303b2c013870d8715b4632e64c18.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 556,
+            "nextwidth": 1080
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://adorojoias.com.br/?p=23546",
+                    "target": "_blank",
+                    "rel": "noopener noreferrer nofollow ugc",
+                    "class": "bloog_post_title"
+                  }
+                }
+              ],
+              "text": "Gravity by HStern"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Marcela B"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "When strolling in one of Rio's malls on a rainy day I had to look twice discovering Marcela B's store. A minimalist boutique with a native touch is the best way to describe it in a nutshell. The Brazilian fashion footwear brand rooted in Rio is renowned for its striking fusion of local artistry and timeless sophistication. Designer "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.marcelab.com/p/sobre",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Marcela Basto"
+        },
+        {
+          "type": "text",
+          "text": " is the creative force behind the label, bringing an artisanal approach to accessory design that blends traditional craftsmanship with contemporary aesthetics. Each collection showcases a dedication to handmade techniques, playful yet refined designs, and materials that reflect the diversity of Brazil's culture. The brand's boutique in Rio is a destination for locals and travelers alike (now including myself), offering an immersive experience into the world of Brazilian craft and innovative shoe design."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Website | "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.marcelab.com/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "https://www.marcelab.com/"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/4228e0ce2c1b2524de96be6104b2cc7629d04179755e3267ffca236b3eee7b29.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAANCAIAAABHKvtLAAAACXBIWXMAAC4jAAAuIwF4pT92AAAElElEQVR4nG2PbUxTVxjHr86RAoGCBWzwDRVRlFl1vlsy8IUXQ42SrQy0cVNXJuwDxEhFibrZDqcQUEuYivLmhtYZY8cczoBF27AgouimTcu993jOufe2997eturqTIxbKPHDkv3zfHhykuf/Oz/CyzGWrs60BRlZ63JXqzMJgoiURZxtOs1jSLmcks8TevXScevKWVP50QrtAf3W/LVpmzLT9u5Yf/2imWMhpF0Sz/gFzi/+z0gCS3hYtqP1wvyFKnV2rmrlWiKcU/XHeYxJ91NJCgN+u3zGWGasLDLot+RnztuSvWDfzo3dl85xzLMxgMD6RY8ksJLg+W/72COBARhwOM4fLb3WuKfpoPbz/IWFmrw7t/tIt4saHfWFDew9XS2m8m/3lhwq127JXlS4bmHVztyb11oZDADl9PEev8gHJNEn8uOwcV7AJ/hFnsAAjwzaH1qMvrtmdMM00lXdUF3q/OOx++kTQJJhwAv7jR9bjGWmypKjFcXa3GXaXFX1F/m3rJ0MpgHlDH+cZzF8GZRCoZBfEgUv+zwgMZDmWYYQOO+N61fLdJpTNfrrZoPzl5PtRv2dHitNUmED7q9Q0Nbded5UbqwsMlZu21awenvBsoP6gv6en8IGLsHLvQ4Fd+zcpdPphu3WoMC8ffNa8gm79Pr91fsJkefb2jrei1EkJM+anpL64eLF69cuaW48jhEi3W6fyL0MBfqs7W21Xxkri2r36XSa1cW5qprSAlvPVe4dIPQi8P2Zs3k56mLNio3r1JaOc1UGw4y0+WuyPiJ4j/dKV6dSOWVqyuzU9CWqFdnvxybU7DewAJJutyCwwefSzUvmFmPpNxXaGn3Bl9qs3VtXHt6z2d5rZRkAaTfv5QI+4Z+3b/6W4O3em7pd+qTkZGLCRLkicU56BoEwNzxgU82dSUyYFB0pm6xIjIiIqD1czdCAJkmvh+F57vFQv7X5UJNB12258GCw/8Bn+c11R0SRA7QL0lRA8j16/KjWdOR8U0O3pc1qaU3/QBUljyMIovjTIgJCSFFkVWlJjDwuPjEpKkYeLZv4g7keIxZQFIMBw4BAUCor2Vq5ozD0KiTwzMebsrZtWOX8cxgjmnQ9CQYCt3us6jWr5s1LjZRNio6JSkpKVCqV8fHyqtIiAiGEMNP7q1WTvXzqtBmKJGWOetnD3x0QQAwABqMcon5uNectUOatzxx9OnJvwFb8iSYjOXp33pp79l7S+STg8zU3fpejXp6jXroyY/aS1ORFsxIzUhRL50xZlJJAYIzHJAC8fLF1++aNmszll9tbEMJwrB1yDHw0eFezNFU1d9rX1RWDjr4Hg44Bu818utGwr2LAYaPJUb/AN5w8qZyZOmX6rOh4RZRcLouNlcXGyWLjoicrCIZhMMYYIQDh0P3hoaH7AI4FIcRAxOFnLpfzksXSb+sDFEmTFKBpBKHX4xVEASEEAEAIjQwPd3S0m83mhoaG+vq6urq6EyeOHztWazIaCZZ9h4CICQfCsRuMMBP2QAiJouDxeMA4OcwGANA0Pd6OEWIxI/B8eARBEHgvz/PjG/8vCJMTof+4WvYAAAAASUVORK5CYII=",
+            "nextheight": 608,
+            "nextwidth": 1555
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "One of my personal favorites from the "
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://www.marcelab.com/signature-collection",
+                    "target": "_blank",
+                    "rel": "noopener noreferrer nofollow ugc",
+                    "class": "dont-break-out"
+                  }
+                }
+              ],
+              "text": "Marcela B Signature Collection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Foxton"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Foxton was a spontaneous surprise we came across while walking two parallel streets from Ipanema Beach. Something you don't expect, but when it happens, it turns into a longer and more memorable stay than expected. While their cuts are pretty classic and, at least to me, feel quite unisex, Foxton is, for good reasons, one of Brazil's leading menswear brands. You can feel the commitment to quality, comfort, and timeless design even before you fully enter the store. I was not surprised to learn that some of their staples use \"Pima Algodon,\" the finest cotton fiber available, sourced from Peru. The brand's philosophy emphasizes premium materials, keeping its cuts classic and highlighting uniqueness through smart details. Foxton is an excellent reference in contemporary Brazilian fashion, whether for women or men, because I ended up wearing their pieces as well."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Website | "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.foxtonbrasil.com.br/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "https://www.foxtonbrasil.com.br/"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/8855fd81cdc84a3136a6627eb9fa49deab688806e44d83592e5f8c6b6047635c.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAANCAIAAABHKvtLAAAACXBIWXMAAC4jAAAuIwF4pT92AAAE+ElEQVR4nAHtBBL7AGluXmFlSV1jS1ZfVZyfh4iHbaWmieDk1NHLr/jqzISDdwIIBwYNDQIIBrKznriykWJdSENBNyMlJW5oXignIRkZGAgLDAYHCAAAAS0uI6eggzI5MwEDAy82J7a0l7GrjwCKinann3+IhGA6Py93eWiTknlZX0W7uaKLiGba0a7Ewq4SFxIECwwBBQQ+RTnNx613cVxYU0CGgnpuZV0ICgkhIBsWFxYREhAAAARDQC+Qh2cCBwcQFRJ5e2zw9d7Z3tQAYGJPn5h4j4lmTVM6bnBZfXpfiYVkxLmLp5910suk//fUOz81AQQEBwwLDxQTt761kIl1cmlSVVBHQTUvTUE2ODAmFxgXFRcWCgsLMS4nZl9PAQUGUVE90MKWqKeR39W2AG5wWkZMPVpgTLa2pcXBpGxrTqiihevctv/sv9bFlOfXn1RVSAEEBAsPDwEFA3yFg62nk3xxVi0xJEhAOEI5MiclIRETEg4RERsdGw8SEAMJCAUNDV5dQvDfrdTXyrKqlACelXaUjG6aknDTx6Hr265xbk5CTTitp4fjzp7byZ7g0aqAfGMIDg0JDg0HDQsPFRJ5cl6AdV0jKR04OC8fHRwNDw4JCwwDCQkMDg0kLCwfJiQqLCRKSTlbWkleYVdqbV8An5RsoZZtqJxup5tsw7SCzryJfXhVp5xtzbmHx7aK7tqttKiEGB0XAQUEBAkHAggGXVdGi39nLDEkFxwWJSMcDg8OAQUFDA4ODxAOICw1O0VAQ0UzJSkgFxsVDhENDxIOAHp3V6SYcqqecnRyUqOYaPHan9nEkrmnd8i0fsCyetnGh9LDj3x8aTtBQEFHQx0kI0lGOZeJbzE0JQsQDhkhFxkfGx4hHwkKCgcIBxMeJxUbHRUXESsuIx8jGhYZFRYZFQDCsoOypXV3d1VnZkevn3LIt4HXwoutnGzmz4Ps1YzPvoL/6qq7rYMWHBoZHh0KDw9LSj2Ngmo9PC8KDw0NEw1MVEwcIyQNDgwYIRkpMyoWGhcJCwoNEA8UGBMUGBMUFxIA1sWTd3RRdHJLw69vvqx5vq53y7l8tKNutqhr4M2N0MCT9t6n1sCKHiIYBgwLAgkHSks9gnhiU08/AQMCKCkflpaJMkVMaWhSjYtyZmlbGBwaExYSExYTFBgTFBgTFBcSANrPr7euiruxi8i2fMi0gObQm+fUpsW0j8C0jv/sv//3y//3wu/YnWZhRxccFwgODVJSRHlyXj4/MUhIO6iegpSOflpzg5CQd5KMc2ZrWSUtLBQWEBQYExQYExYZFBQWEwDMvpS0qH6Nh2mvonXjzpXGtozVxqfRw6Hm1Kj/7LT/7Ln/9cLz26SQg2RHRjYWGhM6OzFxbFpkYkyVjHGflnx8dmQwRlpZaGp8e2OPjHNATU0RFxUZHBYWGhQUFxISFBIAvbSQ2Mmlt62NY2NGw7SC4M+YvrR/wraJl49rnpdvtKuIwreWj4tlfnVca2RPHCMbKS8lXl1Oe3VdUk48Tks8GBcTMEhfQlpniYdsdndfPk1GJTU+GhwWFxsVExYSERMQAMG0f5+WcaafeZ6Uac++hsm6frmwca+ndWdnUDNAM4mEbYWEaWZpUYF5XYl+Y0NHOR0kHWtpWlBLPDQ0JxUXEhcXE0hie0xgZWVmUGJmVX9+ZUldZxYiJxgaFBQXEhATEIOM1/lF92eTAAAAAElFTkSuQmCC",
+            "nextheight": 608,
+            "nextwidth": 1555
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Bolivia - A Warm Embrace"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "2025 marks the year I visited Bolivia for the first time. While I came close once, being in Puno on Lake Titicaca, I had never crossed the border before. My friend Ceci, who is based in La Paz and a fellow Steward at Unlock, invited me to Ethereum Bolivia, which was held in Santa Cruz. There, we went for a stroll through a nearby shopping mall after lunch, and she introduced me to some of the brands listed here. So most of it, if not all, of the credit for the brand selection goes to her and her elegant fashion taste:"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Liliana Castellanos"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://datos-bo.com/cultura/la-moda-una-industria-sostenible-en-bolivia/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Liliana Castellanos"
+        },
+        {
+          "type": "text",
+          "text": "' store was the first we saw when we entered the mall—an elegant, spacious, minimalist boutique with a strong focus on evening and cocktail wear. I instantly fell in love with a black short alpaca cape and couldn't let it go. The Liliana Catellanos brand is named after its founder, renowned for its sophisticated use of alpaca fiber and similarly high-end textiles. Each piece is produced with a commitment to sustainability and ethical practices, ensuring minimal environmental impact while supporting skilled artisans across generations. The brand showcases continuously sophisticated collections featuring unique fiber combinations and timeless, elegant tailoring throughout their showrooms. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Website | "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.instagram.com/lilianacastellanos_oficial",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "https://www.instagram.com/lilianacastellanos_oficial"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/9623ec7660d00a44b27e3adaddb022bb62e6e93409b20972e47252da8b22f8b6.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAANCAIAAABHKvtLAAAACXBIWXMAAC4jAAAuIwF4pT92AAAE+ElEQVR4nAHtBBL7AHM9JIhNKVM3IG1VNWJHOIxSN4FMNnFBK1gwF4FaPVpBNCgXERgPCSYYDjggFDsaDjgbEDwnGCEXDSEXDykZFj0jGmI4Jmg/KH5ZRGxYSmlWTIdqV3xiUXZiVF9KPjwuJgB3TSpvVTR4WUG4iXFxSDiPVz95QyeBSyuNX0BHLiQ+KR1FMSJALiM+JBdAJhlMMCFJLR1ALB83KB9JNCRXNytNMil4TDynaUyGV0FRPjmvfmOnbE+laEueYEaKUzlMMCMAclY9j15EaUU4vIJloWpOTSQPn2M9e1Q9WTgmSCkZSTQlVD8vWkMvZkYraUcwaUcwZUQuYEs2WEQxW0UuPx4MYDIdbT0mgk0yVzsxV0I766WAr25PmF9DnWJDgEw0akIvAI9cRJxiR3NMPEouJc2FX9G3qNGpmrKLfKBwU3ZKMTEnIlY8KWxBJnhLOHtRPHdQPXpQOm9MNGxPPVNAOTYcDFYpF4BNMKRvR1A5KTckIsd9W86cgap+YpxlPpxmP4RUNABmPCmMWDiFUzSimJX7z7P/5tLo6erx7Oygl5NPNSg0JBtJLxpeOR97SS6RZUyfemq+nYx+XEVeQC5MMCEnFAxMLCJdPS6YaE1MMydLMizYiWX36N/7/f2vmIh1UTxmRjUAgEcoglg+lXZj1NHR5d3Y8uPW5ePi7ejkv7m5ekw2cksrRTYfTTQldUkyiGhVyL218+7qdmZaSDEkTjksHw8Jhk8zvXlNvYNbPSYcg2hg/bSM9ujg9Pf52cnAnGdJXj0oAE0yJGlHNsOYftTLxcG7ueXk5evm5eXk59fAtJlpP1VEMGRQQGdOQHRMPINmV8rCu+Te3Yh3aUk1IFVCMiYbFzQkHVA1JHdUPU80JYhzbvHQu+/m4ezq6unj4pFuW15BLQBKLRqKYEt+WEKvp6OZiYHAs7Dn5eTe29zZ1tiMfHFlQzJ7VkJfRDZ7U0B9VUaFfHri2tp4Xk1RPitNPC8qGhNIMCVSOjBsTTyNYkmbi4PLxL708/LQycbVz86WhoE0IRoAQCwfNCYiMyAZjXlt5dXM1MW81NHR6uTk39vevb3ElWhUY0Y0VDwwTjQpOyQbPDU1iHt3YkY1YEg7Tz84Siwej1lAwIRiz45nt4pwv7Ouz8fF7+vr3MvF4dLI0ruwQiQQADYmHzUkGZZnTbyEZaKJf7Sqp8q9uZaSkru4udPR1G1jZkg0JG1VQF4/LFg8KRwWEkU0J4NoSHxjSHRgSz4yKE42LH9jVotpV6iSise+u9vV1eni4tbOzNHOx6udkks3HQBTOyldRDR1VkZoUUhpTkSba1hdQjsAAABXVVXIxchlYmUjGBFBLSIoFxEpHRgOCQk8JRszIBMoHBEXDww0HxdmPi16VkaGX0yvmZHLxcLc1tXi29vd1tnXu7KMd25RNygAZVRJWFFKTD43cEw+o3JciFxKMR0YCwUGCgYFlY+PY11fAAAALQ8DNQoBKg0CDQcHVjAeHQ4IAAACAAAANBwRekkxeUo2pGpOkXtxSENDpJ6b49vc0szStYRyqnBWbkc2AEY6MEY2KDwpHHtQPE0yJ0IvKSAYFwsFBQcCAltJPWRZUQAAABIGAQ8DABQNCREODRkRDRMOCwcGBQABASQYFjEgGzMmJEcyK0oyKgAAAIuFhdHMztDQ0mlSSmlCNEkxJ8rB43T5g5zoAAAAAElFTkSuQmCC",
+            "nextheight": 608,
+            "nextwidth": 1555
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://www.instagram.com/lilianacastellanos_oficial",
+                    "target": "_blank",
+                    "rel": "noopener noreferrer nofollow ugc",
+                    "class": "dont-break-out"
+                  }
+                }
+              ],
+              "text": "Check out Liliana Castellanos' Instagram page for more images of the collection."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Luis Daniel Ágreda"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Luis Daniel Ágreda was introduced to me by Ceci upon my return to Peru. While his Instagram account serves as a digital lookbook, his TikTok is a valuable resource in Bolivian fashion education. Ágreda is an acclaimed Bolivian fashion designer with more than a decade of industry experience. Renowned for his vibrant creativity and keen sense of style, Ágreda's work celebrates Bolivian cultural heritage through distinctive, author-driven designs. His eponymous label is dedicated to producing unique pieces that elevate Bolivia's artisan traditions, blending contemporary trends with the rich visual universe of his homeland. Ágreda is recognized for his passion, innovation, and dedication to modernizing Bolivian fashion while staying true to its roots. His Instagram account is more image and fashion-driven, while his TikTok is more focused on the story-driven elements of his design. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Website | "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.tiktok.com/@luisdaniel.agreda",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "https://www.tiktok.com/@luisdaniel.agreda"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/598e523ace72ad33fe01f0e2fc80914fae1bafbae5df569835b4d720b08054fe.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAANCAIAAABHKvtLAAAACXBIWXMAAC4jAAAuIwF4pT92AAAEuElEQVR4nDWT/W8TZQDHz5ioMSaSGEUTfiQhMWpiAOMLPyAxsIkiP0iQCMIMMIZjLBuOTdgG4niZ29jYS3ErlNFJsWvXUUthK2XddttK37hr7+55+jz3tutde7213WC6iNFgiPr9Bz4/fD5fQoBAhEBCnKHOjrhd3e3nDS2lSqImCzKPZV6MkCTx/1a89OxrLz5FEMTWNSvntLSEBQnjRDQSC05NkZOIpbl4HNBxxHJJAJOJ+zBOESICEgIiZH5ffPBtxYHNGz5YnF/QJDE9KyoC1lOafWBgOUHUVeyiJuw54M/zgdioJXbbkpaxIggiRBhw9kumko/ejZKTAgCIA1x0ivYPBu09SYYhJIxncVIRBQVQM9cuUB6LwoR0VcsoiirLsiBNeKyUpyszbTWoGwbnS9NeJeLQgS9JWvn4tCSqgIo2H9xZV/S25eg2T8v+X9sqyIHmmM8GI0HMAULCvMLjtKbF/cOk+cyY6eTdS+fyup5VtbQsgFvdyHkc2+ti5lIhYF7MYx1OhCzVjOME8LahSZuEuGSCvt5cb22u7tyzxlK21ln/KYoEZDnNQ8gDjpB5XhF4XZ+jvP0zv5z2dpb7fqotZLOGpmk8vG+pjJnLmGs1jLUiQw3/uZQpyPfo/kq2v4KxHmavVXGuJsyxo9YOy9FtzbvX2Y4Wk1ePBUzlMDKuiLII4b8AIasbd/oanWf2ujuq3O2H8nrGUBWVB1HLkYj5IG2tjvcf1qnhR0vZhzojec/yrnrkrAf2GtZ+DFChcMAfHnXYuk4XrXru6sndk7amke6q4NAlAXBPHCiCkEmp7vZa59mvHW0VXlPjnJZ60hKfpKw1MXMpffVQ4kqZMjMwrzEFJYI955C9Dtjrga2Wc5xgQhOAYXkscDT1+dqVFe8s663aMtxcxkWnMUsTIkIyj9OplKen0XqqZODcN7Hbtnw2m1VnNQFNdR0Odh4K91Td6y5nfJdx0KGyXtbdhOxVkrdBdNfBGw1MiORoCtAU5jh7zc6OT1YefP9VV2ulhGEyQREChDKPFR5e2Lu+aduqjj2raf9QPmsY2izPsOUvf2za0XK++LvyZZucLb1dpbXfF+2609blO9Vg2b59qLqMNP1AkwGOjsI4DeNUb8mGL19/oWzTG3w8hFkmmbhPYI6VMBQR17Zn3enPVnSVvBkeHZzLzuV0lYtQXzyzvndf61ivg/a4CnI0OXFr//LNVw5YmoubSp8vMu1rPfPVxfDYOEuF2VgYI3yztc5UucM3eEWAANCx/46mzs5qguhqaYiMDgYGOvSUaGSNfD6HaOA3m3/LRP96yD7+W1rKhB8/gjcvdpzaXOvrtCHS/cd8ou94T8AzwlKheDiIEJp2/TxuaRV5HsZpkKARyxCGbizML3Iz4+72+hSGM47L8wsPcsZcwSjkjLmcQGbokakhe9eRk2f3HR9s7ctwd1UqsKhTS5nYghJlJj2RSTKZoFE8LiI+5HV6expFhHkAeAgxQoSRzedz89zMBEP6NQHRfpehGwWjYOj5tKrhoGvwx5rS1W+9R7zy4dMbi5dvudF6Pgf9i0rY09ddtnErJG/JgigKssRLIsIhrzM2NiJiXuQFEQsiL/wDbzV3DeSj4XkAAAAASUVORK5CYII=",
+            "nextheight": 608,
+            "nextwidth": 1555
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://www.instagram.com/luisdaniel.agreda/",
+                    "target": "_blank",
+                    "rel": "noopener noreferrer nofollow ugc",
+                    "class": "dont-break-out"
+                  }
+                }
+              ],
+              "text": "For more collection images, visit Agreda's Instagram page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "WEISE"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "WEISE Atelier is a Bolivian prêt-à-couture brand founded in 2011 by designer Ericka Suárez Weise in Santa Cruz de la Sierra. Inspired by a three-generation family legacy in haute couture, the label is celebrated for its meticulous handmade craftsmanship and for creating original textiles in its own atelier. WEISE’s collections embody a vision of wearable art—blending tradition, innovative textile techniques, and contemporary elegance. The brand’s signature style features intricate details, structured silhouettes, and a minimalist yet expressive aesthetic. Recently, WEISE Atelier earned international recognition, winning “Ready-to-Wear Latin Designer of the Year” at the 2025 Latin American Fashion Summit in Miami. I wish I had been able to see their sculptural pieces close up, but until my next stay in Bolivia, this will have to wait. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Website | "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://weiseatelier.com/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "https://weiseatelier.com/"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/77b23052b50e17bcc4462f8cff0ce1f4c165231f7765cf6e97b8be935979b1d7.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAASCAIAAAC1qksFAAAACXBIWXMAAAsTAAALEwEAmpwYAAAE9UlEQVR4nG2Ua2xTZRzG3wT8pBAkAYPGD3j5IFEDAs4PU+OFECQSYIxLQJg4SGaCCpFxv5MtOC6DdaywLZtUNthYh+1SN7qOtnQ72tKuPW3POT3309O3p6enLXSDuSBJTXu20qHJ+/HN8/s/z/8CHG6fw+0b9KAIGnSiuMtP3MdIL8l4SQalWD/FYawYZARClHw0D6ZNBwBs3bLBHSQZKJOiVPhwHmJcJMiEUZr3hbhhnHNhNMip+5Bh/wQgSLiDoUKAnw2jFCuPjm/ZtBEAcPjb1Sd2lHYbDHziIc7D5wH8BAClWA/JOVWAqo6gwaw6RrkxSlX30dnyMVbE+QgZjc+aBn4pW+6+UV9dsdnt93NykoYxGsp0gRWchzgPUTrspzgvxbpJFqiFq+Go0l6S8dE8SvNZdR7inCjIyV7rIABgw5JXarevbD9zLPpwjIMyC2VWUvKPhjIlxlSG6sNLMkCNRa19GKdyhfNBRsgVDkMCxHg4ksls2rYdAHBg9ftFM8GfQzZOUngpwStpTk7mn+qGhrLKwFgRpXjwXCx+ivezvPqDhjKrpEmairAB040rtzT7btcftHddtrTVDJt1SYlmWAamHvFKKqykhBwj60NSSFEicnGhdA6Qb2m2OfSkuqQQQsR5rxdzmf02vcK6qPu95P3eKInQSE8YtROIgUAMAacl+mAUJkd4JcUrKS6XFTUJwFgRTEirL5e7OhsMjJvaL9puaw0tZ/s7tTHSmWQ9InqXRgwx0kk4zXe7tUPG5mGzrkd3QVQewNRoFqCamGw7SoenAFR1nI/wyUd+t93UWuUc0OtqK2/WHQwiJtptHu69dq+j3mO+7tDXe61d1u7LiOmaveMi0t8dH3+qAgoZUx1Mls/IKa/XZenQ2AzXnP2dxpbqs7tWNp/+wdKhtXY1/6G7ZGo9d+fXKsTYGBzqGTI2DRmbOuv200JYSj/OmyDEGCFKATaSA+SizwP4RLqj8UzD8Z0W/VXzzVq99sj53atObP+i5XTF1ePl2qPf/bjq3dZT5YixETE2Dhoae3U1dT+XuBGbPPbPs1ZDmRBjARZOAeCcSIgxGsY0B8saT39//cL+7ivHujQHNHtLdi57/ac1i2r3bT2w7fOvFkzfvPRFS9vZ/t9qzG3nDU0n6yvX3dHrEk8ynJwoBGAcBPnhUQE0jAdCIe2RrYamk303NS3VuzSV68o+nfMOACULZ1bvWHFoY9HH88DSGeDy/tJbdZV9rVU9Tcc0e1cPGNoTTzKFDkJCFOcizwDZfDiRlVMuF6I7t6ev/WJrdcXukkWlH8764GWwbMGc2j2bT5V9aWquaj1T+dkbM1a8CRoObfFa2xz6S4fXv3db15B6OgFgYJyG8f9zkL05MsZyGMP4ggGHw2qzD5QWL/po7gt93deNnc1rFs+7Wr1PiYf3fvN18WsvDVrNDEsEUVdb/fFBu7mwB2RUxvkoNuGgYIpCQnaBaUlh5VQ4NSqPjkvpsYaak/a+rqMV65fMBuXLF/pdtqG7RqfHM5LJSOnH0ZG/lfEMTI0WzmhIiGIc9NH/WbT8XVSvCiPFWUkJeP+y9LSvLZpf/CpYWzTfbGgT2ADJMZFkWl1gQU6EJzdZba8KQKmpi6beiUKGWtGgo3/A0L6++K3Fc8Enb8/+XXeFITwYiUfyF2Ly3uXuRCwkSDgfDTKinxL+BXOLIcQzXA6RAAAAAElFTkSuQmCC",
+            "nextheight": 1080,
+            "nextwidth": 1920
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "A Reminder"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "When Europeans think about the fashion scene of emerging countries, many of us (from the conversations I have had) seem to recall scandalous events connected with fast fashion, such as the "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.nationalgeographic.com/environment/article/chile-fashion-pollution",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "illegal landfills in Chile's Atacama desert"
+        },
+        {
+          "type": "text",
+          "text": " or the "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.earthsight.org.uk/news/fashioncrimes/summary",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "unlawful deforestation"
+        },
+        {
+          "type": "text",
+          "text": " that is connected to the "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.earthsight.org.uk/news/fashioncrimes/summary",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "cotton"
+        },
+        {
+          "type": "text",
+          "text": " used by H&M, Zara, and many more. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Seldom have I seen the general media or individual journalists focus on the incredibly vibrant, unique, and often sustainable approaches of South American native brands to fashion design. I hope this article serves as a reminder that non-native brands are the root of these scandals, which can lead to overlooking truly fantastic product and fashion design from here, produced very consciously and often giving back to the environment they take from."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "South America is more than an emerging voice; in my humble opinion, it is a wellspring of heritage, craft, and creative vision for the global fashion community. To designers, consumers, and brands worldwide: look to these lands not only as equals, but as an example of well-rooted inspiration and master artistry. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The future of design, among other elements, is richer when we step beyond borders and welcome new perspectives together. "
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Support Me"
+        },
+        {
+          "type": "emoji",
+          "attrs": {
+            "name": "pink_heart"
+          },
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If you enjoy my writing, please consider supporting me. There are several ways of doing so, and not all of them cost money:"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "start": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Subscribe to "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://paragraph.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "this blog"
+                },
+                {
+                  "type": "text",
+                  "text": ". Thank you if you have already subscribed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Follow me on "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://warpcast.com/stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Farcaster"
+                },
+                {
+                  "type": "text",
+                  "text": ", "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.youtube.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "YouTube"
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": ","
+                },
+                {
+                  "type": "text",
+                  "text": " and/or "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.tiktok.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "TikTok"
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Get my "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://app.unlock-protocol.com/checkout?id=dee43974-75e5-46a3-9c77-748e091779ad",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "free or paid membership tier"
+                },
+                {
+                  "type": "text",
+                  "text": " powered by Unlock Protocol (it will unlock parts of my WIP website)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Leave a tip using the recently implemented system here on Paragraph by clicking the \"Support\" button at the top of the article and leaving a tip. Thank you if you have already done so."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    }
+  ]
+}

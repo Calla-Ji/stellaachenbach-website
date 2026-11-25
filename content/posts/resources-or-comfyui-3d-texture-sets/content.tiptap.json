@@ -1,0 +1,1273 @@
+{
+  "type": "doc",
+  "content": [
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Did you ever run into this situation where you just needed a quick PBR texture to finish your scene? A background mosaic, a piece of simple concrete, but it is not ordinary enough to just download from an online library? Well, I have encountered that exact situation too many times to keep counting. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "But Ubisoft heard us, the 3D generalists, and delivered an open-source, free alternative pipeline. A few months ago, the game company "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://blog.comfy.org/p/ubisoft-open-sources-the-chord-model",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "co-announced with ComfyUI (open-source and locally run AI) the release of a model"
+        },
+        {
+          "type": "text",
+          "text": " specifically trained to produce PBR textures. Its name: "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "CHORD."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Why Local Pipelines Should Matter to You"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "AI is everywhere these days, and it feels like new services pop up like mushrooms via social media ads. But here is a stark truth and a serious reminder that whatever you currently generate with centralized AI models (Midjourney, ChatGPT, Gemini, etc.), the IP does not belong to you. That means \"selling\" these images to your clients does not make them sole owners, nor are you. In addition, and to a total degree of absurdity, when using those aforementioned centralized cloud services, "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "you"
+        },
+        {
+          "type": "text",
+          "text": " are paying to "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "train their future systems"
+        },
+        {
+          "type": "text",
+          "text": " with your unique prompts, uploaded references, and design intentions. "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Meaning you pay to be exploited... "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "By taking a bit of extra time to run ComfyUI and CHORD (or other models) locally on your own hardware, you get a completely air-gapped system. Here is why that should matter for a professional workflow:"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Zero Leakage of Private Assets"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "If you are concepting fabrics or environmental textures for a client under NDA (non-disclosure agreement), uploading proprietary sketches or mood boards to cloud APIs is a breach waiting to happen. Local generation with ComfyUI or when text-based with "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://omlx.ai/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "OMLX "
+                },
+                {
+                  "type": "text",
+                  "text": "(thank you, Chuck) keeps everything on your own physical drives."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Artistic Ownership"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "Your generation data, failed outputs, and structural guides (like the image prompts you use to guide the tiled patterns) remain purely yours. You aren't leaving a digital trail of your custom workflow on a corporate server. If you add some image influences of your own to it, like drawings or sketches, IP will be guaranteed to be yours."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Consistent, Zero-Cost Iteration"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "Centralized engines rely on subscription credits and pricing changes. Running locally means once the models are downloaded, your custom texture pipeline is genuinely free to use, run, and experiment with forever. No cost aside from some energy to your computer."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Now, let's jump into how this specific workflow for generating seamless images and putting them out as 3D texture sets works."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "How It Works"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I compiled"
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": " three "
+        },
+        {
+          "type": "text",
+          "text": "workflows that you can "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://drive.google.com/drive/folders/1_IMpzEvqxoFD_5Jgh4OKgfGYz0ntTOSi?usp=sharing",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "download"
+        },
+        {
+          "type": "text",
+          "text": " from the link at the bottom of this article."
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "start": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "The first one is about generating a seamless texture by using only a text prompt. The two nodes marked in purple are the two you will need to install through the node manager. The first one is a conditioning node; the second is a VAE node for the correct decoding of seamless/tileable textures. Prompt engineering here is key; you want to be very clear and precise with your wording, ideally building up the texture with each comma you set."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "attrs": {
+                "float": "none",
+                "width": null
+              },
+              "content": [
+                {
+                  "type": "image",
+                  "attrs": {
+                    "src": "https://storage.googleapis.com/papyrus_images/ed5eb6764000afea3801b5609149063a68dc065bf25ac5cdf6f4c18acd6c38b6.png",
+                    "alt": null,
+                    "title": null,
+                    "blurdataurl": null,
+                    "nextheight": null,
+                    "nextwidth": null
+                  }
+                },
+                {
+                  "type": "figcaption"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "The second workflow provides slightly more control by allowing you to use both a text and an image prompt to more strongly guide the resulting image. In my case, I wanted to create a checkered mosaic pattern, but everything that came out was an organic arrangement of ceramic tiles. The additional nodes (marked in blue) enabled me to guide placement and ultimately achieve the desired result:"
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "attrs": {
+                "float": "none",
+                "width": null
+              },
+              "content": [
+                {
+                  "type": "image",
+                  "attrs": {
+                    "src": "https://storage.googleapis.com/papyrus_images/64ce08161405a099caad048ced0d3b87ae5dbf6d82a2feb154015893215fa97a.png",
+                    "alt": null,
+                    "title": null,
+                    "blurdataurl": null,
+                    "nextheight": null,
+                    "nextwidth": null
+                  }
+                },
+                {
+                  "type": "figcaption"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "The third workflow is the actual CHORD PBR texture generation workflow. I didn't change anything here, but if your PC is strong enough, you might want to consider attaching a simple upscaling workflow for a higher resolution of the different texture maps:"
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "attrs": {
+                "float": "none",
+                "width": null
+              },
+              "content": [
+                {
+                  "type": "image",
+                  "attrs": {
+                    "src": "https://storage.googleapis.com/papyrus_images/f3f85d08f8dcd3c2d7309b2921e8df1bf1dfe2165832f7cf1772b5db3cfbd398.png",
+                    "alt": null,
+                    "title": null,
+                    "blurdataurl": null,
+                    "nextheight": null,
+                    "nextwidth": null
+                  }
+                },
+                {
+                  "type": "figcaption"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "After you drag and drop the workflows into your ComfyUI user interface, it will prompt you to install additional nodes and models. The last time I had to download and manually put CHORD into my checkpoint folder, the same applied to the nodes. Also, be aware that additional troubleshooting may be needed. But first, let's get you set up."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Installing Chord"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Three steps are required to get the setup done when running ComfyUI locally:"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "start": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Make sure "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://comfy.org/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "ComfyUI"
+                },
+                {
+                  "type": "text",
+                  "text": " is running on its latest version. Usually, when starting the software, it will prompt you with an update message if one is available. It is available for Apple and Windows devices."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Install the "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://github.com/ubisoft/ComfyUI-Chord",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "underline"
+                    }
+                  ],
+                  "text": "CHORD ComfyUI custom node"
+                },
+                {
+                  "type": "text",
+                  "text": " from Ubisoft. You can install them directly from within the node manager. The search term will be \"ComfyUI-Chord.\""
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "attrs": {
+                "float": "none",
+                "width": null
+              },
+              "content": [
+                {
+                  "type": "image",
+                  "attrs": {
+                    "src": "https://storage.googleapis.com/papyrus_images/aca503e532219e37b33a627ce9bb99a665694d90af948fea8dda729ec67910c8.png",
+                    "alt": null,
+                    "title": null,
+                    "blurdataurl": null,
+                    "nextheight": null,
+                    "nextwidth": null
+                  }
+                },
+                {
+                  "type": "figcaption"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Download the "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://huggingface.co/Ubisoft/ubisoft-laforge-chord/blob/main/chord_v1.safetensors",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    },
+                    {
+                      "type": "underline"
+                    }
+                  ],
+                  "text": "CHORD model"
+                },
+                {
+                  "type": "text",
+                  "text": " and place it in the \"checkpoints\" model folder."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Load the example flows from the section above; they are all available in "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://drive.google.com/drive/folders/1_IMpzEvqxoFD_5Jgh4OKgfGYz0ntTOSi?usp=sharing",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "this Drive folder"
+                },
+                {
+                  "type": "text",
+                  "text": ". "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Fair warning:"
+                },
+                {
+                  "type": "text",
+                  "text": " the original Ubisoft workflow performs seamless texture generation and PBR texture generation in one step. I decided to break the workflows apart so they can run individually and will work better on less powerful devices."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "If you want to generate seamless textures, I recommend using a decent image-to-image or text-to-image model. For my example, I used "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://civitai.com/models/133005/juggernaut-xl",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Juggernaut XL"
+                },
+                {
+                  "type": "text",
+                  "text": ", but at this point, there are many better ones out there."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Now let's take a look at how these textures perform when being set up in Blender."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Testing Your Results"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I quickly set up sample files in Blender and, using Node Wrangler, added textures to a plane along a path curve to verify the quality. You can download these files from my Google Drive "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://drive.google.com/drive/folders/1_IMpzEvqxoFD_5Jgh4OKgfGYz0ntTOSi?usp=sharing",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "here"
+        },
+        {
+          "type": "text",
+          "text": ". I made sure to adjust the height/displacement parameters and switched over to Cycles GPU render."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/aac1eb4442d03ce33de77e790dd93ea40b3c10f1c5b18897d21eb7164e293973.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2064,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Cycles Preview of the Lily Mosaic on Concrete"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/7d4188ff24be960b68328cb35da1c6e4a5ac6203a8e11a10a6e56a14ab6254f9.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2064,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Cycles Preview of the Checkered Mosaic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "While I was pretty happy with the results, there is a time and place for this workflow vs. crafting a texture with Substance Designer \"by hand.\" Both have not only a right to exist, but the simple truth is, both must exist. Let me explain why."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Why CHORD Doesn't Replace Substance Designer"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "This is probably the most important message of this article: Fundamental workflows like designing and iterating textures from scratch with Substance Designer cannot be replaced by AI, not even locally run ones. And this goes way beyond the intellectual property argument."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Software like Substance Designer works extremely differently; they give you layered, parametric, and procedural control over every detail of a texture. You can tweak just one node and instantly generate dozens of controlled iterations of the same material, including colorway explorations. Most importantly, at no additional cost or energy consumption, which is still a mostly ignored problem of centralized AI generation (not so much of running ComfyUI locally, as I do)."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/c00b3fcc68ff3476e920eebbc9d490aa1b0bdc538798d82bd3da11209f1dc5d7.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAARCAIAAAAzPjmrAAAACXBIWXMAAA7DAAAOwwHHb6hkAAAFIElEQVR4nGWUW2gcVRjHB/peN3ZnZ/YyO52ZM2dmzjlzyezOZXdnZ3e7yW6a7JI0bZo2plWIFh+0WNoaFCzWqNCAKW2loJH6YOoNqlICVWovD5YqQsEHS1R8EFFYUcFiFawYmVkqij+GM9+BgfP//t//DKVpiqIogiDkYjKZDMOy2WyOplNMimEYlqZphkklUwzLsgzD0HSSZdn0/8jcJZvNptNplmX7W6pcLhOCOY7jcjmO4wZNa7jZKLpGvRnoBGEdOiWfYMsiSBZlVdMKdlEGgOf5fD4vCIIoilEhirIsQwgrlSAMQ0IIhJAQggmhgKz61S0KtnIizAjAMovdTqtY0oY6jVLJ9wKzvrVd9mrdVsMzvWpY27ZjT7k+hjBGCOlENww9KnTdMAyEkGEYGGMAgCzLqqpCCCmW5Qr2EM0kkzSdpGlBFBVFQQhDqKqqqigahLKqKjB6KYosCUaQa+/XiKlpGiIYYxwpjVdVVXVdxxiLoihJEoyhWDbtOC7Lsps2DQwMJIAETNMkOolE6UZxcNC2bWzYtm3PTEzUPFurT5f2Hm3Xg0bJtXXTsixd10kMQsiyLIRQJC0Sp8iyTGUymUKhkIwaoBOJhCRJhmHEn2umW+3OHpzae6A2+bBXqQ3XgonRDr9zodFsDY95p4OjT+H9hQBZhtXvoG8R/BcAACqVYhKJRCqGpmkAgKFHmhDGim5Db6hQaWmGH9bCVrvt+aVSudTtjFn14rHBZxe9ZbPSMnWbEKzret8iRVFADIRQURTKcQoAgFw2y3Ecz/OqAjW7JHlj1fKwH44J3pjod9Rw0vECp+i0W61areZ7vj9aOm2dWlCeUzzTJGbfov4BEML/zMBzi0ACPMdZlsUwjCQKRrFaCCescqfYmAa13f7W+2vjD5nlubC2tdnc0m63q9WqaqJJZ1sTDylIIbE//VG7rut5nk6iPvrjoYKg6rqeKEqiICaTSVEUTcvRS6O4PuW2d2vhpNWYMhuTemHENIuWZbquW6lUwjB0fNcruUEQRI7GMYUQuq5brYZRTEgUk6gDxw+KXiDJkYkpmhYEIYoa0eNbQnRdR5hEWx0TglVVBXHA44zpnZGR6Z3ThmlCqCKEOI6bn5+/fPny6vnzq6urV69enZubo/wIT5IkQRDuHRiQADAMIxpJLpdOpxmGycRrLpsTBLFYdOrVoGCZBOMMxw/ag0hTAJAMgkqeq8hgaWmp1+utxfR6vUOHDlGFQiEMQ1VRMMb3JBLj4+O+76fT6e3bd/Qj0e12M5mM4zidbnfh6JGXz7yyeHJp5cSx48cXz3x48ZnDDzw5/8jnn31064ebb7y0uG/fvpWVleWYs2fPzszMUI7jRJJzOQjhwMBAGIYbNmygKMp13X5h2zZFURs3bqwGwdNLx69fu/LlJ5e+vf7B2qcXX3/1he9vXrt04c0fe9+sr/965f239bvW90EIUZ7nWZaVz+cdx2FZFmNMxXAc1y/S6XS/0BA6fHD/7e/W/vzi+qsnFo/MHzjw6IN3fv7qzp3fbt/6af2v3999a5nneQCAdBdRFCkAgBgTBAHP8xPj47ZtAwBmZ2cNI7pzu3btyufznuvumZ3d3mmdO3/uj69v9D6+8MTjjy2ffP69105deufFtRsX19d/WThykGHToigK/7B5M8XHCIJQqVT6We7/TDDG+XweAGBZVjablSQpOliWnaDaGWmODtWnOiPdVsPEwBuEzVp59r7pei0QRTHqoP/E/A2AhXk8xE7BbwAAAABJRU5ErkJggg==",
+            "nextheight": 2064,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "In contrast, the double workflow stack at the core of this article enables you to generate \"quick fix\" textures. They can be used to finish up stuff that isn't in focus, think background of a game environment or a product shoot. They can be used to quickly iterate on an overall idea for creative direction and anything similar. It gets the job done fast, easily, and cheaply. But you can't make surgical changes or iterate just one tiny part of the full pattern. Well, you can, but it would be highly inefficient."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I like to think of these workflows as an intern that can crank out 50 decent concept iterations, and Substance Designer as the senior artist you still call for the cover shot."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Substance gives you ultimate control over each aspect of a texture with ease, and sometimes just with the addition of a \"Switch\" node. The program also allows creators to crank out several iterations without a sweat and at the highest possible quality. Not to mention, with more PBR outputs and higher resolution. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I figured the comparison could use a quick walkthrough between the ComfyUI setup and the Substance one: "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.youtube.com/watch?v=VokxUTGxZ2g",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Watch the full video walkthrough on YouTube"
+        }
+      ]
+    },
+    {
+      "type": "youtube",
+      "attrs": {
+        "videoId": "T64hzVrc9Eo",
+        "alt": null,
+        "title": null,
+        "blurDataURL": null,
+        "float": "none"
+      }
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "To summarize, I recommend using these workflows in ComfyUI to iterate on creative direction or quickly fix a problem, almost like a Band-Aid. For everything else, such as signature surfaces, branded fabrics, and anything where consistency and art‑directability matter more than speed, I would keep using tools such as Substance Designer. I put together a quick bathroom/Archviz scene in Blender 5.1 to showcase the tile pattern, which is the clear focus of this rendering. It deserves the highest quality as a focal element; therefore, Substance, at least for me, is still the way to go!"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/77661031c51012d31e84812fd66713ab327c6eea4e769f97c7fd64444d022ab9.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1080,
+            "nextwidth": 1920
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Bathroom scene rendered in Blender"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Files 4 You"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "All files are assembled in "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://drive.google.com/drive/folders/1_IMpzEvqxoFD_5Jgh4OKgfGYz0ntTOSi?usp=sharing",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "this Google Drive folder"
+        },
+        {
+          "type": "text",
+          "text": ". It contains the zipped textures I generated, all three JSON workflows (as described above), two Blender sample files, and the bathroom scene. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Enjoy and let me know what type of creations you come up with and what you will use them for! "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "PS: All files are made available for you to use and experiment with in your personal and commercial projects. But none of those files are made available for direct sales or AI training. Please keep that in mind."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Support Me"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If you enjoy my writing, please consider supporting me. There are several ways of doing so, and not all of them cost money:"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Subscribe to this blog. Share it with your friends."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Follow me on "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.youtube.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "YouTube"
+                },
+                {
+                  "type": "text",
+                  "text": ", and/or "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.tiktok.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "TikTok"
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Buy me a "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://ko-fi.com/stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Ko-fi"
+                },
+                {
+                  "type": "text",
+                  "text": " so I can keep my energies high."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    }
+  ]
+}

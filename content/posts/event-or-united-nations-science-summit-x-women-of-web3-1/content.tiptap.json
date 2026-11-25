@@ -1,0 +1,1097 @@
+{
+  "type": "doc",
+  "content": [
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Finally, I am back from "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://devconnect.org/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Devconnect"
+        },
+        {
+          "type": "text",
+          "text": ", but before I share about the amazing week I had there, I would like to do some catch-up on many other topics that got neglected along the way on this blog. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Earlier this year, I was honored to speak at the "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://sciencesummitnyc.org/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "United Nations Science Summit"
+        },
+        {
+          "type": "text",
+          "text": " thanks to the support of "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://womenofweb3un.io/speakers",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Women of Web3"
+        },
+        {
+          "type": "text",
+          "text": ". For me, the experience was transformative, not just for my professional journey but for my personal development in the decentralized space."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If you want the TL;DR, no worries, I've got your back with a LinkedIn post from a while ago:"
+        }
+      ]
+    },
+    {
+      "type": "embedly",
+      "attrs": {
+        "src": "https://www.linkedin.com/posts/stella-achenbach_last-monday-i-had-the-incredible-opportunity-activity-7374571781975752704-Be72?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAZXjg0B199Kcs_JXXtSSfxwYMxTvMbQj5E",
+        "data": "{\"provider_url\":\"https://www.linkedin.com\",\"description\":\"Last Monday, I had the incredible opportunity, thanks to Women of Web3, to give a speech about \\\"Communities Onchain: Tokenized Access\\\" during the United Nations Science Summit 2025. Let me give you a quick intro on how I ended up there: Since earlier this year, I have had more run-ins than usual with some unique (sadly, only male) individuals in the Web3 space.\",\"title\":\"Last Monday, I had the incredible opportunity, thanks to Women of Web3, to give a speech about \\\"Communities Onchain: Tokenized Access\\\" during the United Nations Science Summit 2025. Let me give you... | Stella Achenbach | 39 comments\",\"thumbnail_width\":1152,\"url\":\"https://www.linkedin.com/posts/stella-achenbach_last-monday-i-had-the-incredible-opportunity-activity-7374571781975752704-Be72\",\"thumbnail_url\":\"https://storage.googleapis.com/papyrus_images/931565d46d7041ddc8499e5bcc05f0c41ec2107df8c418b5e3118d32961e9823.jpg\",\"version\":\"1.0\",\"provider_name\":\"Linkedin\",\"type\":\"link\",\"thumbnail_height\":1536,\"image\":{\"base64\":\"data:image/png;base64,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\",\"img\":{\"width\":1152,\"height\":1536,\"src\":\"https://storage.googleapis.com/papyrus_images/931565d46d7041ddc8499e5bcc05f0c41ec2107df8c418b5e3118d32961e9823.jpg\"}}}",
+        "format": "small"
+      }
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If you are ready for a few more details and emotional hurdles of mine, let's jump right into it."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "My Personal Journey To The Summit"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I have been part of the Web3 ecosystem for almost 7 years with increasing levels of immersion. I grew up as the daughter of an \"IT Wizard\" who taught me to fear no technology. Seeing some of my peers struggling tremendously with tech at different stages of my life, I am more than grateful he taught me that important lesson in a playful way early on."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "My path in Web3 hasn’t been without challenges, especially this year. Too often, biases and outdated norms shape who gets seen and heard. This is what my dad couldn't prepare me for, but what eventually led me to join forces with women-led spaces like "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.rolemodelrebels.com/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Rolemodel Rebels"
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.si3.space/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "SI<3>"
+        },
+        {
+          "type": "text",
+          "text": ", and "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://womenofweb3un.io/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Women of Web3"
+        },
+        {
+          "type": "text",
+          "text": ", where resilience and empathy thrive. These groups, along with inspiring figures in Women of Web3, became anchor points—reminders that no one builds the future alone."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "This shift led my female peers to suggest me as a speaker at the Summit. Thank you for doing this for me. That said, I am also deeply grateful for my early male allies in the space who taught me the fundamentals and encouraged my deeper involvement. Both are what give me the strength to keep pushing the boundaries of what I do in Web3. In a recent conversation with "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.linkedin.com/in/chriscarella/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Chris Carella"
+        },
+        {
+          "type": "text",
+          "text": ", co-founder of "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://charmverse.io/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Charmverse"
+        },
+        {
+          "type": "text",
+          "text": " and "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://scoutgame.xyz/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Scout Game"
+        },
+        {
+          "type": "text",
+          "text": ", he told me, \"You are doing God's work,\" referring to my role in DAO"
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "*"
+        },
+        {
+          "type": "text",
+          "text": " operations and coordination. "
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/ba3ae8315e96c684f2bb66e61012ba22bf420555f2fcc544dbeffc4a59454b58.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAHCAIAAADmsdgtAAAACXBIWXMAABYlAAAWJQFJUiTwAAACMUlEQVR4nGMQFZUVE5NlZxFgZRIQE5UVFZUVFpIWFpIWBbMFBSTFJOTFRGVFhBEiggKSEDZYrzwEwUTkULmyDGKi8uy8ktZuAS6+YdyCMkKC0rKy6uLiCjw84oICkpLSKsyMAvx8kkKC0sJCsmIS8kpKOkpKOsJCsmAkzcMjxscjzsMjJiggyc8nAUF8POIQy0RF5RiYuCTKw2L/7zn8/9LtKdlFDKxiSUkF3X1zi0qbo+NyCooba+p6a+p6p81eFZ9UGJuQO2nq0tT0Um1di9yCOn1jW/+ABBe30KDQFAtrTzePcE/vKHePCB+/WCkZVWEhkB0MXKKy/288+T9h0/+iqf9ffhRX0dHWMjO1cNLRt9bStdA3tnFxC9Q3trFz8NE3tNbWtdDQMtXQMhUSktXQNpOR09DWtdLStdTWtVJRM9DQMtHQMtHUNtfQNheTUBQVkxcVk2dgYuBZt+PU/yf//x/9f/H2e2ZGXi/vqNT0Mgsrt9iEPB+/6JCw1Ki4nLCojKCQxJT0ssycmoiYLP+AuPjkwpTMMm1dS3ZOEUEBUAAKCkgLCUoLCoCQuLgCBDGAokVUNiCsLyB0toy0iqCApIKClomZo56elbGZg66+jaGxnb6hjY2dt7NLgKGxvbW1u76hrbauhYWVq7aOuZychqioHNw4TMQgLq4oLq7IwcbLzcYhKionIaEkKionAHKFjCCftBDYXYIC0vx8kvx8khAGXERQQEZUVAFiAi4EAIBghPRnKKgWAAAAAElFTkSuQmCC",
+            "nextheight": 152,
+            "nextwidth": 710
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "That is clearly an overstatement, but human coordination and operating DAOs really does take heavy lifting. Feeling personally safe and supported enough to pour my energy into fellow DAO members matters even more because of that."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            },
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "*"
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "italic"
+            }
+          ],
+          "text": " "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            },
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "D"
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "ecentralized "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            },
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "A"
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "utonomous "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            },
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "O"
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "rganizations are groups that use decentralized technologies and, in some cases, automation to govern themselves and make collective decisions."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The Words I Shared"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "When I started preparing my 4-minute speech for the UN Summit, I honestly felt pretty overwhelmed. I knew I would speak to a very mixed audience; some might know what I am talking about, others might not. I realized the time provided is only enough to convey one message, not multiple. So I decided to focus on what I believe is the actual engine of Web3: People, many of us, or simply communities!"
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "heading",
+          "attrs": {
+            "textAlign": "left",
+            "level": 3
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "\"The times when our future rested on a single hero riding in to save the day are over. \""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "There was a time when progress depended on lone heroes, but the real movement and tools being built in Web3 enable communities of every size to take charge and work together on aligned missions across borders. At the United Nations Science Summit, I shared how I believe true impact requires all of us to step out of the passive roles we have been confined to for many years. Our world has become too scary to sit back and scroll through Instagram or Facebook feeds. Aligned, decentralized communities will play a significant role in shaping our future world, but we need to give them a chance and be willing to evolve. "
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "heading",
+          "attrs": {
+            "textAlign": "left",
+            "level": 3
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                },
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "\"Authentic communities aren’t hype-driven clubs; they’re living systems of shared purpose, responsibility, risk, and reward.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The truth is, working in novel environments as a collective without the insistence of steep hierarchies is not easy, nor is it frictionless. But here is my question to you: Just because something is difficult, should we give up even though the result can be meaningful and impactful for many people? I don't think so. Therefore, I am leaving you with one more quote from my speech:"
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "heading",
+          "attrs": {
+            "textAlign": "left",
+            "level": 3
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                },
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "\"There is no single blueprint, and sometimes that means things get messy before they get meaningful.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Here is the full speech for those of you who share a deeper interest in my non-creative work around coordination and decentralized system design: "
+        }
+      ]
+    },
+    {
+      "type": "embedly",
+      "attrs": {
+        "src": "https://docs.google.com/document/d/1ocGJPwUnortrYBkYoFaw5IEBbIMruJzxu0NzW77OuMA/edit?usp=sharing",
+        "data": "{\"provider_url\":\"http://docs.google.com\",\"description\":\"Communities Onchain: Tokenized Access by Stella Achenbach I want to thank Sandy Martinez, the Women in Web3 community, and everyone behind the UN Science Summit for providing us with a platform to share our knowledge about Web3 and for making sure female voices and perspectives are being heard. ...\",\"title\":\"UNGA80-Communities Onchain: Tokenized Access\",\"thumbnail_width\":1200,\"height\":530,\"width\":700,\"html\":\"<iframe loading=\\\"lazy\\\" class=\\\"embedly-embed\\\" src=\\\"//cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1ocGJPwUnortrYBkYoFaw5IEBbIMruJzxu0NzW77OuMA%2Fpreview%3Fembedded%3Dtrue&display_name=Google+Docs&url=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1ocGJPwUnortrYBkYoFaw5IEBbIMruJzxu0NzW77OuMA%2Fedit%3Fusp%3Dsharing&image=https%3A%2F%2Flh7-us.googleusercontent.com%2Fdocs%2FAHkbwyK1b8IedE5b7vHuZaIJ186p3-k65ioRJr61zXpifelen_qGYq6IZdYFlBhH8xAMwtUgUbFNrPOsjVFaWB9WIGObygE0S-fYApyc_YooheDwk-H-XsS1%3Dw1200-h630-p&type=text%2Fhtml&scroll=auto&schema=google\\\" width=\\\"700\\\" height=\\\"530\\\" scrolling=\\\"auto\\\" title=\\\"Google Docs embed\\\" frameborder=\\\"0\\\" allow=\\\"autoplay; fullscreen; encrypted-media; picture-in-picture;\\\" allowfullscreen=\\\"true\\\"></iframe>\",\"version\":\"1.0\",\"provider_name\":\"Google Docs\",\"thumbnail_url\":\"https://storage.googleapis.com/papyrus_images/425a129350396cc0f764392bee9c49696f9d936994fce418e29429b182da502d.png\",\"type\":\"rich\",\"thumbnail_height\":630,\"image\":{\"base64\":\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAARCAIAAAAzPjmrAAAACXBIWXMAAAsTAAALEwEAmpwYAAACmklEQVR4nH1UoZIrIRDEIVEIDAaxMRgMBoXBoDAoFGoNbg1qVVTcmfuN+45TUXHrotZFncur2q5s5V0l12o2VekepnuG3B9YlqWUMm1orR2Px9ZarXWe51LKPM+n0ynnXErpvdcNx+Ox995am6Yp5zzPc+/96+vrfr///PyAljwLDMNBa805V0oZY/SGYTioJ4gHlFJaa8aYtVYIQSnFZwhh5/xP4HK5gM57TwgZhkNKadfgnBtjvPdKKeccVCmlzjlrrTHGbtBa997fCnjvnXMgBYsQAgVYUko5Zzx0GA5SSudcCMF7H2P03ltr53l+LXA+n0FkrXXOpZSklKittYwxIQTn/Ll9s2EYDs45IQQkW2vX6/W1gJSSc04pZYyhVg/knOFna+3j4wN1rfXz87P3DrdRPLf/e0QhhHEc84ZxHKdpqrWGEGqty4Z1Xa/X67quy7JcH/hV32631wLLsmitSyl+g9sQY3TOlVKQGUQrpcQY292C+UKIEIJSCia/jqlzjnMOY51zUkohBFiEEIwx773WmhCilELGOOcID/KKGa7r+voFmAn2qPeOpeu955xbayGE1lopZRzHWiv2C8Xuzfl8XpblrQfGGGQG4YkxGmNijJhDCCHGiIyGEJCcEEJKCZ+7eW9jKoTAKgkhEEG9DcF7jxVFsdsDPyBprU0pfX9/Xy6Xv0wmG9Avcj0Mh2E4YFdRYF2klIwxCGC9nXP441sBpRRi471HJDjnzz1qrSmlUkqlFPQwT0op5zzGKKU8nU5/pQiNYzmRGbP1jsb3Y4W84cyhrf1xf8UUcQSLtRZE6BH3Dtdm349pmhBi/AirU0pvTwXYcScwYkLIboz33hhDCIEx1lrOOSGEbUBdSrndbnv79/v9H3iX0vvnPD0fAAAAAElFTkSuQmCC\",\"img\":{\"width\":1200,\"height\":630,\"src\":\"https://storage.googleapis.com/papyrus_images/425a129350396cc0f764392bee9c49696f9d936994fce418e29429b182da502d.png\"}}}",
+        "format": "iframe"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Admiring Fellow Powerful Voices"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "During the Summit, I was not just a speaker but also had the honor of listening to many more powerful voices. Some of them moved me deeply. "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.linkedin.com/in/lizbazurto/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Liz Bazurto’s"
+        },
+        {
+          "type": "text",
+          "text": " story mirrored many of my own struggles, while "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.linkedin.com/in/gracemagnyfokam/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Grace Magny-Fokam"
+        },
+        {
+          "type": "text",
+          "text": " brought contagious optimism on how AI could reshape climate action. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The participation of a thoughtfully curated panel by "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.linkedin.com/in/cyndicoon/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Cyndi Coon"
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.linkedin.com/in/sandymartinezasu/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Sandy Martinez"
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.linkedin.com/in/ritzyp/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Marisa “Ritzy P” Estrada Rivera"
+        },
+        {
+          "type": "text",
+          "text": ", and "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.linkedin.com/in/mauriciocruzcpp/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Mauricio Cruz"
+        },
+        {
+          "type": "text",
+          "text": " created a space for meaningful learning and inspiration across the board. I wish there were more stages like this one, fostering inspiration and potentially widening listeners' horizons."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Looking Forward"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If this vision inspires you, I invite you to learn more about "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://paragraph.com/@the-alana-project",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "The ALANA Project"
+        },
+        {
+          "type": "text",
+          "text": " or connect with me via "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.linkedin.com/in/stella-achenbach-9a57722b/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "LinkedIn"
+        },
+        {
+          "type": "text",
+          "text": ". This journey isn’t about novelty—it’s about making digital spaces work for everyone. Let’s keep the conversation going and support each other in shaping the next era of fair and creative collaboration."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Support Me"
+        },
+        {
+          "type": "emoji",
+          "attrs": {
+            "name": "pink_heart"
+          },
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If you enjoy my writing, please consider supporting me. There are several ways of doing so, and not all of them cost money:"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "start": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Subscribe to "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://paragraph.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "dont-break-out graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "this blog"
+                },
+                {
+                  "type": "text",
+                  "text": ". Thank you if you have already subscribed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Follow me on "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://warpcast.com/stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "dont-break-out graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Farcaster"
+                },
+                {
+                  "type": "text",
+                  "text": ", "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.youtube.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "dont-break-out graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "YouTube"
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": ","
+                },
+                {
+                  "type": "text",
+                  "text": " and/or "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.tiktok.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "dont-break-out graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "TikTok"
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Get my "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://app.unlock-protocol.com/checkout?id=dee43974-75e5-46a3-9c77-748e091779ad",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "dont-break-out graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "free or paid membership tier"
+                },
+                {
+                  "type": "text",
+                  "text": " powered by "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://unlock-protocol.com/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Unlock Protocol"
+                },
+                {
+                  "type": "text",
+                  "text": " (it will unlock parts of my WIP website)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Leave a tip using the recently implemented system here on Paragraph by clicking the \"Support\" button at the top of the article and leaving a tip. Thank you if you have already done so."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "type": "doc",
+  "content": [
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "One day, I found myself doom-scrolling on Instagram, trying to figure out how to create a good portfolio piece showing off my Substance Designer skills. In case you don't know, Substance Designer counts as an industry-standard in the gaming industry for creating procedural textures. Procedural implies you build a robust system that let's you generate hundreds or more variations of the same thing. In my case I knew I wanted to do a series of digital fabrics that would work as a cohesive collection. Yet I knew I didn't have enough time to do it all."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "This is when suddenly, on my feed, a Reels by "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.senkdesign.com/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Senk Design"
+        },
+        {
+          "type": "text",
+          "text": " showed up. I decided to reach out and ask her in good old German directness, and she agreed to work on something together. I was quite excited when she got back to me a few weeks later, showing me her mood board and ideas. We soon started working collectively on a board and sharing more detailed ideas. During a meeting around the same time, I called the collection Sea Breeze, and we just stuck with it."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/b4abd02b8cb2787b8a02bfa36261c4ff.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2058,
+            "nextwidth": 3836
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "A short while later, she sent me her first pattern drawing: two cute sardines captured in a checkered set of duo-colored stripes. As some of you can imagine, I loved the original color combo, but eventually, we exchanged it for a new palette that hit the aesthetics of the Sea Breeze capsule collection much better. "
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/dae34863715dc49f52218a798501a3ea.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAARCAIAAAAzPjmrAAAACXBIWXMAAB2HAAAdhwGP5fFlAAAFcUlEQVR4nF3UbUwbdRwH8DLUVzCcZgqEhVZ617tya3trr3fX/nv3v1vvaHuUAqXAkKKwJ9gDjDYtbdkyhusQJCqMvdhwc5rFRROjS8jiFGdm9M3mXkyTZXEwQqjuKcMtmkxC5pnCWNDP5S53ueS++f/u7qtJJOOHD6dTqVRyRSweTyZS8VhPJBKNx3uikWgsFo3GYrF4LB6PRyLdsVg0Ho/3PJXI7olEMplMLent7U2lUk/vJXo0siw7nQ4cwxC9HkVR0mLxK5UcT3sVSeBZi8UIeNpuB3armdxIGgnC4XCR5CYMw1AURfRZBoPBZDIRBGFdQlEUSZIGg8FsNhOESQM46PHXCJKXdvJ2BwdcsGPb9lBDRaitKdS6y9PU0rAv1trWvau1eUt1Y1VVYPeeSH19k8fnFUUxWBdqaGiSl/A8L0kSx3EAAI7jeJ4XRRG4XBqCMNEMYyRMGG4sLyecTgAA2FxRJ1bvlILtSjgmhXaGQrUuHmY3mD1WiGJAcCuVlR0d7ZFI1OfzQQglSQqHwy0tLcFg0LdEUZRAIKDBcZxlGIvZbEBRI45DF+B48OaOSEd8sL41Wt9+sKKx3etVREGQ3G7F5/Mqil8Q2qHgr6kBlB26IITQ7XZDCDmOY1nW4XAwKwAAGmwVA4pspIFbrPIFWjzNnVygDVTvcCnNoihKkqQoiiRJUBBkQajmuMqqqkjn3t5kSlGUbAiELpeLpml2hd1uZ1l2VQCOG5AyC6xsa+xsCndT7i2kHKaaDtDBLnnp6e4lkiRJsry5wuPz+ngBApCdtcfjgRDKslyxiiiKEML/rABFUYZhKmtrff4qwAlmiiUZnqQBQzMWC2k2mymKYlnWLQoUZbFRNqMRRxAdYtDjRgNJkjzPORys3U4vW56SBkXR1QE0bX+xoECj0eTk5OTmrnnh+edyc3NXLrMnBWsLuiPpvgNjRwdG3xsY6ekdObR/ZHz42Ja6EM3QTqeTXoWiKA0AwGq1ms1msyULQohh2Pr161mnvL3j4N7I6NtHxtu27kMNWGHhq0VFRVqt/sLk74/vq7euq3dm1Lk59d6Mem9WTR9Ik1aS53n7KtmA6kAlAMBms5FmwoghLhfAcVyv1+/qOvJW/wfjx7/86tx3P/4wPX78rB5BdTqd0YhfvXRj7qa6kHk8P7uQubmQubGgPlBjkT4LaQEA/D8gUBPgeZ5lWRE4NhkNkOcQBLHZmJ7k0O6u9NGxM2dPfTx6/Py3F65sDb9RVFxsIrDpq1Pzc+qjzGJm5smjucX5uYU/76o79/RtIk0s63g2H4Zh6GxAIFBTU0PTtF6PaHU6giDK9GWyW0rGBvYn+k+f+GR48OTJE5+OjZzpTQxgeDmCIJcuTj2cVaeuqXemntyeWfzt+j+3p9T+ZB9pJVe/A4Zhsivw+yvr6oI8z3V2dafTg16vUlJSonj9Pd2HehOH3x85Mzz44emTX787dOqdgbEqf0ir012c/PXBLXX62uLdqcXM1MLsL4v3p9V0qs9mp3ief/b9sCxL07TGH6iuCtS6OBisC73eHHY6QWlpqcAJ0d3dPbH+4aFTo0MfjR87O7D/4LbWdhPJlOPI9E9zD26r6l/qHxn1YUadv6Oqf6t7utK8yylJ8nIR8Xy2V7J/sj8QDATrWSCUlb2m02kNBiw/f+2aNTn5+fnrXnqlqLCouKikuLAoPy8vLy9fo9G8/PK6bz6buDx5beLzKxNfXLk6efn785cnzv3c2LzXajWzLPusJxiGsVE2jVsUPbJsW2pa2k5TFI3jmE6n02pLN2zYULKitLRUq9XqdDq9Xm+jLA4HbcCM5eXlLLNUzkaCYWgAgCAIy7UhCALHcRRF/QuM7BaMWR8KHwAAAABJRU5ErkJggg==",
+            "nextheight": 2058,
+            "nextwidth": 3838
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "You might consider this pattern translation an easy feat in Substance Designer when, in fact, it really isn't. The masking is a bit of a tricky one and I am about to record a tutorial on it that I will share here as well under the paid subscription tier. But for those of you with some insights here is a sneak peek to replicate from my board if you want to give something similar a try:"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/fc5034f82dc83b5f64f3800cfb965554.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAARCAIAAAAzPjmrAAAACXBIWXMAAB2HAAAdhwGP5fFlAAAFWklEQVR4nG2V229URRzHDzTyFxgeeJa2293t3uj23GZ25sycM+fs9Zy9tdt2u+12C13oVsql0IoIWLmJCXJRE2KIVsUSSqSAigQDSCEBISAIxhUlUaMhxPhgfNCHNWcrERM+mYffZJLf9/v75TczHMYhQogoioE6fr9/PvA+xuPx+Hw+v9/v8Xg8bo/H7XW53B6P1+1qdbudTre7xeVq9bZ6vV5/HZ/P92TMWVaSMS0YDAb8fp7nGWPRaCRsY0AgAYgoVXlBcDqdQAQAtCMsEpVKsqioABFdQUinqizI7YIgiTaWZXV1dVmWZRiGpmmcBFA4kUKEBXjQLoUQxqqqKoRgjAlGmqpoVBEEfrBYPHzgjYMHdyiG3NGTi8T0TD5uZfu7rFSxO29oEaIxQghCiDGWzWYZY3YGQji32+P1+VqcToejpdXrxRhTVaWUEMNUYj1AzwBrUFBihyZWvL5l3Z7du/a+stU+VoiCKcEIYQWGQpQStQ7GGABgGAalVK7DNds0ORzN8wuGQqqqqZQA1RIj/R6cDZdegpHM1kplbGV5fGz1xXOflQcHYAhCiCBEhBBKKVZVAACp1w0hZBrDGAEIJVHiHE/Q0tKCELKdUCJrKcEo8fFS0Kp0D6xcs23/xJadb+7dPv3e1OTWFybWr147UlkzUjFNMxmLFhV1dHilaZoQwnoPNL5NFIWgIAtPFdAoJTjcgVKr2qPFcHn7wMjE2pHyqvLQts0TM0cOH5+e2v/ajnWjlU1jlXQ61ZMyZ8fHJjdPpNNpCAHEqokDyzobG4Ues1F7egUYQ5boiuTXyrH+WGmie2B41cpyb6FQKg3seXXP/u2TA6WSKoU01gsxZoSsZkyWJVwHYRzRGUASL4YgL3PNTU3Nj7M7HA4IocbCMbMbJ4vEHFCSK9rN8mBl3dj6dblcTmOMETLUWyj0F4qF0sjwdEc8Fda0iB5LWh2MGQghSqmqaqIgyrIoyRIHIZy/Vi6XKxAIYIyZEc90DscLY+lcJV+ZzJQ3jW7Y3N9XUIhNPBrt6+xkTIuZiUJhbKh3NB1P9HcMFfs2xKIpjNF8DwAAwWBQFEXOTERlWfb5fLquy7IMAQgn0vvemu4pbczkRzsrO3BmOJHN2+OBMFEUStX6HNs2MUaSLJuW+fLOyV27d2cyGVEUYR1JknietwWSSQvZe3FifBwAIAi8QlU9nmZGNGpaLJEKMQvRsIJRmEAZhAJ+fzAYxBgVejqS2Q5NN1SNRcLhSDhsGAbGRJZlQggAQJIkAACXSGcynfkgL7V6fT5/wOVyLVr0DMdxfQN9U8eOzBx48fTxD8/OXfnyyuc3T73r5+UFnE1WR/dvXr96/vytufNzc9cuXLt3ce76owtvfz17kFDa1tbGP4aLxU2i6rwUynR26+FYi8tVz8AN96Uuz+yb/Wjmm5MHfpx7//sbn2ye3Ll48eKFCxdyHJfJFR79UatVT9fuHK9VT/xUrVZ//rN29+jtS+cx1dvb2gRB+FcgmUx2deV0Izo+vlE3os8tXbqgbvL5ob7qx/tnz12+euLQg7MHvz21V273P/vs4oaGBru+weV/1Wq1u6dq1ZO1W8eqDx7d/eG32t3pK+cuSNjgg8v+E4jFYiqlohyykmkjZjY2NjY02B4nK9lf5t4588Xc7KdnLk1N7txYdjmdS5YsmRfI5lf8/vBh7cbRv2/O3Ln93VePavfu/1q7/UH14qyiav+rQBRFQeDbeUGxp4L6/PZr3tTcrEIhZyBmJBQjHQzyzQ6H/R94PA6Ho6mpSRClfC5bzKUy6XQqP9RbXN6TL6zqzZR70wAAnueFx/wDkYcNtkYFjPkAAAAASUVORK5CYII=",
+            "nextheight": 2068,
+            "nextwidth": 3836
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "See you guys soon for more behind-the-scenes info!"
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Support Me"
+        },
+        {
+          "type": "emoji",
+          "attrs": {
+            "name": "pink_heart"
+          },
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If you enjoy my writing, please consider supporting me. There are several ways of doing so, and not all of them cost money:"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "start": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Subscribe to "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://paragraph.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "this blog"
+                },
+                {
+                  "type": "text",
+                  "text": ". Thank you if you have already subscribed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Follow me on "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://warpcast.com/stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Farcaster"
+                },
+                {
+                  "type": "text",
+                  "text": ", "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.youtube.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "YouTube"
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": ","
+                },
+                {
+                  "type": "text",
+                  "text": " and/or "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.tiktok.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "TikTok"
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Get my "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://app.unlock-protocol.com/checkout?id=dee43974-75e5-46a3-9c77-748e091779ad",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "free or paid membership tier"
+                },
+                {
+                  "type": "text",
+                  "text": " powered by Unlock Protocol (it will unlock parts of my WIP website)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Leave a tip using the recently implemented system here on Paragraph by clicking the \"Support\" button at the top of the article and leaving a tip. Thank you if you have already done so."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    }
+  ]
+}

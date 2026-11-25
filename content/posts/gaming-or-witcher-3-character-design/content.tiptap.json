@@ -1,0 +1,3569 @@
+{
+  "type": "doc",
+  "content": [
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "What makes The Witcher 3’s characters unforgettable isn't magic; in fact, it is psychology and a trained eye for the craft."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "In the most recent review, we conducted a deep dive into \""
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://paragraph.com/@stellaachenbach/gaming-or-crafting-the-continent",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Crafting the Continent"
+        },
+        {
+          "type": "text",
+          "text": ",\" which focused on the open-world foundation of "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://paragraph.com/@stellaachenbach/gaming-or-why-the-witcher-3-still-rules",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "The Witcher 3"
+        },
+        {
+          "type": "text",
+          "text": " and its level design. This article takes a very different direction, "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "analyzing the overall character design"
+        },
+        {
+          "type": "text",
+          "text": " the game has to offer, which is inherently responsible for the fact that even ten years after its original release, The Witcher 3 remains an incredibly popular game."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "What character from The Witcher 3 left the biggest impression on you? Comment below before you dive in, and let's see how you feel after reading my arguments."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The Witcher 3 Character Key Statistics"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Let's get started with some key statistics around The Witcher 3 characters. The game features:"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "1,500"
+                },
+                {
+                  "type": "text",
+                  "text": " "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "unique character designs"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "16,000 animations"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "2,000 concept drawings"
+                },
+                {
+                  "type": "text",
+                  "text": " support all of these"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "820,000 words of branching story"
+                },
+                {
+                  "type": "text",
+                  "text": " have been written in support of the above"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I think these numbers can convince anyone that the game is a true masterpiece in its genre. A lot of work, passion, and creativity went into shaping the virtual world of The Witcher 3. Of course, many of the 1,500 unique characters are not the primary focus, but they allow players to enter a believable world, especially when it comes to the city of Novigrad and all its talking, animated NPCs."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/2d05e45d20615318b56eb953a9514b00c1d06e6ffef9f65f2da3a2632e6a3f16.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2160,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Geralts' closest friends and allies at Kaer Morhen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "That said, it is not surprising that the game has won awards for "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Best Storytelling"
+        },
+        {
+          "type": "text",
+          "text": " and "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Best Visual Design"
+        },
+        {
+          "type": "text",
+          "text": " at the Golden Joystick Awards. When CD Projekt Red was asked, they attribute the emotional resonance of their characters to nuanced writing and realism, stating, \"its stories are capable of triggering real human emotions, ones even non-gamers can feel.\" That said, the question pops up: what is character design, and how does it work?"
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Character Design - Let's Break it Down"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "When discussing "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "character design for games"
+        },
+        {
+          "type": "text",
+          "text": ", we refer to the "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "appearance"
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "personality"
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "behavior"
+        },
+        {
+          "type": "text",
+          "text": ", and "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "backstory"
+        },
+        {
+          "type": "text",
+          "text": "—essentially, everything that leaves a visual impression and a narrative impact. In The Witcher 3, this applies to both the main characters (Geralt, Yennefer, Ciri), the supporting cast, and even the monsters. These designs are carefully crafted to reflect consistent lore, traits, and relationships, and at their core, the believability of a fictional character. There are some crucial steps to arrive at a conclusive, believable, and memorable character design:"
+        },
+        {
+          "type": "hardBreak"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "start": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "DEFINE THE COMPOSITION OF ARCHETYPES"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "The first step in character design is about the combination of "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "archetypes"
+                },
+                {
+                  "type": "text",
+                  "text": " that define your character's essence: a "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "villain"
+                },
+                {
+                  "type": "text",
+                  "text": ", a "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "hero"
+                },
+                {
+                  "type": "text",
+                  "text": ", a "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "mentor"
+                },
+                {
+                  "type": "text",
+                  "text": ", or something entirely different. The "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.youtube.com/watch?v=V8WuljiJFBI",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "idea of archetypes"
+                },
+                {
+                  "type": "text",
+                  "text": " is based on "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://en.wikipedia.org/wiki/Carl_Jung",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Carl Jung's"
+                },
+                {
+                  "type": "text",
+                  "text": " work, a Swiss Psychiatrist and Psychologist from the early 1900s. Over the years, Jung's theories have been further developed, especially by Mark and "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://en.wikipedia.org/wiki/Carol_S._Pearson",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Carol S. Pearson"
+                },
+                {
+                  "type": "text",
+                  "text": " with the release of their 2002 book, \""
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.carolspearson.com/books-page/the-hero-and-the-outlaw-building-extraordinary-brands-through-the-power-of-archetypes",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "The Hero and the Outlaw"
+                },
+                {
+                  "type": "text",
+                  "text": ".\" In reference to The Witcher 3, many details about the characters were already provided through the books and refined by the CD Projekt Red team. In this article, we will use the archetypes introduced by "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://conorneill.com/2018/04/21/understanding-personality-the-12-jungian-archetypes/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Conor Neill"
+                },
+                {
+                  "type": "text",
+                  "text": "'s write-up for a broader range."
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "If we use Geralt as an example, he would be an "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Anti-hero"
+                },
+                {
+                  "type": "text",
+                  "text": " or "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Reluctant Hero"
+                },
+                {
+                  "type": "text",
+                  "text": ". At the same time, his way of life falls under "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "The Explorer, "
+                },
+                {
+                  "type": "text",
+                  "text": "and his sometimes down-to-earth attitude would be comparable to that of "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "The Everyman"
+                },
+                {
+                  "type": "text",
+                  "text": ". His anti-establishment and opposition to corrupt authority make him additionally an excellent fit for the "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Outlaw"
+                },
+                {
+                  "type": "text",
+                  "text": " archetype. Playing with different archetypes adds complexity, realism, and depth to fictional characters, particularly in immersive games like The Witcher 3."
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "To choose archetypes means to understand a character's "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "history"
+                },
+                {
+                  "type": "text",
+                  "text": ", "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "motivation"
+                },
+                {
+                  "type": "text",
+                  "text": ", and "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "core traits"
+                },
+                {
+                  "type": "text",
+                  "text": ". As creators, we often dive quickly into the ideation and sketching process, but taking more time to figure out the archetypal concept is worthwhile. A good reference is an extensive, crowd-sourced database of literary, film, and game character archetypes by "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://tvtropes.org/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "tv tropes"
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "attrs": {
+                "float": "none",
+                "width": null
+              },
+              "content": [
+                {
+                  "type": "image",
+                  "attrs": {
+                    "src": "https://storage.googleapis.com/papyrus_images/fdff26f1f76543dc9f95d62fda27cd083935f7b4ffbc2b29ab3becdf799ed49f.png",
+                    "alt": null,
+                    "title": null,
+                    "blurdataurl": "data:image/png;base64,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",
+                    "nextheight": 2160,
+                    "nextwidth": 3840
+                  }
+                },
+                {
+                  "type": "figcaption",
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Geralt glancing at the player directly at the end of the Blood & Wine expansion."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "start": 2
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "CREATE A CONCLUSIVE BACKSTORY"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "Often, the backstory of a character is taken for granted, yet it is a crucial element that transforms a figment of imagination into something believable for players, readers, or listeners. I learned this when I participated in an online course at Stanford during the pandemic on creative writing in fiction."
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "Besides Geralt, I believe that Yennefer of Vengerberg has one of the most compelling backstories in The Witcher universe. Unlike Geralt, she undergoes different phases of transformation, some of which are self-initiated and others forced upon her. That said, her story was fleshed out in incredible detail by the makers of the Netflix series ("
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.ign.com/articles/the-witcher-how-yennifers-season-1-story-was-created-timeline-season-2",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "IGN"
+                },
+                {
+                  "type": "text",
+                  "text": "), rather than the CD Projekt Red team (game developers) or Andrzej Sapkowski (author of the books). Yet, as most players might have watched the series, the backstory of a character eventually becomes one in the player's mind (at least that was the case for me)."
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "To craft a rounded backstory, the archetypes need to align with the character's "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "foundational facts"
+                },
+                {
+                  "type": "text",
+                  "text": " (name, age, birthplace, etc.), "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "formative experiences"
+                },
+                {
+                  "type": "text",
+                  "text": " (upbringing, trauma, challenges, etc.), "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "personal values"
+                },
+                {
+                  "type": "text",
+                  "text": " and "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "inner motivations"
+                },
+                {
+                  "type": "text",
+                  "text": " (worldviews, beliefs, values, action drivers), "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "psychological traits/flaws"
+                },
+                {
+                  "type": "text",
+                  "text": ", "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "major life events"
+                },
+                {
+                  "type": "text",
+                  "text": ", "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "social"
+                },
+                {
+                  "type": "text",
+                  "text": " and "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "professional roles"
+                },
+                {
+                  "type": "text",
+                  "text": ", "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "current circumstances"
+                },
+                {
+                  "type": "text",
+                  "text": " and "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "goals"
+                },
+                {
+                  "type": "text",
+                  "text": ", "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "secrets"
+                },
+                {
+                  "type": "text",
+                  "text": ", "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "unresolved issues"
+                },
+                {
+                  "type": "text",
+                  "text": " and "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "conflict"
+                },
+                {
+                  "type": "text",
+                  "text": " that can lead to change and transformation. The elements mentioned above are key considerations for crafting a well-rounded backstory. Additionally, one can't forget about the "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "relationships between characters"
+                },
+                {
+                  "type": "text",
+                  "text": " and how they interact with each other, which, in my opinion, represents the most complex aspect to master."
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "Helpful resources I came across include "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://jerryjenkins.com/character-profile/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Jerry Jenkins"
+                },
+                {
+                  "type": "text",
+                  "text": "' comprehensive guide on creating character background stories, which helps to define all the physical, environmental, and psychological details of a character. "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.well-storied.com/blog/how-to-craft-compelling-character-backstories",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Kristen Kieffer"
+                },
+                {
+                  "type": "text",
+                  "text": " wrote another fantastic guide that I came across with a slightly different approach through \"well-storied.\""
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "attrs": {
+                "float": "none",
+                "width": null
+              },
+              "content": [
+                {
+                  "type": "image",
+                  "attrs": {
+                    "src": "https://storage.googleapis.com/papyrus_images/f300f9b365db20f4b22381c030b2d990e3c1bbd38e60dd04cef24ae7b469ac95.png",
+                    "alt": null,
+                    "title": null,
+                    "blurdataurl": "data:image/png;base64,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",
+                    "nextheight": 1080,
+                    "nextwidth": 1920
+                  }
+                },
+                {
+                  "type": "figcaption",
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Yennefer, accompanied by Nilfgaardian soldiers."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "start": 3
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "DECIDE ATTRIBUTES"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "Based on the archetype mix, the next step is about refining the attributes a character comes with. Attributes are specific physical traits or abilities that make a character unique and set it apart from characters who might have overlapping abilities or quirks. This can include elements such as Geralt's face scar, Dandelion's vibrant and exaggerated outfit, and unique weapons such as the Caretaker's shovel from the Hearts of Stone expansion game."
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "Attributes are also what define a character's ability: Triss can shoot glowing fireballs out of her hands, Ciri can handle a sword and travel between time and space, while Dijkstra is the former head of Redanian Intelligence, and as such, his most formidable weapon is information."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "While attributes assign strengths, it is necessary to consider weaknesses. A character cannot be strong and invincible throughout its entire storyline, or it will seem unrealistic or, at worst, unbelievable. Imagine if Geralt were without faults? Would we still adore him? The balance within Geralt's set of attributes is quite apparent for the most part. His Witcher mutations make him incredibly strong, yet they have also rendered him sterile. He can use his potions to enhance his abilities even further, yet they are toxic and poison him. While he appears emotionally detached and distant, he tends to meddle and find himself in sometimes quite entangling situations. These contradictions in attributes make him the character that most players cherish."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "It is crucial to remember that attributes should be "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "cohesive"
+                },
+                {
+                  "type": "text",
+                  "text": " with a "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "character's backstory"
+                },
+                {
+                  "type": "text",
+                  "text": ". Ideally, the process is initiated by "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "defining traits"
+                },
+                {
+                  "type": "text",
+                  "text": " that have the most "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "significant impact on a character's behavior and decisions,"
+                },
+                {
+                  "type": "text",
+                  "text": " before considering "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "distinct physical features"
+                },
+                {
+                  "type": "text",
+                  "text": ". If customization features are part of the game (these are limited within The Witcher 3 and only apply to Geralt), the same process counts for these additional attributes."
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "Deciding on character attributes can be an overwhelming process. \""
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://schellgames.com/art-of-game-design",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "The Art of Game Design"
+                },
+                {
+                  "type": "text",
+                  "text": "\" by Jesse Schell is a book and card deck that prompts you to put on different lenses to assess whether you are on the right track. I believe it to be also interesting for character design. I also discovered an "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://creativereckoning.blogspot.com/p/attributes-by-game.html",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "extensive library on Creative Reckoning"
+                },
+                {
+                  "type": "text",
+                  "text": ", organized in alpha-numeric order, that lists most role-playing games and the overall game attributes. It can be used as a source of inspiration for character traits."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "attrs": {
+                "float": "none",
+                "width": null
+              },
+              "content": [
+                {
+                  "type": "image",
+                  "attrs": {
+                    "src": "https://storage.googleapis.com/papyrus_images/29e8a42f88b5fe58e7200582c195ea756bfc85623495397fd9f5d392310c0136.png",
+                    "alt": null,
+                    "title": null,
+                    "blurdataurl": "data:image/png;base64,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",
+                    "nextheight": 1080,
+                    "nextwidth": 1920
+                  }
+                },
+                {
+                  "type": "figcaption",
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Geralt fighting the Caretaker (deadly shovel in streaming shades of turquoise)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "start": 4
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "VISUALIZE THE CHARACTER"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "The most exciting element for us creatives is reaching the point where we can visualize the character. Reference images are often key in that process and many iterations. Excellent references can be drawn from the times and locations a game is set in, as well as real-world references of tribes, folklore, museums, and more. I like to use "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://milanote.com/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Milanote"
+                },
+                {
+                  "type": "text",
+                  "text": " to collect references and organize my creative chaos, but many people are also happy with using "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.pureref.com/download.php",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "PureRef"
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "In the case of the characters of the Wild Hunt, the inspiration came from deeply rooted European mythological folklore of a spectral group of huntsmen and women in a mad pursuit across the skies, as illustrated by "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://en.wikipedia.org/wiki/Peter_Nicolai_Arbo",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Peter Nicolai Arbo"
+                },
+                {
+                  "type": "text",
+                  "text": " below. To no surprise, the Wild Hunt characters in the game are decorated with totems, bones, and symbols of death, while their weaponry is strongly tied to magic and not just force:"
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "attrs": {
+                "float": "none",
+                "width": null
+              },
+              "content": [
+                {
+                  "type": "image",
+                  "attrs": {
+                    "src": "https://storage.googleapis.com/papyrus_images/e42b02759dbef171ce8aca3b1270fc550d2fbb5bb5ec23f7b4c0b361ef34c2e2.png",
+                    "alt": null,
+                    "title": null,
+                    "blurdataurl": "data:image/png;base64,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",
+                    "nextheight": 738,
+                    "nextwidth": 1080
+                  }
+                },
+                {
+                  "type": "figcaption"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Once the references are concise and well-aligned with all the previous processes for establishing a character, often a seemingly endless process of iterations begins. Starting with an overall "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "2D silhouette "
+                },
+                {
+                  "type": "text",
+                  "text": "as demonstrated by "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.artstation.com/otherdistortion",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Roman Zawadzki"
+                },
+                {
+                  "type": "text",
+                  "text": " for a character design inspired by the Wild Hunt (fan art below), "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "facial expressions"
+                },
+                {
+                  "type": "text",
+                  "text": " (here not applicable due to the skull mask), "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "different angles"
+                },
+                {
+                  "type": "text",
+                  "text": ", "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "poses"
+                },
+                {
+                  "type": "text",
+                  "text": ", etc.:"
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "attrs": {
+                "float": "none",
+                "width": null
+              },
+              "content": [
+                {
+                  "type": "imageLink",
+                  "attrs": {
+                    "href": "https://www.artstation.com/artwork/d6KGJ"
+                  },
+                  "content": [
+                    {
+                      "type": "image",
+                      "attrs": {
+                        "src": "https://storage.googleapis.com/papyrus_images/98c9015c8f2cd78181671906bad83632a80cf09577e71663d677d8035b4971f5.png",
+                        "alt": null,
+                        "title": null,
+                        "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAQCAIAAAD4YuoOAAAACXBIWXMAAAsTAAALEwEAmpwYAAAE5klEQVR4nHWU4WvTWhjGgwwZQ1aKFWcnim6oxQ+OWdywyhyI7VjLWlKD0okVEXFoGUW0GzKVdaNIxbIqyKzMYcGhXoRNOlzpNpJDEhKSQ084JyGhW5n/wr4KlzbohXu5v08P7wl5cp6HvJQkSYqiyLKsNJFlWVXVf00QQqqq2kcQQkVR1P9H1/VarWZZVq1Wk2WZUlUVY2wYBiEEY2yaJm5iWZau6xjjra2tcrkMIbQsS9M0WZZtYYMQMgyjVquZpokQIoTMz88/evRocnLy+fPnDQNFUba2tp49ezYzM1Or1d6+fTs0NAQhXFxcZBhmfX19dXW1u7v79u3bqqreuHHj8uXLgiAghDRNwxj/+vVrYWFhfn5+d3dXkiTLsgYHBx0OR29vr8PhYFmWQggJguByubq6upaWloLBIEVRmUxmbGyMoqipqal0Ok1R1JkzZz5//nzs2LH9+/enUikIISEEAJDJZEKh0IMHD0zTtNMbHh7u6em5detWZ2fnPwadnZ0DAwMIoUQi0draurS0VCgUWltbJycn19bW2traaJqGEPb09Hg8nlKpJMtyvV5PJBIURQ0ODnq93ng8/u7duw8fPsRGY6dPnw6HwydOnOA4rtGBZVnnz58PBoM/f/5MJpMtLS0bGxsfP37cu3dvPp8XRbG9vZ2m6Xq9HgwGr1y5IoqiLMs7Ozv3798/ePCgt8mRI0dOnTq1sLAQjUadTqfH4+nq6mrcwL5sOp1+9eqVaZrv379PpVKyLH/58uXJkyeSJK2vryeTyWKxqKpqNpudm5tjWRZCuL29PTExcenSpf7+/o6ODp/Pl8vlVFWNxWJOp/Po0aPd3d0AgEbJehNCiK7rCCF7YppmtVpVVZUQYpqmYRjValXXdcMw7HpN0yyXy/aHu93uw4cPp1IpnuchhHwTURRVVW10UKlUksmknWwul5uenpYkieO4hw8fZrNZ2yadTudyOYzxt2/fMpkMAEDTtGq16vP5Ojo62tvb29raYrGY/R+gJoZhNAwwxmNjY4FA4M6dO8Vi8dq1awzDZLPZN2/ehMPh69evz83NLS8vnzx50uPxFAqFe/fuDQwMJBIJCCHLssePH3c6nQ6Ho6Wlxe/3Y4whhGIThBCEkCKETExMnDt3bmpqCiHEMIzf7y+Xy58+ferr64vH45VKRZIkn8936NChlZWVFy9e9Pb2jo+PG4YBAPB6vRRF7dmzx+12v3z5UpZllmUFQeCaNAxM05ydnXW73U+fPq3X66Ojo/39/RzHIYTOnj178+ZNQRA0Tbt48eK+fftWV1dnZ2ddLlc8HrejuHDhwoEDB1wu1/T0NADAzt1OFTahqtXq169fA4FAsVgkhNy9e5dhGHsR0TSdTCbtzeP3+6PRKCFkZmamr6+vUChgjDVNi0Qi+Xw+FArl83mWZRVFsdeJLRodaJrG83yxWOQ4TtO05eXlUqmEMZYk6a8mEEJN075//14qlSCEP378WFlZEUWRELKxsfH48eO1tbXFxcXXr18LgmAYBsaY4zie5+11QlUqFQCAIAgAAI7jbLG5ucmyLGhia57nAQC2EASBZdk/c5ZlRVGUJMkebm5uchxnv61SqVBXr15lGCYcDtM0HY1GI5HI0G8CgcAfPTIyEv7NyMhIKBT6c/Tfh4eHhyORCE3ToVDob57JgW4M5VBUAAAAAElFTkSuQmCC",
+                        "nextheight": 784,
+                        "nextwidth": 1600
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "figcaption"
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "attrs": {
+                "float": "none",
+                "width": null
+              },
+              "content": [
+                {
+                  "type": "imageLink",
+                  "attrs": {
+                    "href": "https://www.artstation.com/artwork/d6KGJ"
+                  },
+                  "content": [
+                    {
+                      "type": "image",
+                      "attrs": {
+                        "src": "https://storage.googleapis.com/papyrus_images/3a859670c4f100a6bfdd42a647c3251b7cc76e427c3eba9d26e9730ca0aa65f5.png",
+                        "alt": null,
+                        "title": null,
+                        "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAUCAIAAABj86gYAAAACXBIWXMAAAsTAAALEwEAmpwYAAAEo0lEQVR4nD2Vz4fkTBjHy9C0EFqERFaIUG+IN4cQQghFKIocQhHybvYVmhD6UISQQxPiDTmEPow5DMN7G5Y+NMsexu5teW972n9nvaYeM59Dq+5OPd/nd9But1Mluq5HUaTruqqqiqIghDD+4+9Pnz7+9fHDhw8IIfgRIbST7Pf73W4HX/eS3W6nvAE2VVVFmqZZlqVpWhzHX79+9X3fdV3TNBFCGaX/ffv24/v3P4Pg7u7ucDgIIbquA28Oh4OiKGBdVVVN0wzDgAOg67phGMiyLNu2gyAYhuHx8ZExlqap7/uKoriuuyz/9H2PMVZV1TTNnz9/vry8qKrqeZ5t27quK4oCpi3L8jxP13XTNK03bNtGYRjGcUwpHYbhdrtxzuM4JoTYtn2QaJpmSgghz8/PQgjf98Mw9H0fYwz/WpblOE4QBKZpOo7jv4ExRlmWMcbCMHRdt+u6NE1BL4oi0zQ9z4OMnU6neZ5vt9v5fO77nkiiKDIMw3Vdz/OCIIjjOJBEURRLgiBAeZ6XZZkkSRzHWZalado0Dec8TVOMcRzHURQRQtZ1Hcfx9+/fv3794pwXRUEIqesaY+z7fhRFSZIQQuD5LMvggSRJXgWqqgqCAIKwbTvLsjzPsywLw5BJHMfxPC9N077v7+/vMcau64J8kiTgL2OsKApIb1EUZVnmeU4pRZTSsizBtOu6juOEYVgUBaU0jmPOOZUQQizLCsNw2zbwt65rkKeUgnXOOWMsz3M4Q6CvAnmeW5ZlSHRdD4IArhFCqqoqiqKua8657/vrukLsbdvWdV28AbYg22VZVlVV1zV8IiiObdswF6ZpRlEEqhBcWZaUUsuygiDgnJumads2GM3znHNeVVXTNCBwPB6bpjlKWsnroIFpmA7P8wghcJNSyjmHVGCMsyyDpjIMI0mS98wcj8fT6VRJhBAniRCilyDGGEyN53lQN8550zR1XUO1y7LMsmy/30dRhCWu60KrgEDTNMMwdF3HOQfTbdsKyfl8RsuyrOs6z/M0Teu6Nk3Tdd2yLEIIMME5D8NQURSMMbgC3hBCQKAoik7CGBvHUQhRVdUwDGVZDsOALpcLBLWuqxACenkcx2ma3k14nqeqKuwDyKTjOBBEnud1Xbdt23VdWZbn81kIMc/zOI51XY/jiB4fH/M8J4Rs23Y8HpMkSdN0HMd5nqEdUzlxmqa9L1FVVWG4IESowel0att227au686Stm1fU/T09ATpXpZlmia48/DwsCyL4ziwBjDG+/3+cDgYhrHb7WzbhkChzpBxEJjneV3Xy+WyLMs4jg8PD+h6vfZ9X9f18/MzLBnG2OfPn7dtgwY7yH2nKIphGI7jwGuDUvreSH3fg8vTND1I7iWXy+VV4MuXLyB4u93u7+9hAq/X69PTU5IklmXd3d0hhGD7w4vFcZw0TaGbGWPLslwul3Ech2HYJMMwnM/ncRyXZXkV+FdylYD4y8vL9Xo9Ho9VVTHGgiBI05QxlmUZbA6YD2CapmEYhBDbtkGep2nquo5Sum0bOp1Ofd/D1MEEvu8p2GXvzoK/cIAUwU4mhKQSSmkmge1SVVVZlv8DseEZ8+R4S5kAAAAASUVORK5CYII=",
+                        "nextheight": 1023,
+                        "nextwidth": 1600
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "figcaption"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "2D renderings"
+                },
+                {
+                  "type": "text",
+                  "text": " enable us to test and "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "iterate quickly"
+                },
+                {
+                  "type": "text",
+                  "text": " before diving into the details by creating 3D artwork, which often involves a complex texturing and optimization process. Here are some examples from "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.amcstudio.ro/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "AMC Studio"
+                },
+                {
+                  "type": "text",
+                  "text": ", which was responsible for some of the game's character designs, including Caranthir, the navigator of the Wild Hunt:"
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "attrs": {
+                "float": "none",
+                "width": null
+              },
+              "content": [
+                {
+                  "type": "imageLink",
+                  "attrs": {
+                    "href": "https://www.artstation.com/artwork/baBR6o"
+                  },
+                  "content": [
+                    {
+                      "type": "image",
+                      "attrs": {
+                        "src": "https://storage.googleapis.com/papyrus_images/65a4dd9efb2f991c3a3384db6717f3e298de11da8192f8d6e8e68125574c029f.png",
+                        "alt": null,
+                        "title": null,
+                        "blurdataurl": "data:image/png;base64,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",
+                        "nextheight": 900,
+                        "nextwidth": 1600
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "figcaption"
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "attrs": {
+                "float": "none",
+                "width": null
+              },
+              "content": [
+                {
+                  "type": "imageLink",
+                  "attrs": {
+                    "href": "https://www.artstation.com/artwork/baBR6o"
+                  },
+                  "content": [
+                    {
+                      "type": "image",
+                      "attrs": {
+                        "src": "https://storage.googleapis.com/papyrus_images/1bed84609f233156361d35987ac2c74811337c421265b5eba5beb8127f280c98.png",
+                        "alt": null,
+                        "title": null,
+                        "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAASCAIAAAC1qksFAAAACXBIWXMAAAsTAAALEwEAmpwYAAAFL0lEQVR4nF1U729TVRg+GNlwY5eW3fW2Pb297e3p6Wlvb3t729Nbum6ubJSxH45SNnBM6MYy2skGYwjbYDRjAmbKcMSEHwugEgguJgvGIH4AjRElmEA0Kn7yH/CL4ZNfjGa9sw6eT/e8b+7zvO+b93kBy7Icx1lWYJ3RGFKCXuKBEAorwPO8JEm18fjKoCAIEEKe5xFy1ZhMJRLuP4CV1DYIWbZm396+/YODkiTZeV4sAiGEMYYQnp9978P5eUEQUBF6VhRFnuc7t6eHhwZ5nocQruRcFoBFCIJgsVpnz5w8MTaeSqWcDgcughCCMRZFcfHW9Qvn5xRFKQV1JULIqanjH83P+7w+ne1FAZ7n9WZTjcnLH8zev3v7zMnJYCCIEJKKIIR8fPXSt/e+mDk9deXSRUnyl+KEkHx/9tPrV6cKhVRqc2meywL6BAVB0JsdHhr85++/Hj96oEh41/Z0e2srIUSSpBhVf3/607M//3j43dfXrl73S7IODyG9u3Z0p7fMnJ7+5ccn+wZykiSVNCCEoMQuCIKiBM+8Pfnkh+8HcwMe7L5/d/Hc7FmM8cZk8tqFc1/d/ezxoweLCzePjY3vzGQ62tslSVIU5dcnDy+fn+nfs3Pm9HRPT297RwZCK0JI1/hfQBRFWZavXJw7fnREUdT2js4v79wePfwWQqilpeW3nx+fmBifLoz39+5WFfnWjWtdXV2SJMXj8YWFm/3Z7tGD+cZk3a6evkSiXhDsesVLAiV2fdwHhnKnThYOvpkbO7T/6OgopVFFUZqbNx8bOzqYz99Z/GTf3r6YFilMjKbTaUVRwpHI4UNDndu2zr77TmFiPLunvy4RF0WXvmOCICwL6MsQCYfzfT25bPfkyO7eHc2p1BZKqaqqiUR8cuxIvj87ku/rzrw2PvxGrrersXETpdTr8+UG9t5ZXJibmW5uqG/emNi9o9WNCUKuFwUwxrIsb2/bnO1q70iG25qidYl4SFUppTFN62hvPTKc68m0dLZtOj6SP3ggL8sBTdMUJdTQUH9gKPfNvc9bknWRgPfVRAwh94sdiKKIsZsQbzQkRWWciEiJqBqP16pqiFIajkQ0TWttqndaWey0dGfS2Wy/LPs1TaOUyrIco8r+gSxy8C6buS5RXzLgkgC/wq5en49bb4DGSruJ8SN3JBwJqUuglEYpTdbHXgZgFQAImhteTVEaKSZVVQ3VRdVt6TYAwGoARIfoLrpSd/hzW4QQUv3EK1pNFS8FsFMubqGiKJRSv+Rzi3ZkM0NjeXUZiMfiOnUgGAzIvg1hWaMhAABnKBdsvF8OlqzwnNGcohhWArURnyYj7LT6PEuFIIRkWSaEVK9b63ZaA9jhshiaEppflvWUl3hEuxVaLAAAj1tUA379YOhmBlaLRYDQwUOHfdluPo9LVWSmck3pimCM/ZKkyMS0vtJQuTockNWAXz9fhBCEkN/rIcTrJchqMZeVlRmNBo7j9IsEjCYTMBiBsXodZ7ZaLGE16PN6DcbqVQAYGIbjOH2DMXZHaVjgHWVlqzVtg11wMAwjiq7iJOxByQMAsEGOhoPrWXZpVmYzwzAsy4ItxP1s6PWnvVvPNdWazBY7b+M4zsyx4TC18XYIoW56l+jcmExaLLCq8pW6xAaMiclUgxDieZ5lWVnCLFtdXr7GajVjjCcKhampqbPvz6UzGdAk2G6k4qdiwZGQr6Kqai3DVFRUVFVWMsy6tcwSjEWwbHXxtfQsllajx41G44pflj/CsViK0sZk0sbz/wInwG7cSSUBrwAAAABJRU5ErkJggg==",
+                        "nextheight": 900,
+                        "nextwidth": 1600
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "figcaption"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "The "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "3D visuals"
+                },
+                {
+                  "type": "text",
+                  "text": " are often divided into different segments, as I have observed, which work on "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "facial expressions"
+                },
+                {
+                  "type": "text",
+                  "text": ", "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "hair design"
+                },
+                {
+                  "type": "text",
+                  "text": ", "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "accessories"
+                },
+                {
+                  "type": "text",
+                  "text": ", "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "various types of outfits"
+                },
+                {
+                  "type": "text",
+                  "text": ", and so on. If you want to see more character concept art, take a look at The Witcher 3: Wild Hunt Artbook, published via the Internet Archive "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://archive.org/details/the-witcher-3-wild-hunt-artbook/page/1/mode/2up",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "here"
+                },
+                {
+                  "type": "text",
+                  "text": ". Great resources for finding references are "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "http://Photobash.org",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "PhotoBash"
+                },
+                {
+                  "type": "text",
+                  "text": ", the visual library of "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://characterdesignreferences.com/visual-library",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Character Design References"
+                },
+                {
+                  "type": "text",
+                  "text": " and "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.characterdesigns.com/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Character Designs"
+                },
+                {
+                  "type": "text",
+                  "text": ", the pose library from "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://justsketch.me/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "JustSketchMe"
+                },
+                {
+                  "type": "text",
+                  "text": ", detailed poses (hands) by "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.posemaniacs.com/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Posemaniacs"
+                },
+                {
+                  "type": "text",
+                  "text": ", and "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://line-of-action.com/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Line of Action"
+                },
+                {
+                  "type": "text",
+                  "text": ". These resources are great for pose inspiration and expression, but won't replace in-depth research for a unique character who belongs in a unique world setting."
+                },
+                {
+                  "type": "hardBreak"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "GAMEPLAY AND CHARACTER ALIGNMENT"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "The final step is to align what you have created with the game's functionalities. This includes movements and dynamics, combat style, abilities, power-ups, and physical interactions with other characters. So, in conclusion, a lot more work is needed to refine and iron out everything that might still feel doubtful about your fictional character."
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "I believe Ciri to be a formidable example for this, as she is, in fact, what the whole Witcher 3 game is about. We rarely get to play as her character, and sadly, don't see her as often as I had wished. Nonetheless, she leaves a strong impression on the player. While Geralt and Yennefer count as her \"adoptive parents,\" I don't believe it to be a coincidence that Ciri carries strong and unique magical powers, just as Yennefer, and is an agile sword fighter, just as Geralt, bearing a similar face scar as him. All while her abilities due to her Elder Blood are truly out of this world (teleportation and dimension travel)."
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "Due to her teleportation ability, her movements are much more agile than Geralt's, although both of them use mainly a sword. Her combat style is a balanced blend of magical powers and swordfighting. I did record and edit together the cinematics and gameplay when Ciri fights the Wild Hunt in The Witcher 3, together with her allies at Kaer Morhen:"
+                }
+              ]
+            },
+            {
+              "type": "youtube",
+              "attrs": {
+                "videoId": "ntfrocywmr4",
+                "alt": null,
+                "title": null,
+                "blurDataURL": null,
+                "float": "none"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Character Design - The Witcher 3"
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "\""
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "Characters with strong narrative ties evoke empathy, making players more invested in their journey ... iconic characters like Lara Croft or Geralt of Rivia resonate with players due to their complex personal histories. This highlights the interdisciplinary nature of character design, which integrates art, writing, and psychology."
+            },
+            {
+              "type": "text",
+              "text": "\""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "—"
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://ejournal.undiksha.ac.id/index.php/IJODLLA/article/download/89349/31103/253307",
+                    "target": "_blank",
+                    "rel": "noopener noreferrer nofollow ugc",
+                    "class": "dont-break-out"
+                  }
+                }
+              ],
+              "text": "Clive Anderson"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                }
+              ],
+              "text": "Analysis of Fundamental Aspects in Game Character Design "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "CD Projekt Red's team faced an incredibly challenging task, balancing the original book references with fan expectations and ultimately delivering a great game to players. On the bright side, though, since the books are vague on details, they also provided a good amount of creative freedom to the character designers. This specifically counted for side characters, monsters, sorceresses, and villains, who often offer the most interesting narratives."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I discovered a hidden internet treasure via "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.eurogamer.net/inside-cd-projekt-red-when-the-witcher-3-wild-hunt-launched",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Eurogamer"
+        },
+        {
+          "type": "text",
+          "text": " that published some of the initial character designs. Apparently, the focus was on finding a healthy balance between realism and fantasy appeal. Here are some of my favorites:"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/84e6c42a09111e0a53adf9c5701d58c289bfecb700737fef12b96a537c18110d.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1080,
+            "nextwidth": 2160
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Ciri's original concept drafts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/8aa872fa2dc3d767231ae3bc417350b2dfac7986dd3aa99c114b485b1e2d8c1e.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1230,
+            "nextwidth": 2096
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Original drafts for Geralt (eventually, his demeanor turned out much more gentle)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Within these drafts, it is evident that a great deal of thought was given not only to outfits, posture, and demeanour, but also to body proportions and silhouettes (specifically with Triss, Ciri, and Yennefer, that aspect stands out to me in a positive way)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "As for the animated scenes, I was not surprised to learn that a whole team of (stunt) actors had been hired with a special focus on sword-fighting. According to "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://keingame.de/inside-the-development-of-the-witcher-3/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Keingame"
+        },
+        {
+          "type": "text",
+          "text": ", these scenes had been choreographed from scratch instead of relying on pre-existing animation libraries. It provides uniqueness and authenticity to the game. I found this video, put together by Sebastian Kalemba and his team, which shows recordings of body movements and even facial expressions during the fight scenes and how they were translated to the game animations:"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "imageLink",
+          "attrs": {
+            "href": "https://vimeo.com/73048232?fl=pl&fe=vl"
+          },
+          "content": [
+            {
+              "type": "image",
+              "attrs": {
+                "src": "https://storage.googleapis.com/papyrus_images/4f592ed189bbe162200cf4a9782500faf9ad5cb9a57dd47d7ae97dadd3ffe8bf.png",
+                "alt": null,
+                "title": null,
+                "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAANCAIAAABHKvtLAAAACXBIWXMAAA7DAAAOwwHHb6hkAAAE40lEQVR4nCXEa0wTdwAA8L9TcVNKCVZ5TDeQ8SxMXoWiUAqW0h5Ha0uvFKEPaGnvSq/22tGjIPSu7bW05VHkFKgyUNRuxMxtQSZ8YM5oJCbLTLYsWzI/bNnjg8m+Llm2uJglv/wAnbxPL9+XaqyNku5mWc8ZqZpbIjxQUPN2vczoTZTC2IlOhxBxDrmZqdUdk4vhpGcBANIAELeIMZwIx+aCkfji+r3wyja9tEknN+nkVjB5n1raZDcer28/B2T8lnf6zuhcipzbmFi4Oxy+ka107utAhdaw3BEF7dajmpGTyGgzpDN7mNHZlEDcCQCorOAbLdZaQQNqd1FMLJ64EmJTI/Hb5PQdcvqO9//jt2OrWwD3X8X8rG3iNczPGnxsttpzUIbWWJjTPV5Qr+ZA9nyVG+zPSE8Dcfam6oINAMAvKcVwQgrB1QKhd5wKRGJUfBGdYHH/VYf/6jC1iAeXrJcu++dTwEgwBiJsIMJGIjzoCauGA1y5/bDUkq+nsyA7KBJxZFY5yih0WIsE8gemIrHERTeJILoLehOi6y/lv3+JCvlD0WhikaAW9M6gkWCMBGNyR3odtDe8BLoHvaqhEdXga4jNW6EafkOOvSnHuEqi0BTiQsO1Oq/W7EaGvFqbTzPoRt1jFszRc6FfJG6TQp2EdywQmZ4MRKKzC7GFFdWAW2sjtTayx0rCehc2NgVkOqsUea1Di57ToMcg7BA8zJGhpUaqlkgWDMT5llkVSst1WJvK3Ko0SRDrYW4OAKAdUmI4QU7QFBPzM1MUEyN8DNzvalWaRQqjRINKEazfPg5EUG+TTNsM6USQtkquz4DxN9otKLtHp74/WKbOb7JkVHbz5eS1p6+adCFOkSi3Xs8pkh7Ia+SVdR6rgCTnzZHYLDlOsdfXH/zwj9g0c6ICErTZ23ujEtP83N1vgUAEV5/tqG6Cqps68zrMHBhPl2MyYq2m3ZLaffnzv6+evniFmGjt5M7I2m+Ayy8RGV3xB86pe+/WKQCvoWvAz0Si3nF67fZHiVvbOZVd5Q3qxPyTSf+DrBKleSwJyuuaS6rOFlcKCs90ZcJ4FuzIgh2AW96qwtjPXmw8/nt956/x+Ue8UknmaSSNV9SMkA7m7sr272p0IS1PUF7fNX2Z9U0Gr93cMHnmDSbKic08+vLPGytfd8JuuOcDkFdQln3i1DvlDccgNAN28BT4fok5p0pu8Mz1XFxe+PjH8YXnHYblQWYn/6wpr1gY/XAPp++5556xqZfO4JbNNzsVT0zQYfbamm1s2Wqf0faOdffFLk8/jQc/T37yHag7I+bXteSdM2YqXJmQnafAD0kGClrNeGTLx2zOr/00tfTrSGBvIPywstPDzeU7qA0EX+noS6LUsyD7cHf3UwdBUqGwa3RSOjSj6ScbRUiLBLVhs30DgcDqV+C8ET+p8hxReN6CnByF66jKnSazN6tkJpIUyoc7dLEWZbwVYfQzu4XnnMfLWsUal9F9fTS8N+D7goqv/vHLNwk2OceyHh8NjldUCWTdikHM7Mdso+aL0eCtJ0DYrjze1pfT1p/ZqAb5daBYdKS+q9dqCLDTxbWyojJpVp7wZL1SqB9Pzy7mFdTkFtWWC5XtyNhpsQHWmgIME4nFqVAEtTv2HcjMPFqQm/teUWH1qfyyYn6T0XflP5hs4wahO9oaAAAAAElFTkSuQmCC",
+                "nextheight": 791,
+                "nextwidth": 1889
+              }
+            }
+          ]
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The \""
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "magic recipe"
+        },
+        {
+          "type": "text",
+          "text": "\" in The Witcher 3 comes, in my humble opinion, from three outstanding facts:"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "start": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "CD Projekt Red "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "utilized the vagueness"
+                },
+                {
+                  "type": "text",
+                  "text": " of the books "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "to their advantage"
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "They created "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "extremely thoughtful backstories"
+                },
+                {
+                  "type": "text",
+                  "text": " for villains and heroes alike."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "The team employed "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "highly advanced technical methods"
+                },
+                {
+                  "type": "text",
+                  "text": " at the time to achieve utmost realism, especially in "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "facial expressions"
+                },
+                {
+                  "type": "text",
+                  "text": ", while ensuring they could rely on numerous "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "manually created iterations"
+                },
+                {
+                  "type": "text",
+                  "text": " (sketches and 3D mock-ups) before arriving at that point."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Without these, players would probably not have stuck to the game like glue for a whole decade."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "My Favorite Game Characters"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "There are some characters, though, in The Witcher 3 that stand out to me, and I enjoyed their company more than others. Since the only playable characters in The Witcher 3 are Geralt and Ciri, I will leave them out of this passage. Between those two, though, I enjoyed playing as Geralt over Ciri, because her actions and available quests are extremely limited in comparison to Geralt's. To be precise, The Witcher 3 carries over "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "300 quests"
+        },
+        {
+          "type": "text",
+          "text": " (around 59 main story quests and about 270 side quests). Out of these, only "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "7 quests"
+        },
+        {
+          "type": "text",
+          "text": " can be played as Ciri, primarily through flashbacks."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/ce4b538263758f1500a4e0130d662e719e41962337aa8bec8c4d7b65ffd026ca.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1080,
+            "nextwidth": 1920
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "First quest that can be played as Ciri with limited actions available."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "For my favorites, I will focus on side characters and allies only to keep it concise:"
+        },
+        {
+          "type": "hardBreak"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "YENNEFER OF VENGERBERG"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Primary Game Archetypes: Magician - Lover - Ruler"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/b24b7e50855d042b096622dfac625f64ce937b7d58db795a4e87c5b49eb11cb9.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1080,
+            "nextwidth": 1920
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Geralt and Yennefer longing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "My first choice is"
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": " Yennefer,"
+        },
+        {
+          "type": "text",
+          "text": " because she never ceases to surprise. To me, as a player, she felt like a random magic box with each encounter, because as Geralt, we can never be sure in which mental state we meet her. One time, we interact with her "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Lover"
+        },
+        {
+          "type": "text",
+          "text": " archetype and have intercourse on a stuffed unicorn, and the next time we meet her as a powerful "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Magician "
+        },
+        {
+          "type": "text",
+          "text": "and adviser to Emhyr van Emreis, the Nilfgaardian Emperor. She tends to lean into extremes within the game at each encounter, which makes the experience more interesting, and I loved playing each side quest alongside her character."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "IRIS VAN EVEREC"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Primary Game Archetypes: Innocent - Tragic Victim - Dreamer/Artist"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/3a052ffd8c733cc0e4b96fedb0556dfe184d803aa45d9ee4ff2f002263479459.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAASCAIAAAC1qksFAAAACXBIWXMAAAsTAAALEwEAmpwYAAAFdUlEQVR4nD2T3atcVxXAT3LTm5vOzcycs8/+Pvt87K/zPXPOfN07d+6005smvWkSb1N7pSYNKYmxVREq1mqgKIoK4ouB0icR8aVV9EVFwScfKoLgv+BjnwXxUSIzF1382Cz2w/rttRbbYQQRhCKCMo4rQZqQWs7yKIpFTIOEhoqGhkaGRZZFZp2vUTRQUSilILmkWUIrq0UoEROYCUwYIhRhgjBGCDnjLCIIUeiHGB5YfpQHq1TMTZJJxUPNkyxQeaCKUBXiDJkzVaQ8PJ2r157TjcJ5TDjsM0oJTwiPCY8IDzENzjROzAnBCEIIXN9yMtf0MOWnY/1inaemCGTB9YCZYZC2zAyFGXIziNMWkvBH75w8/efvH7yUVxJGDHUuXQSIbZpLaBCzjQmzwAkwDgnGEPkAFREZSaYTsSztKMutKYWpwmwUVbM1xVRk4yAdiWzUD9KHN4dPP/3lXz64/8fHR29fqyXpn7vQWQsiQwOFSAAQ8SB2tKCpIBRCBPxGsYSSXLJHV5rb82FmK6EHppqm7cIM52Y4l/XeWlPN/DhbDoKn//7Tv/78g6f/ePLrb38Wdredc9sAB0IVPMkREQDAtSCN6VEjVSigB6YK5RGPONsfTxbtZFi1Qg/sYM+2czXYN+2BHuyHxSSuZkTlyO18/ORr//nrDz/93fv3jqdb27vnL3S2O931nnRJeOwj6iPqjDL5+RfKJjfI8+YKFjHHmLrMCNuGehjZOiymLJ8yM2RmSPWA6jpOx11fZBHIUvvuneWDFzNFvfMXOs521zm3A1kk0wHmEUAEIOrokC6KSAXMBzjAJI9wa6I3798btAeJHUpT3r5yMNs7gLrmGwHTDZOl42w12q0UbpV/fU8PEsh6W8jtbG3vbHV6UdpAIlyAfESc/crkEeUQ+wBpQadZVGn53W98ebZ3SNVgOhp94YV0WJbofx0w07o+Buedowa30ssjaDkogr4CDtlxLjjrILqEPAaIIsyd26tRQgkCGAC0Z+hrUxlzJkKrs7EwzWo+XhWWh/r/I2KmRTyS4NwrMzZNkaZgotw2fKZk5xd2Z5n2YuD0XEwD6UG8XjIAiCOCAHJdOFL07h5/dFTItFHZOLbtqK7nRWq1TbJRkI42mlbIvEm6rz8nDnN4beidTMD1Bl4d4pcamuKLjPj1dIk3S9Y2cwihGBHgIt/zx0E/5UgJHqgiLieRbUxajXMbSyvSIdP15tM1RqqTlrz3snjrWngyJXNDZpY+n5PTRWzRswer4ztfeazS0tismUwdCCHGyAe+2+97/ctdgHo+46qS+USYhutCxpIEkqqSyTKQBdL14VDfW4bfvMpemQWni/j0ML7SqEWGny+xwt3jmzdP776eFbVJ02bUOsDtIwhd1/X7Pa/b7fm0h2iQ5GHaRraJdRlGmkWGqYLrMtZlkI4GqXx4lDxc4lsj/NUb4aszuijC6+NgmWPuXc5SOx03vd3Lvd1ne91dB0EPI+CDnte/DFyAMYkZW5TqjVX9xWuDe8v61Xl11BbjqrK20Da32SBX7Ofv3/rkp2///TeP//arb/3hgy/dPx4dN2yREep167po6qwuTGUT4PYc4LrA7W3oY4hCgtOID1XQalGrMJfCxoEKRRKuI05imcShu/3Wrclvnzz68L0bv/j+Gz9+5+TGvl7VtFVk5+IzrttHoKdCKkPGOXEQ8gHwXLcP3D4Ang9cAIAHAAD+Gggg9BDyCUGUIs6IFGQq/a/fWf3se2/eaP27q6QJ3RB0pgbHBFy6dKm/EYDdDgZ9SrGD1uGj9ZRcH/TOTgjP8jUIumfgzeXpqvzJu597/ODlTz76zmdm/P7V8rDkhSSFpOu6m7dtCrqbE/0XQEUJoCVk12EAAAAASUVORK5CYII=",
+            "nextheight": 2160,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Geralt approaches Iris in the Everec mansion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "One of the most pitiful characters that got stuck in my mind was the wife of Olgierd, "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Iris van Everec"
+        },
+        {
+          "type": "text",
+          "text": ", from the \"Hearts of Stone\" Expansion Pack quest. While she is haunting the decaying Everec mansion as we meet her, we discover through the backstory, playing in a parallel world, we get sucked in as Geralt, that she is a gentle, deeply introspective woman with a passion for painting. Her love story with Olgierd is of such tragedy that it made me pause the game a few times to catch my breath and wipe away some tears. Even though she is a sidequest character, her background story runs deep in the game and makes her a character to empathize with."
+        },
+        {
+          "type": "hardBreak"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "EMIEL REGIS ROHELLEC TERZIEFF-GODEFROY"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Primary Game Archetypes: Sage - Redeemed Outcast - Companion"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/ca3406e1b9c97f5867ced1cf73fd5d6dd4af00bf0fc49039749b1098cf13672c.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 2160,
+            "nextwidth": 3840
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Regis and Geralt are reading between the lines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "One of my favorite characters was "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Regis"
+        },
+        {
+          "type": "text",
+          "text": ", an ancient higher vampire from The Witcher 3: Blood and Wine expansion. Aside from Vesemir, Geralt has no real stronghold. While Yennefer is wise and strong, she often lacks the stability to be that type of companion to Geralt. With Regi,s it felt to me as a player that Geralt finally had someone to lean on in a mental sense. Regis is knowledgeable, well-spoken, and, in a way, philosophical, shedding light on Geralt's otherwise sometimes hidden traits. His ability to show empathy and moral capabilities makes him stand as a true equal to Geralt in the final stage of the game. As a higher vampire, Regis is a reformed blood addict. His profound backstory makes his guidance with Geralt more believable. At the same time, he makes a humble and loyal impression on players as he does his utmost best to save his friend Detlaff from an inevitable ending."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Memorable characters require profound work. There are no shortcuts to the best of my knowledge, and to be honest, why should there be? Character design is a beautiful craft, and when done well, it can create memories and relationships that extend far beyond one or two generations of viewers, listeners, or players."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Books to Game to Series - Major Character Inconsistencies"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Between the books, game, and show, there are some major character inconsistencies. Some of them can be appreciated, while others just feel off. Often, these differences are caused by priorities given to different characters, but they also heavily rely on the targeted audience and, of course, the freedom to make certain creative choices when directing a series, writing a book, or developing a game. Here are some of the character inconsistencies that stood out the most to me between the books, game, and series:"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Triss Merigold"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Primary Game Archetypes: Caregiver - Lover - Ally"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/0faee99b3a43567b423f1fcfef0271c5177977f39f80eac24d0bb2a0d5f3662a.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAASCAIAAAC1qksFAAAACXBIWXMAAAsTAAALEwEAmpwYAAAFh0lEQVR4nD1VW2wcVxmemXO/n7l4Zndnb96dje3d+hLbu23cOHHsxnEdXxQShxAc3BCaGqmqRAskbSUSNYBIqz5EiURoHiokLhKoFCFEH1ChAkSkPiDIEwIJeKCVqITEI4KHRbOb8uubo6Pz8H3f/Ge+fxxnUBB4YAAIc7iu47gPzzmFBEMEPYwhY4QxQmm+MkY4Z4PihFKMUY3AGgYJApYCArwhs0OAhwBgKAfIWTzHdVq16PzmzPqRLI4MwYhgiBHgnA4hpZB5Cc5ZfsIoYXQZsed8s6f0CuXYc3N/QyjiGUo0hZoCCAGCwCj64sXF39y5dP/e05/bnHJclwy8c0YYxZTi/0tiBAjKDQbQu1MJ7taCB1964vXDjdTzJAUcuQh4jqZIUWQZ8hlkFALgVYv+t69uvXvjU7+7dfHC0pjruYzkjB8j3w9b9FCV06NS/Gw8/uvGdP/Nz3zvaDZHSd2yWCCMgCMI0jS3EytqFXUcZ3Gm9taV7fdv7L717NqhxgiAnsjbwodQSioljTXGGD0oxvgZLp8yuv+N7f4PLn8+C1IKWj4bDzjDniMpCQQJNY+twBgaxV68uHjv6sY7187d21+dacYehFqJAXW+ck6VEkrmMEoiTLa7pZefqFzohN/cGvvlpd5mI+gV1KglCyWlGHS04KEW9URPjKh6JDupOTVfOLtQ/dr+ylf2Hp8d9UuRZJwJyZQSnFOtlR481mhMxXI7+e3LvXcvjf34fPPWk+m1lfLlw9XL3cJSRW8d8DXHjpE8MKJg6Il2tDVfXD7gP1pR7bJZm062eulEIk4/lq5NJyr3zqTkxmjzcXsCX989m/18f+LBU80/frb1i93sh+da392beXWz9WTDbDZtURPHah5oMZ6a9dlkfTZZfSRaathOqrujpttJR2P96cPlL643J1PLGNNK5NRDAaN9qyaq/u5u7+tPz986O/aTnfq/Xl3v/+rKn19a2hs3jxZUQVFHSSo565T97bnC6W7yiV5hOTPHGn63oudGg8mSPDGVLIwl81U/MEJINrxdY7RVwlfMKLG00zv1zOJ3Xlj409Xp/nvP9z9644Ovrr7Q8zsB1xQ5GAGEYatgTkyNnOkVtrqlqUY4Uw2my7ZdkAdLql2L5rL49GR8rOkDjJXkSnItuRU44KQW6V+/sff3Hz3z729t9L+/1P/LK/1/3H37fPukFgcs1xQ6CAGEgJVktmY3DiaTtSCN/VYtGi0FjaKda0TTVX+mGlyYSXanIiHz6ErJtWCaAo3BWNH+dLd3f7v9t+ur/XfO9O/v/vf22n5mdrhqaCaHAnkgMUwsnUz1Sic62okfn4izkl9PdLviH6z4y83wufnCF2bjki8II5xixYimIBQkluRIKJ8Pze3u6Ie3z35w8+Qf9mdPVvSWkGWBCHIdzojgNNA0texAKNpFvTYdbxxMmrEakTiLZBqKiUQfT/VSUQQCI5TnWRJgKAwELilS13Q782+s1K8db77/5cWbO9MXZkrXHxtNGJIEOIwSKwdB0yy1pBKQbESWIlG0LIvkeCwjRUPNOcUAAjxgxxgKAhQBlqGiYgWGzk3G/3x9rf/2mf/cmHtltXyyEdw8nBU1gcB18iFMcZ5PSSOFE42ziKchnyyKWqw6qamPGGvlSKBCK63mnOUThiGgsKspCDguKXx9pfr7K8c+vPPJN1frpzJ/NtFdKxh087EPgIcQYAQxRjSDviSlxNTKYb0adbL4SKcwUQ8rI8pY4VsZBSr0pdVMMEKQqwbvUdT4zk7rwUtzH7126L3d+rNzQapJQAECw/9KXg6E7vBzkhInsa6X7HjVjhXV8mzxyELjaCs43vRzGc2seQjOEYUeh64kXiPgj8TqUFkvlVU3USFHOXVO7vwPy4nrk0Y9HHwAAAAASUVORK5CYII=",
+            "nextheight": 1080,
+            "nextwidth": 1920
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Geralt and Triss are strong allies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Triss Merigold"
+        },
+        {
+          "type": "text",
+          "text": " is known to players of the game as a warm-hearted yet courageous sorceress who has been a long-term friend of Geralt's. To me, she was the character with the strongest inconsistencies between books, game, and series. In The Witcher 3, we encounter Triss when we enter the questlines of Novigrad, where she has been working in the shadows to free fellow oppressed mages. In the game, she is depicted with vibrant red hair and a wardrobe highlighted with turquoise accents, fitting her healthy and astute physique. Yet the original appearance given by Sapkowski was chestnut hair and extremely fair skin. In the series, she is played by "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://de.wikipedia.org/wiki/Anna_Shaffer",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Anna Shaffer"
+        },
+        {
+          "type": "text",
+          "text": ", who has brown skin and curly dark red hair (in the series), with her robes being, in comparison to fellow mages, relatively simple. Within the game, players get an option to romance Triss as Geralt, and their relationship feels rather dramatic when the books let her appear much shyer about her feelings, and the series puts her in a purely platonic seat in that regard. I don't dislike the inconsistencies; in fact, I find them evolving healthily, considering when the books were written, when the game was released, and when the series first came out."
+        },
+        {
+          "type": "hardBreak"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Vesemir"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Primary Game Archetypes: Mentor - Caregiver - Sage"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/6b75bfe6b840661dde3273c61758b4b70dbcef547f07239393bd09697e6ddcd6.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 811,
+            "nextwidth": 1440
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Geralt and Vesemir on a monster hunt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "In the game, "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Vesemir"
+        },
+        {
+          "type": "text",
+          "text": " is portrayed as a father figure of all the Witchers, \"born\" at Kaer Morhen (home of the Witchers), while his relationship with Geralt seems to carry a special bond. He is the oldest surviving Witcher we get to know, who offers Geralt wisdom, guidance, and unwavering support through the different battles players encounter. Throughout all genres, Vesemir is described as old, resilient, yet gentle. In contrast, he assumes an action-involved and plot-guiding role within the series. The books keep him relatively neutral, more on the nurturing side, and less directly involved in the main storyline. While playing the game, I could really appreciate Vesemir's presence as it felt like there was someone Geralt could rely on. For the most part, Geralt carries everything and everyone through the different quest lines. It feels more realistic that our hero/anti-hero Geralt also needs occasional external wisdom and plain, good old help. I wish Vesemir were available even more often in the game, and I'm not a fan of how he evolves in the Netflix series played by "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://de.wikipedia.org/wiki/Kim_Bodnia",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Kim Bodnia"
+        },
+        {
+          "type": "text",
+          "text": " (he is playing him extremely well, though). I believe his nurturing and fatherly side is more valuable to the storyline than involving him more actively in the fights and power-driven schemes."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Dandelion"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Primary Game Archetypes: Jester - Lover - Companion"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/cd367ee819a14253ffa785a2353adc558019508c0803d78f8e3f54f01bef6c9a.jpg",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 720,
+            "nextwidth": 1280
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Dandelion and Geralt are observing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Dandelion"
+        },
+        {
+          "type": "text",
+          "text": ", aka Jaskier, is a flamboyant bard and one of Geralt's closest friends. He is the one documenting a good portion of the Witcher's adventures with wit, flair, and some exaggerations in his "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.youtube.com/watch?v=H_pkpaWFJa4&t=119s",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "narrated storybook"
+        },
+        {
+          "type": "text",
+          "text": " (part of The Witcher 3 interim sequences). He seems to be somewhat floating through life and has a knack for encountering trouble, and usually is in need of saving by Geralt. Only the game gives Dandelion a rather vibrant choice of outfit (bright purple colors with a feathered hat); within the books and series, his wardrobe still stands out, but is much less vibrant. While the books and game stick with the name of Dandelion, the Series renamed him as Jaskier, played by "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/Joey_Batey",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Joey Batey"
+        },
+        {
+          "type": "text",
+          "text": ". Similar to other characters of the game, Dandelion is also mostly location-bound around Novigrad, owning an entertainment establishment (acquired through questionable means). Throughout all genres, he is responsible for delivering comic relief and lightening up rather intense situations that might otherwise feel too heavy and gloomy to bear. As a jester archetype, I believe he can sometimes be too serious in the Netflix series, and I wish he would visually stand out more as well. A girl can dream, right? Here is some reading relief for you, my favorite song from the series:"
+        }
+      ]
+    },
+    {
+      "type": "youtube",
+      "attrs": {
+        "videoId": "waMkFIzvDpE",
+        "alt": null,
+        "title": null,
+        "blurDataURL": null,
+        "float": "none"
+      }
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "There is More"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "We are delving deeper into my admiration for The Witcher 3, and this new vertical about gaming on my blog. I hope it was as much of an adventure for you as it has been for me so far. I have already written some other articles in this series, and I would appreciate it if you could show them some support. Enjoy:"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://paragraph.com/@stellaachenbach/gaming-or-why-the-witcher-3-still-rules?referrer=0xD2BC5cb641aE6f7A880c3dD5Aee0450b5210BE23",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "dont-break-out graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Why The Witcher 3 Still Rules - From Epic Acts Of Heroism To Moral Challenges"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://paragraph.com/@stellaachenbach/gaming-or-crafting-the-continent",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "dont-break-out graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Crafting The Continent - The Creative World-Building Of The Witcher 3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://paragraph.com/@stellaachenbach/gaming-or-witcher-3-character-design",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Witcher 3 Character Design - For Players Who Love The Lore"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Fashioning Geralt of Rivia - Decoding The Witcher School Outfits & Gear"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Let me know if you want me to look at a specific game in the future. I am definitely open to it and will see you in the next one!"
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Support Me "
+        },
+        {
+          "type": "emoji",
+          "attrs": {
+            "name": "sparkling_heart"
+          },
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If you enjoy my writing, please consider supporting me. There are several ways of doing so, and not all of them cost money:"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "start": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Subscribe to "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://paragraph.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "this blog"
+                },
+                {
+                  "type": "text",
+                  "text": ". Share it with your friends."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Follow me on "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.youtube.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "YouTube"
+                },
+                {
+                  "type": "text",
+                  "text": " and/or "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.tiktok.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "TikTok"
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Buy me a "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://ko-fi.com/stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Ko-fi"
+                },
+                {
+                  "type": "text",
+                  "text": " so I can keep my energies high."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    }
+  ]
+}

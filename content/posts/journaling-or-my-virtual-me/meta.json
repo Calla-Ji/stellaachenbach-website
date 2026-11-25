@@ -1,0 +1,54 @@
+{
+  "id": "5HynZ5EfM0gre7a1Bom9",
+  "title": "Journaling | My Virtual Me",
+  "subtitle": "The Story of NOVA",
+  "slug": "journaling-or-my-virtual-me",
+  "publishedAt": "1775771919670",
+  "updatedAt": "1775771919788",
+  "imageUrl": "https://storage.googleapis.com/papyrus_images/1b4023bc5cf57d41cfa66e9dbe64615083fffa3122e6b989f7597dc967dbc0db.jpg",
+  "categories": [
+    "virtualself",
+    "digitalme",
+    "avatar",
+    "digitallife",
+    "virtualme",
+    "character",
+    "charactercreator",
+    "3d",
+    "blender",
+    "ue5",
+    "comfyui"
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/1b4023bc5cf57d41cfa66e9dbe64615083fffa3122e6b989f7597dc967dbc0db.jpg",
+      "file": "1b4023bc5cf57d41cfa66e9dbe64615083fffa3122e6b989f7597dc967dbc0db.jpg",
+      "bytes": 955936
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/2c6b1f4ff19bcd3bdb32e25c97e434a8ecdef686e51bc3b464511be5c20ca5fa.png",
+      "file": "2c6b1f4ff19bcd3bdb32e25c97e434a8ecdef686e51bc3b464511be5c20ca5fa.png",
+      "bytes": 903544
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/7fd4fd27840cef285e210304f11020a91c094db27896f5b0290c50219eaa1ee1.png",
+      "file": "7fd4fd27840cef285e210304f11020a91c094db27896f5b0290c50219eaa1ee1.png",
+      "bytes": 739177
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/d159ee27e8698b30add14b0e790929ad94bf625132b863f699b21505aceb6e00.png",
+      "file": "d159ee27e8698b30add14b0e790929ad94bf625132b863f699b21505aceb6e00.png",
+      "bytes": 3019423
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/20c20067414696949c0e29e19b33313a59f7a0b2504d46492f1222ec589ea3b1.png",
+      "file": "20c20067414696949c0e29e19b33313a59f7a0b2504d46492f1222ec589ea3b1.png",
+      "bytes": 4758584
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/10251e152c261936878d4ea29cc88fbcdf1d9883efe3ed2724fb91b8fed6be34.png",
+      "file": "10251e152c261936878d4ea29cc88fbcdf1d9883efe3ed2724fb91b8fed6be34.png",
+      "bytes": 6918941
+    }
+  ]
+}

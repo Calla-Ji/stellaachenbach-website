@@ -1,0 +1,1083 @@
+{
+  "type": "doc",
+  "content": [
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Just last week, I told fellow creator "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.linkedin.com/in/vesnastawa/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Vesna Stawa"
+        },
+        {
+          "type": "text",
+          "text": ", aka Orchidea3D, that it had been a slow start this year. She looked at me like I'd said something ridiculous. I had shipped three web apps for creators, published three websites, held a webinar, and I was still calling it 'slow.'"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "This piece is about how that happened and what building specifically the three creator-focused web apps taught me about myself and others."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "What is vibe coding, and why don't I feel bad about it"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Vibe coding is a term for using artificial intelligence to write code and build websites, programs, applications, etc."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The term gets used somewhat dismissively, especially on social media, because the idea that you're prompting (communicating with AI to create an output) your way through a build rather than writing every line yourself feels still wrong to many people. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I'm here to tell you I don't care what these people tell you. The tools exist. The output works. Now, normal people without a coding background have the ability to positively influence the world, and that is very real! And that is what matters to me. Do we still need people who write line code and invent new systems and code infrastructure? Absolutely, more than ever before, if you ask me."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I'm a designer and governance operations person by background. I understand systems, I understand user experience, and I understand the problems creators face because I am one. What I don't have is a computer science degree. I learned to code from my dad back in the day, in school, and through some self-motivated Python studies and Processing. I never loved it or found it intuitive enough to stick with. Vibe coding let me close that gap without pretending it didn't exist."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The three tools and where they came from"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Each tool I built came from a specific frustration I either experienced myself as a creator or heard from fellow creators persistently over the past two years. Finally, vibe coding allowed me to actually build those tools exactly the way I imagined them to feel and look. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I recommend using the "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Creator Tool Suite"
+        },
+        {
+          "type": "text",
+          "text": " in this particular order for the following reasons: "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Creator Branding Studio"
+        },
+        {
+          "type": "text",
+          "text": " will help you bring clarity to you, your services, and essentially your personal brand. With clarity comes a stronger connection with the audience and visual distinction, aka more clients. That leads to the question of how to best price yourself/your work. This is where the "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Creator Pricing Calculator"
+        },
+        {
+          "type": "text",
+          "text": " comes into play. Lastly, to conclude a deal, you will need a contract that protects you. "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Creator Contract Builder"
+        },
+        {
+          "type": "text",
+          "text": " will help you put that in place."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "CREATOR BRANDING STUDIO"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/65c49b316b125c24fa1137a8341ded92691ca08b7b5201d41b2f2ff8808beccb.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAARCAIAAAAzPjmrAAAACXBIWXMAAAsTAAALEwEAmpwYAAADkElEQVR4nL2T3UubVxzHn/9hsKy+UBvT4LJ5Jdtqt1x6E6Q3UuqFcylI1Uww0SQTpFFBgp2aomt2Yewa81oTh1DUJK0xbVAwIcaXvD/nec3LUfMkpsmWyXaT8UTYzaDmqh++HM7hwO/D+cJBkI+P4I6Ay+Px+C08Hp+lRcBvaeHy+Dw+/0Z9PYfDYe8Egv/ly9bW1poEnIYGbvPt9vbvvvqm/e63wq/v3L39+RecxqYbN299WtfwyWd1nMamuptcNk3c+qbm+ltsGpt5XD7/mtETExMIggiFwsmpqRd6wwv9itFs+s2wsmIwGsxmk8Vislisq6vmly+v9mar1WxlV5PVavt9bWBgAEEQm812jUAkumfccOwCyhsnE2TStLrx7PnavNZ4Eo5RFEnR1Pn5+eXl5Z/l8gWT/Zth/sll/8pmy+Xy7OwsgiCVSuUawT2RyGi3PzdZLGvrx6GTyZlff/zp5x8kj11uL4FjAAA6mYRVUkn6/dnZBYT5U5bp6emaBI8ePdT+sjA3p3m2sBCPhr17+5uunQ3nTiQaS5LE6elpPp9nGCafzx8eHeqWdbrlZZvdnoEZtbo2weiwZGpCNTf/VKvVhkNH6XQqlaQzmRRJEhiGkSRJ0zSEsFAoOJ1OYZWHYjGEUK1W1yTo6uqyWC3BYDAcDgGAEgRBkmwIAg+FQ7FYHACUpimapgEAwWAwEAiEQiGGydYq6OjoePfuLYQQxzGCwK+mUxSJE3g4EsFJgqJpkqIhzAAMj8XSiQRMJNKlUvHJk5kaBSK3251KJTEM4FVYDcH2Ez48iociBAoIFKQoCgAsGiEiYQJN0KVSaWamVkHH9vYbmqYSiTiKoihAAUABBtjj8QmFgiSGJTGcIshoLHqCHkfxCEahxeL7Wivq7Oz0+32lUpFhsrkck6uSv8jnckw6k4FnZ9lcLl+4KBaL8BxiBYz+g4ZlWKlUFhcXEQTxeDzXCNra2iQSyfj4uFw+Kq+iUMqVSqVSoZDJZDKpVCaTKRQKpVIxNjamHFPKlXLVpEqjmX/w4P6HfvLV09bX15eWluY1GqlU1t3d3dPT01vl+95esVjc19fX398/ODg4NDQ0PMyqpNKRkZHRxyqVwWjc3NxCUfRDFSEIotfrl3Q6m93+6tXG1taWw+FwuVyvWd7seDxvvd7d3b2r7O3v7/t8Pp8/EDg4OAj6/YHX29sOp8vtdv9XxsfgX8IIgCgUfhcxAAAAAElFTkSuQmCC",
+            "nextheight": 1242,
+            "nextwidth": 2394
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Sound relatable:"
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "'Every time I have to write a bio or a pitch I start from scratch. It's exhausting.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "'I rebrand every six months because nothing ever feels right.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Personal branding as a creator can be a huge challenge. I know it was for me, which is why I didn't do my own branding and instead worked with a small studio in Düsseldorf that did an amazing job. But the truth is, creators rarely have the resources to hire someone for that purpose. While I can't take off the logo-creation process or final visual outputs, "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Creator Branding Studio"
+        },
+        {
+          "type": "text",
+          "text": " can help put together a conclusive brief. With that in your hands, you can either create your own brand assets, if you have the skills, or ask a fellow creator to help you out on a budget (more clarity on what you want means less work, less back-and-forth, and ultimately a less expensive product)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Try it out → "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://creator-branding.com/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "creator-branding.com"
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "CREATOR PRICING CALCULATOR"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/fe598832247d917a39f9abd3a1ecb123d95f6c568bf2a0f940712668a3a243a5.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAARCAIAAAAzPjmrAAAACXBIWXMAAAsTAAALEwEAmpwYAAADvUlEQVR4nL2T7UtbdxTH7//gC+mgmt1eo6Zm2slgohu+kRa6jTKRWVBba31ITGJuU7vGNqaurquMzY3J2NzGHL4Y2IEgLKnxKWqsUfNkkyXpzZPmPv1+997cxGToikKGC4y96Uzf9PDlcOBwzofvgYMgrz5kMlmRRIJimARFUQxDMWkRihZJ0CIUKyw8VVBQcNwrK8tJ+h/J5fK8AIWFhRXyN2pq696uraute7funXqZvAorLcfKZK8Vo6dOS06jWPGZkmKs5HVMipZIUWkpKi09U1YuLS0/nm9qeuFqo9GIIMilixe/vDdsnzE5zHPOx/Nbc1bnwrLLuupZXnNZV13LtuOc07LNbbW5F1Y8i8tBm92g60cQZGpq6gRAS2Pz1Hc/JrzBPX8oFYwwO/FYKMzs7ooAigCIACYhl+L4PV4QAcyIyX0a/BUls0JqdPgBgiDZbPYEQHNj46/ffk87toHLy7p94UAwGgqRsRgZ28llemeXJSlI0YCkBBYKoajoJw7j4HPjUF4AnVLZ19UTWLLx237W44sQBBUnIQs4CBMcl+D4BMeLPM+zLAcAD6EQjiYDxBEJ8wUoW9pHDMboky3e7WPd3vAzgtrZBRTNUDSkmWPSP3s5huEYlgOQf1kHyvb2oVu3idV16PExbl/QH4hGohRJkvE4GY/TFMXQNMuyNEXRFMUyDE9Ekv5nLwFob2n55tOH0fUt1uUlnU95kkpDLg35fU74kxNSAGYgv58QD0TxeXLvQEwlwrGkP3xEghFDfoCG+oaNGbPgDcbtTs4bGPvqa8X1Tm2vWtWtUHUrejo6FZ3d6h6lWtGrViiHP7lP/RHIENEjCozk6aChvt762zTr9kXWNuHTQK9KVVFV9VZNTXllpazy3NmqN2WV53KF9GzFhfc/iDg9mVDsMM6OGIx5Ad47f95jWTyM0elgJE3EkgCKLEgCuAf5PY5Pc0JaSGR44Xk6E/BsT/78ywEFsnwqu3849uAhgiBLS0snAKqrqzXXrg/hN/VKtV6p/litua3u06u1erV2QKMd0OADWvwufsOA6wZv3Lyn67/ff2tEf2ds+LOPLn14/MlNL/jknLXp6enx8fEvRke1ON58+XJLa2tr25XWtrbWtrYrV69e6+jo7Orq7unpVak0fX19WlyL47hOd3dwcGJy8neTiSCI/zsRgiATExPjP/z0aOrRzMyMyWQym82zs7MWi8UyN7e4aF1ZWbHZ1nJaX7fb7RsbG5sOh9PpdG1uOizz8+bHswsLC/8e41XE3yibefRS/SvaAAAAAElFTkSuQmCC",
+            "nextheight": 1242,
+            "nextwidth": 2394
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Do any of these sound slightly familiar to you?"
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "'I charged less because I really wanted the project.' "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "'I just pick a number that feels right and something the client might still pay.' "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Seeing talented people undercharging themselves into burnout is what made creatorpricing.com the most pressing tool I wanted to build. Pricing is emotional for creators, since it feels like you're pricing "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            },
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "yourself"
+        },
+        {
+          "type": "text",
+          "text": ", not your work. I wanted a tool that removed the emotion and made the math unavoidable. The pricing tool I created doesn't rely on outdated ideas like location bias; instead, it focuses on an individual's expenses and needs. It also makes slight distinctions among digital creators, physical creators, and content creators, as they use different measures that affect their final rates."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Try it out →"
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "http://creatorpricing.com/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "creatorpricing.com"
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 3
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "CREATOR CONTRACT BUILDER"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/9ed8cd17ebc0a2f784fb3d0e5f056a514080fa10e38e2a646b26e033d9c8bafe.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAARCAIAAAAzPjmrAAAACXBIWXMAAAsTAAALEwEAmpwYAAAD2ElEQVR4nL2TXUxTBxTHb/Y4V+KL9mPadddaCgPrwAZhJsw1W4wPW3DZMhIFA9MWW/qhIm3lK5BlODuwUFz4WoG5mXQ2LhKLtEin4ARWEOjnbe/tvbe3LULllgtIFpnpgizLXjbqi//8H87T+Z1zcv4A8OqVnp6+iwOyQe4uEGSDIIfL5XD/rulMJn3HDjYIsnk88F/m8vhcHj8tLTMpAIPBYL31dkZWNi9zX0a2MDsnb887GdvojBQmaxud/vrOnTQmg8ZipmyYlcJi0RgMGoOewmLt5nC2aF1bWwsAQH5efkNFZd8VQ6++ratJ36Fr/u6bpo7Lzd1NemOLoUdvMF5pNba09uhf1C2GH6+2X2/vMncby0pKAAAwmUxbANRyua66DnvooDz+Tz8pOJh36LDow8Oij4S572VmCwVCYVZOblZOrkCYc+BgXppAMPrLrcQilVik2r6+BABAIpHYGlBRJn105y507zdVmfR6e5epq+fmDz8dyhexeal7M/fRQZC5h8sXvMvh81/bvv1Gt3Edj/yBhnX19ckCtHKVa+iezz5ad0E9defu7xbrjG04//0P3gS57L2pb9AZdA7Iy8jkpPIBWoqp0/icePwMjzTVNyQL0JQrpgaGoo7ptsbLxhZDn+GqUd9aUa6QnhIrZeUqmVJVrlDK5Cq5Qlp2ZnLAtoaEnuFRXZKAzwsKzJ3fhyYeLUy7CQ/kmZn1zjrxAEzNx5ZjT6iF2CpJPo0vrW16iVqGsbgH+pN4rKtLDnBEJHrYbyE9/ohjOuByO51OBIZDKIYFURQJut3uAOTHMZwIEZFwOEQQJIRQXvilAEdGzLeezPoijpmg1wdBEBoMhjGcwHECw7weL+TzhUOhCEHMRaPR6FwcRpch5Hn4ZTb49cbN+RkXPj7pm3V63G44EEBgOAgjCIy4nK4A5MdQFENRAsOIUIj0IxSErBNzurrkvujjo0enB4fXschTKLgY2RiSjMXiJLlExuNkPDa/sESSKxS1Qi2vraysrq4mFsjEQjyxtm5o3MiB3W7fArB//wF5yZf1qgrNmXKlTCYRiyVi8YXz57VqtaZSXaXRaNWaKo2mWqutuXixpqq6oVJ9SVNt+Kqx8NixjSR/9h9J3lzNbDZ3dHR+29ysPHv2i8LC48dPFBUXFxUXnygqKj55srS09NTp0xKJRCqTyRUK5Qupzp2rqqnpu3bttsXi9fv/70QAABh7ezs7u02mn/v7+y0Wi2VgYNBqtdlsVptt2G6/f39kdPTBph+MjY2Nj4+PTzgcjsnJqYkJx9DQ0OCgdWRk5J9jvAr9BT9/PZ2vxuFnAAAAAElFTkSuQmCC",
+            "nextheight": 1242,
+            "nextwidth": 2395
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I have heard these so many times I lost count:"
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "'I didn't have a contract. I trusted them. But then I never got paid.' "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "'I did the work. They disappeared and ghosted me.' "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "'They seemed trustworthy. I didn't want to make it weird with a contract.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The truth is, the really weird thing is not having a contract in place and doing work for anyone. Since not enough advocacy is happening for creators and freelancers as a whole, companies feel protected enough, but "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "WE ARE NOT"
+        },
+        {
+          "type": "text",
+          "text": ". So, having a contract in place and your client not questioning it is a matter of respect, not an optional add-on. A client who will not turn into a red flag in the process will not object to signing a contract with you. A client who might already have exploitative intentions will oppose. And remember, a collaboration with no paper trail can cost you months of work, money, and trust. Meaning not having a contract comes at a price. Something I also learned the hard way at some point."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Try it out →"
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://creatorcontractbuilder.com/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "creatorcontractbuilder.com"
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "What building actually taught me"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Now you know about the tools or web applications I built and the reasons behind them, but I am yet to share what was the biggest realization I had through that process, and news flash, it wasn't technical. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "It was that "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            },
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "the problem should be the product"
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "."
+        },
+        {
+          "type": "text",
+          "text": " I didn't start by thinking \"I want to build a web app.\" I started by empathizing with a group of people (creators & freelancers). People I am in contact with daily through Unlock Protocol and The ALANA Project. \"Why does this keep happening to people I know?\" The tool was just the answer."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "It reminded me of the first design history lesson I attended at the University of Applied Arts back in the day. I struggled listening to the Professor in charge, who was so terrible at speaking, but he said one thing that remains true and keeps resonating with me more today than ever before: "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            },
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "'Design was born out of engineering. It became a necessity, not an option.'"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Today, I believe the reason for that is that engineers build incredible infrastructure, but their core motivation is often not about the humans that technology is supposed to serve. While designers are taught that problem-solving and ideation are the core of their discipline, in collaboration with their audience."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Another realization I had slightly surprised me: Building things made me a better advocate for creators and in other spaces, too. When I sit in DAO governance calls, work on ALANA, or bring my freshly adopted dog to its physiotherapy, I feel I can truly help solve one or the other problem. I believe that feeling comes from understanding all ends of a product/service/tool: the audience perspective, the designer's wishlist, and the reality of engineered infrastructure. "
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Vibe coding is not a brainless tool you can use without any clarity, or it will spit exactly that back in your face. "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Neither is it a magic wand you can swing at anything that crosses your path. But it can help solve problems one step at a time and with our collective imagination and creativity!"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "To me, these three tools are just the beginning of what I decided to build through vibe coding. The truth is, we have more important problems to solve than those specific to a particular group of people. That is what I have set my eyes on."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If you're using any of the "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Creator Tools"
+        },
+        {
+          "type": "text",
+          "text": ", I genuinely want to hear what's missing. The best features always come from the people with the problem, and from using a tool to solve it. Please don't be shy, reach out to me on LinkedIn or any other platform, and let me know your honest thoughts."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Support Me"
+        },
+        {
+          "type": "emoji",
+          "attrs": {
+            "name": "pink_heart"
+          },
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If you enjoy my writing, please consider supporting me. There are several ways of doing so, and not all of them cost money:"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "start": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Subscribe to "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://paragraph.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "this blog"
+                },
+                {
+                  "type": "text",
+                  "text": ". Share it with your friends."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Follow me on "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://warpcast.com/stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Farcaster"
+                },
+                {
+                  "type": "text",
+                  "text": ", "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.youtube.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "YouTube"
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": ","
+                },
+                {
+                  "type": "text",
+                  "text": " and/or "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.tiktok.com/@stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow",
+                        "class": "graf markup--anchor markup--anchor-readOnly"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "TikTok"
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Buy me a "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://ko-fi.com/stellaachenbach",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Ko-fi"
+                },
+                {
+                  "type": "text",
+                  "text": " so I can keep my energies high."
+                },
+                {
+                  "type": "hardBreak"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    }
+  ]
+}

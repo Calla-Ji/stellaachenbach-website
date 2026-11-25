@@ -1,0 +1,1211 @@
+{
+  "type": "doc",
+  "content": [
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "During last week's "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://x.com/janeyparkxyz/status/1909622790874865883",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Fashion Tech Tuesday's X space,"
+        },
+        {
+          "type": "text",
+          "text": " run by the fabulous "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://x.com/janeyparkxyz",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Janey Park"
+        },
+        {
+          "type": "text",
+          "text": ", I met "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://x.com/tangpoko",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Tangpoko"
+        },
+        {
+          "type": "text",
+          "text": " again. Years ago, we used to frequent some of the same Clubhouse and Twitter spaces all around digital fashion. After I re-oriented myself towards "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.tokenengineering.net/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Token Engineering"
+        },
+        {
+          "type": "text",
+          "text": "/ Complex System Design and became the Lead Steward of "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://unlock-protocol.com/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Unlock Protocol DAO"
+        },
+        {
+          "type": "text",
+          "text": " (Decentralized Autonomous Organization), these spaces drifted sadly further away."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Due to Janey's invitation, I found my way back and was very happy about it. Shortly after, Tangpoko invited me to explore "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://mvfw.org/#schedule",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Decentraland (DCL) Metaverse Fashion Week "
+        },
+        {
+          "type": "text",
+          "text": "with her. Swiftly, we picked a date and time. While roaming around DCL, we had too much fun exploring, claiming and enjoying some soft questing."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "For once, it was nice being an observer and not the creator on the spot. As we strutted from booth to booth, it reminded me that part of being a good creator is accepting constructive feedback and developing an eye for what is good and what isn't so good just yet."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "imageLink",
+          "attrs": {
+            "href": "https://mvfw.org/#schedule"
+          },
+          "content": [
+            {
+              "type": "image",
+              "attrs": {
+                "src": "https://storage.googleapis.com/papyrus_images/c4f9bca531a81a882460266d529537eb.png",
+                "alt": null,
+                "title": null,
+                "blurdataurl": "data:image/png;base64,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",
+                "nextheight": 1406,
+                "nextwidth": 2522
+              }
+            }
+          ]
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Overall Impression"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Overall, Tangpoko and I enjoyed this year's event. It was more concise than the former ones, had strong DCL branding (very recognizable), and had more digital-first brands than during former events. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The event was free and had its own exquisite runway area separated from the stage where the talks and presentations took place. The core area was surrounded by the exhibition booths, which were kept in the same layout but had customizable features."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Something I wasn't able to attend was the runway events. But Tangpoko shared with me that she was impressed by the beyond-sized models who didn't just walk down the runway but had their moment of shine, taking on floating poses in the middle of the runway under an automated spotlight:"
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "imageLink",
+          "attrs": {
+            "href": "https://mvfw.org/#schedule"
+          },
+          "content": [
+            {
+              "type": "image",
+              "attrs": {
+                "src": "https://storage.googleapis.com/papyrus_images/ff68ff01236ac10bf43638ad36dda301.png",
+                "alt": null,
+                "title": null,
+                "blurdataurl": "data:image/png;base64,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",
+                "nextheight": 1726,
+                "nextwidth": 3780
+              }
+            }
+          ]
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://mvfw.org/#schedule",
+                    "target": "_blank",
+                    "rel": "noopener noreferrer nofollow ugc",
+                    "class": "dont-break-out"
+                  }
+                }
+              ],
+              "text": "From the official Website"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Best Wearables"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Thanks to Tangpoko's little nudge, I went on a shopping spree on the DCL marketplace two days before our meet-up, and I came across the outfit I decided to wear during our exploration. She also found out who the original creator of the design was (cause I didn't know how to look it up "
+        },
+        {
+          "type": "emoji",
+          "attrs": {
+            "name": "sweat_smile"
+          }
+        },
+        {
+          "type": "text",
+          "text": "): "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.chen-peng.com/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "CHENGPENG"
+        },
+        {
+          "type": "text",
+          "text": " Studio is the designer, while the person who made the 3D translation is "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://decentraland.org/marketplace/accounts/0x3dc9adacfa72e360162c2d3eb24a1a602a61d245?assetType=item&section=wearables",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "MetaGarden"
+        },
+        {
+          "type": "text",
+          "text": ". I highly recommend checking out their wearables "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://decentraland.org/profile/accounts/0x3dc9adacfa72e360162c2d3eb24a1a602a61d245/creations",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "here"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "What I love most about this outfit is its very detailed textures and perfect weight painting, meaning movements all come through as they should. The baked texture makes it feel like a puffer outfit from head to toe. Check out the full collection "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://decentraland.org/marketplace/collections/0xff26b1636e5afbc8d1a8a7a04486e3b035f03483",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "here"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/c812fc70b1cdee4de55010b87bad35ff.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1080,
+            "nextwidth": 1080
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Wearing CHENGPENG in the Metaverse "
+            },
+            {
+              "type": "emoji",
+              "attrs": {
+                "name": "cupid"
+              }
+            },
+            {
+              "type": "text",
+              "text": " "
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Aside from my personal dress-up choice for the occasion, there were a lot more free wearables around than visitors were allowed to claim. Some of them had time restrictions and were only available for a certain period, while others required some soft questing to become claimable."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "My personal favorites were:"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://decentraland.org/marketplace/contracts/0x0998ab26723f2ad6779408df3ba2d7738f7fbe16/items/0",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Sport Visor #230"
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": " by "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://decentraland.org/marketplace/accounts/0xdcb8a76c07b2715438ce8ea30732e489f845b738?assetType=item&section=wearables",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "AnneZanne#b738"
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": " for "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://decentraland.org/marketplace/collections/0x0998ab26723f2ad6779408df3ba2d7738f7fbe16",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Digital Drip MVFW"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://decentraland.org/marketplace/contracts/0x02c02eda982e775746e13011dab926c30bb388c4/items/0",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "SVD Denim `Era #130"
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": " by "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://decentraland.org/marketplace/accounts/0x92195ff32b49900ea3eee702b12dbf105213c075?assetType=item&section=wearables",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "SvitlaVolka#c075"
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": " for "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://decentraland.org/marketplace/collections/0x02c02eda982e775746e13011dab926c30bb388c4",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "SVD Denim (Ava 2025)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://decentraland.org/marketplace/contracts/0xeca0b1a945fed5d7d716ce615264498e21418a50/items/1",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Templa Winter Boot - White"
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": " by "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://decentraland.org/marketplace/accounts/0x6adf75e49bac21abab9adb9266d2cc6d90abd31a?assetType=item&section=wearables",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "wawa#d31a"
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": " for "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://decentraland.org/marketplace/collections/0xeca0b1a945fed5d7d716ce615264498e21418a50",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Another-1 x Templa"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/de3d39354c8ca2ad37a0f631ef85b44b.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAQCAIAAAD4YuoOAAAACXBIWXMAAC4jAAAuIwF4pT92AAAD5klEQVR4nI2UX0wcRRzHB487bndvZ2dnZ3bm/lLkju5hK3BwAWkBIfRPUg56NWINEKpI5SwtWJL+S5EiD4W0pMFYY6QNbapBDtqaWCVYudQ+mIaE2IcaHqwJaYhpjNEXn9XsXaHtAcFkHja7O/P5fb/z+30BovqaCzOOGSeME84Jd+rcCTVqh1DRKOFc507MuMpY2lp9DlgPYHVAi+DIsDuAVQSWLGCxuXy+cFkZ92aDTAFkWDPsoqAgGVNJJTImIlJlTP4XQCEUM763fnfs7caujqbenvbzvbGB4Y8+v/71w5/nz419O371k48/PNJ+8GBVde3mYL6xtTBg5IfKtgWMIKJ6mo61FUBCS0tLKivLa2q272+MxFobRsYm5hYWE4m5L+/8Pj156Xhn8+uNjQVFJS5fzqZcf25gc35hCfNkY8YR1ZOu8g0sskNkc0CrpLwgyAAAV37ZnXs/fZO4N5ZY8OcZAIBMURKRCjUqY9MiScVWUbI5oMqYxS5ZBEkh9CnAJBMKNfNVSqaWvDSNMcKdGqNaTuDmdGJuYWl4/BZhVOdOkrzkle0iRHsie+ITV6Ymr3Ye6WhpbWIej0KoCVCS7aG73N5cv8oYZlxW8bMwqGk8x3/mq/lzs4v1R4clpKYZTRi3CNJk/Mq///z126MHfzxe+PWX+W1V222SDBRCqcdbsaO2ZtcuXyAvC6IsQcwLhV4MBiUVp3iCJIVr648l/uwY+3HH4RHVvUkhBNGnDI0xUcXRfZEvrn26tHj/8dKD+bnZonCxXUHA5oA7a1+9MXrpdHfPGy0t+5r3N3S9d+jUCZfXZ4pgTGVcEIVwXfM7Nx5F+sZ3xwZZoBhhjJ4RoVJmh8ib7fP7c0+dfH/0swvdXTHd5TItElStyDC+Hzgf7xv6Oz7z8NaZox+8lbOlCC77oJr+wmB55eHLM5GTo63d/S7/VohNcSse2hXUeqC5ra2purrK6/WGS0KGkSdjolJm3gHU9NKXQyUvhWZOD3138d3CYk+moKQaDiX3S5j48wJt7W2D/ScW7o4zt1vW6DKeKcR8nro+cfv2dF/v8XA4FDSMvdHoc10kYiKomsfjZU63qFKcNvSE6i63J9fo62m7O3UR2Bwr+JUVLAj1D/Tfn//hUKx9cGioqaXVDs2WfQJIJYlMSKqcNaPJrmid7W/evHwWZIorc/Ski7gTgIy6aHR2dnYiHn+logJYbakinhu09QILJT/JGjvQHB05ewxkCmmAVAVQo8GCIubx2iQH4c4NJjntdAmpW8qrIg2R1+pqsyBK93D5N0FBUDOjbOM0XZ2A1OVBlIlIW0/l6qRDVP8PsU4LlEli7mUAAAAASUVORK5CYII=",
+            "nextheight": 1080,
+            "nextwidth": 2160
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "All three favorites in order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Feedback"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "As outsiders, we find feedback hard to give as we do not have the whole picture. We do not know the constraints under which Decentraland put this event together, and we don't understand budget limitations and time constraints."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Yet, I believe we have a duty to improve, even if it is only for ourselves as creators, and to learn how to better our own work. Here are three ideas on what and how to improve:"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "MARKETING"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "The world these days is very noisy, and marketing for niche events has a hard time crawling through that noise. If not for Janey's space, and even though I am still in touch with many digital fashion designers (thanks to "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://paragraph.com/@the-alana-project",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "The ALANA Project"
+                },
+                {
+                  "type": "text",
+                  "text": "), the Decentraland MFW announcement only reached me two days before the start. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "WEARABLES"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "Unlike last year, I felt most wearables were too easy to claim. These wearables have cost creators valuable time, making it too easy to get to them, and giving them out for free additionally feels like it might set a bad standard. Ideally, there are some freely claimable wearables among paid ones, and if they are free, visitors will need to put in some work (quest) to get them into their wallets. I believe this sets a more healthy standard for the creators' abilities toward the visitors."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "EXHIBITION BOOTHS"
+                },
+                {
+                  "type": "hardBreak"
+                },
+                {
+                  "type": "text",
+                  "text": "The unified booths were a great addition to this year. They are easier to manage than setting up highly individual spaces and also give young brands a great environment to shine with their products. But if the booths are entered from the side and the front, the CTA (Call To Action) to follow the brand on their socials is in the back of our avatar's head; instead, I would reposition those to the opposite wall. Also, I felt that "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.benbridge.com/news-and-events/the-ben-bridge-difference/join-ben-bridge-in-the-metaverse.html?srsltid=AfmBOop03BFlgK1l-ZGluYg_gR6Dt555LSSEXhpecCr_97h-HdDDliME",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Ben Bridge"
+                },
+                {
+                  "type": "text",
+                  "text": " did an incredible job two years ago, bringing people closer to their brand's history. While I believe this might be too much work for the unified exhibition booths, the customized and separate spaces could have done that to wheel visitors into their brand's story."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Conclusion"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "That said, I personally know how hard it can be to run anything as a mostly decentralized community. Decentraland has done an incredible job at putting this event together! "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Thank you! I loved the event and hope it will continue to exist "
+        },
+        {
+          "type": "emoji",
+          "attrs": {
+            "name": "cupid"
+          }
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "!"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Like What You Read?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "If you like my content, consider supporting me ... "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "emoji",
+          "attrs": {
+            "name": "one"
+          }
+        },
+        {
+          "type": "text",
+          "text": " by subscribing to "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://paragraph.com/@stellaachenbach",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "this publication"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "emoji",
+          "attrs": {
+            "name": "two"
+          }
+        },
+        {
+          "type": "text",
+          "text": " by following me on "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://warpcast.com/stellaachenbach",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Farcaster"
+        },
+        {
+          "type": "text",
+          "text": ", "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.youtube.com/@stellaachenbach",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "YouTube"
+        },
+        {
+          "type": "text",
+          "text": " and "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.tiktok.com/@stellaachenbach",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "TikTok"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "emoji",
+          "attrs": {
+            "name": "three"
+          }
+        },
+        {
+          "type": "text",
+          "text": " by getting one of my "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://app.unlock-protocol.com/checkout?id=dee43974-75e5-46a3-9c77-748e091779ad",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "membership tiers"
+        },
+        {
+          "type": "text",
+          "text": ", moonstone (free) or pink sapphire (paid).*"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "* I will continue creating the type of content above, but I will slowly move to a model where you guys hold blockchain-powered memberships to access my content."
+        }
+      ]
+    }
+  ]
+}

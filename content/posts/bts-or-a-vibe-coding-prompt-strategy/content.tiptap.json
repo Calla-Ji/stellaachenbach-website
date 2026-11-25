@@ -1,0 +1,2201 @@
+{
+  "type": "doc",
+  "content": [
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I vibe coded a website, it all started with the recent dog I adopted here in Lima, Neptuna. When I went through the adoption process with her, I got closer than I ever had to how animal rescue actually works in Peru. And what I found broke my heart a little."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/b24ffe6a067cacf779fa93605c3330422ee189432b7c29b7c7f9c808c58b5174.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 677,
+            "nextwidth": 960
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Independent rescuers are doing extraordinary work with zero infrastructure. Posting to Instagram, TikTok, and Facebook, hoping the algorithm is kind that day. No centralized platform. No formal process to protect the animal or the person adopting. Just goodwill and social media, and fingers crossed."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I'm a designer and builder. With my accumulated knowledge about vibe coding, I had no excuse not to build something."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "What Vibe Coding Actually Looks Like"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "You might have heard the term before, but for those who have not, vibe coding means that artificial intelligence, specifically LLMs (large language models), is used to assist in writing code and programming software. Andrej Karpathy, a  Slovakian-Canadian AI researcher, coined the term in 2025."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Vibe coding is often used on social media as a slightly dismissive term; the implication being that you're not "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            },
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "really"
+        },
+        {
+          "type": "text",
+          "text": " building, you're just prompting. I want to push back on that."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Vibe coding is a skill. It requires you to know exactly what you want, describe systems clearly, make quick decisions about architecture and trade-offs, and iterate without ego. For someone with a design and operations background (and an ADHD brain that moves faster than it types), it's genuinely the most powerful building tool I've ever had access to."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/f4398497471bea5ac1163843f98da52225541c0e21233c99e585398e7ccff49a.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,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",
+            "nextheight": 1810,
+            "nextwidth": 2976
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Many of my friends and colleagues have come to me to understand how vibe coding works after seeing "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "http://creatorpricing.com/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "creatorpricing.com"
+        },
+        {
+          "type": "text",
+          "text": " and the other creator-focused web apps I built. I created "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://adoptame.pe/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "adoptame.pe"
+        },
+        {
+          "type": "text",
+          "text": " using "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.figma.com/make/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Figma Make"
+        },
+        {
+          "type": "text",
+          "text": ", but the tool only gives you an environment you will feel comfortable with. What you truly need, though, is a strategic building plan!"
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The Five Steps That Led to Adoptame.pe"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "After reviewing my prompt history for "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://adoptame.pe/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "adoptame.pe"
+        },
+        {
+          "type": "text",
+          "text": " and my other projects, I noticed that they all follow a similar yet clear pattern. To be exact, five phases that repeat across almost any web app you'd want to build with the assistance of AI. I want more people to code helpful things, so here is the order of the five phases that led to "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://adoptame.pe/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "adoptame.pe"
+        },
+        {
+          "type": "text",
+          "text": ":"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Phase 1 | The Vision Prompt"
+        },
+        {
+          "type": "hardBreak"
+        },
+        {
+          "type": "text",
+          "text": "This is your most important prompt. Get it wrong, and you spend the next 40 prompts correcting the foundation. This is how it looked like for my animal adoption page:"
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                },
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "\"I want to build a professional community-led animal adoption platform preferably in Spanish because there is no such thing as official animal shelters. Ideally we allow social and email login so people can add animals plus their data for people to adopt them. The theme should be clean and easy to navigate. Work Sans or similar for typography.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Notice what's in there"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "The "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "italic"
+                    }
+                  ],
+                  "text": "why"
+                },
+                {
+                  "type": "text",
+                  "text": ": no official shelters"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "The "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "italic"
+                    }
+                  ],
+                  "text": "who"
+                },
+                {
+                  "type": "text",
+                  "text": ": community-led "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "The "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "italic"
+                    }
+                  ],
+                  "text": "language"
+                },
+                {
+                  "type": "text",
+                  "text": ": Spanish"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "The "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "italic"
+                    }
+                  ],
+                  "text": "function"
+                },
+                {
+                  "type": "text",
+                  "text": ": submit + browse animals"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "The "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "italic"
+                    }
+                  ],
+                  "text": "feel"
+                },
+                {
+                  "type": "text",
+                  "text": ": clean, easy"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Essentially, it is a full-blown brief. If you also happen to have a brand kit, colors, or visual elements for this first prompt, attaching your result will be even more satisfying. Sometimes I will also add a question at the end of a prompt: "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            },
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "\"Let me know if you have more questions before we begin building the first draft.\""
+        },
+        {
+          "type": "text",
+          "text": " This will let the AI know it is ok to ask and refine a brief if it is not immediately clear from the information you submitted."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Phase 2 | Architecture Decisions"
+        },
+        {
+          "type": "hardBreak"
+        },
+        {
+          "type": "text",
+          "text": "This one question saved me a high cost and complexity. The answer led me to an "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "admin-curated model"
+        },
+        {
+          "type": "text",
+          "text": ", no user accounts, no auth overhead, no database bloat from unused profiles. Rescuers submit animals via a form. I review and publish from an admin panel. Simple, scalable (for now), and free to run at current scale. This is what I asked:"
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                },
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "\"How much would it cost to deploy this and how can we keep it extremely lightweight especially if it starts scaling? Should people hand in data to us and I push them out without user profiles at all?\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "For any platform you build, ask the cost and scalability questions "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "early"
+        },
+        {
+          "type": "text",
+          "text": ". Often, it will completely change your architecture and how the AI builds things."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Phase 3 | Data & Integrations"
+        },
+        {
+          "type": "hardBreak"
+        },
+        {
+          "type": "text",
+          "text": "This is where you wire in the real world. For "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://adoptame.pe/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "adoptame.pe"
+        },
+        {
+          "type": "text",
+          "text": " this meant:"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "IPFS image storage via "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://pinata.cloud/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Pinata"
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": ": "
+                },
+                {
+                  "type": "text",
+                  "text": "decentralized, permanent, and free at a small scale"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://resend.com/emails",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Resend"
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": " for automated email notifications:"
+                },
+                {
+                  "type": "text",
+                  "text": " new submission, adoption request, and contact form are all directly forwarded to my email inbox"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "http://supabase.com",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Supabase"
+                },
+                {
+                  "type": "text",
+                  "text": " as the backend database"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://analytics.google.com/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Google Analytics"
+                },
+                {
+                  "type": "text",
+                  "text": " (G-Tag) for traffic tracking"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.netlify.com/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Netlify"
+                },
+                {
+                  "type": "text",
+                  "text": " for deployment"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The key prompt lesson here is to provide assets early on so things don't break later."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Phase 4 | Design Refinement"
+        },
+        {
+          "type": "hardBreak"
+        },
+        {
+          "type": "text",
+          "text": "This phase is where most vibe coders spend the most time, and where having a design background genuinely helps. My prompts here got very specific:"
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                },
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "\"These buttons should be in our orange at 100% opacity. Upon hover, colors invert: text and icon become orange, outline set at 1px in orange.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                },
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "\"Left align all text elements in this section and the icons.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "blockquote",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "textAlign": "left"
+          },
+          "content": [
+            {
+              "type": "text",
+              "marks": [
+                {
+                  "type": "bold"
+                },
+                {
+                  "type": "italic"
+                }
+              ],
+              "text": "\"Animals on the /animales page should always show up in randomized order with every new page load.\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The recommendation here is to provide a single instruction and to be very precise about color values and behavior. Vague prompts like "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            },
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "\"make it look nicer\""
+        },
+        {
+          "type": "text",
+          "text": " produce vague results. Specific prompts like "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            },
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "\"replace #EDE5DF with #FEF2ED across all card borders sitewide\""
+        },
+        {
+          "type": "text",
+          "text": " get executed cleanly."
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/e4b38a24005fa517bf8c7de13a9189530c2011f421e4ddeee0e9d9f03ec5cf03.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAALCAIAAACRcxhWAAAACXBIWXMAABYlAAAWJQFJUiTwAAADr0lEQVR4nE2SW2zbVBzGvakIiQeE9gJ0U8cbq9Qkdo597PiaxK0Tx3F8yXWOk9i5EbdNWJiGoJoYDMGgPAwKVANUdetgHRrdy9B4ZBIPXCaKBIwhLtO0UZgEWgcCgRAjKAlMfPp0nv5Hv/P/zoc0as7RVxcWn3/myAvzS4uHn3zskXg8ZhqGqii6phm6rqVSWipF0zSGYUEcl0JwOYYfj+Er8f55bCpYnBISqmpoWkKWFSWhqqqWSuVz2UI+J4pR5OnH91/7+pOL5899tf7e1QsfnV17vZDP7e3u8byW61S6D7a7nXalVCpalm0VQpxghPAfDLCpB38ywHUT/Kj6H0pNlev1Vr1Wsoue1yoVi65T8hr1SVFkWRZ56sDcxpcff/7Bu1+cP3fp0/fPrp0AAIQGghByHMvzPISQYRiOZTGCNGjiWxNsmOCKCa6a4LKGdpLRTMFyK2Vd10p20TQMkiQpisIHQhy7sDD/xLMH5+YPzh0+dGBub5v6T0MGhJCiKADAMKI4RawI+GoEvBEBqwObDIkRBEn2J0mSpEMhAkIAAEEQEEIkFQ/P2lpzt9qyktO2ZmmSZRUa/X3tuut6rVbddZxyWRD4STGKQWgA4ps7Ahtb/VdG/N9t9V9GJvaIk5VGo2RZlXIpn8s5lUqt6vI8T1FUH5BNxfbP2PuahX3N3Y96dtPSs5l0t9Nuz0xnMum0aZqGkc1kVFUtZDIky6YB2Nziv4H4BvbfQMYflqQHOu1mrepUylXXsS3L0PWSXYxGI/2IlCm+kZVdU65m4/WsnFfFcDiclGVJmiRJ0ufzBwZCUdQ34ZsAwCSIS3cHrt2FbmxDv9+GbtwZaLFsPKUpsZgkSclkMhqNBAIBHMeH8SLdWe+dtROnVl57a2Xp7dXjLz13SBRFSZLkPkNKJOR02kynzYQs57JZUYziAQwfHQf37ho6eM/9fIiJxWNyPB4bMFRFURWFpul//+CVlxd6vd5fv16/+dtmr/fnhfUPM2nTaza8VrPuOrWq26jX7GIxHA7rmh4JCxM+DNmyE0HGBt6JINsZNtKZne522s1GrX+rVvVazUgkPFwCObL4Yh/w+89///FLr3fz4mfrJElyHEfTNMswgiBwHMeyLIYFAyhKEITfj92O3DeCjI0gY7f1GTsYWqhVnXq1ahctgec5lhUE/lYDkc7M9JlTJ08uL715bPl0P6J5DMOGFf6/BhWEFAkxDGzfsWt0dPyWUTTIMMzgQSwAYDg/zAdC+A9SCGRsfvwPzgAAAABJRU5ErkJggg==",
+            "nextheight": 526,
+            "nextwidth": 1506
+          }
+        },
+        {
+          "type": "figcaption",
+          "content": [
+            {
+              "type": "text",
+              "text": "Much tighter color palette than the original first draft."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "A note on color:"
+        },
+        {
+          "type": "text",
+          "text": " I didn't arrive at "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://adoptame.pe/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "adoptame.pe"
+        },
+        {
+          "type": "text",
+          "text": "'s warm orange brand identity from a brief. It emerged through the build. I started with teal, but it felt too cold. I asked the AI to provide me with all currently used color codes on my website, opened a Figma Design file, and iterated on the colors until they were more concise and better suited to the project. The advantage of vibe coding is that you can make these decisions at any time and revert to a previous version if you don't like the result."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "Phase 5 | Legal & Launch"
+        },
+        {
+          "type": "hardBreak"
+        },
+        {
+          "type": "text",
+          "text": "This is the part many people like to skip until it's too late. But for a complete website, it is necessary to give the legal and launch conditions thought as well. For "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://adoptame.pe/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "adoptame.pe"
+        },
+        {
+          "type": "text",
+          "text": " these consisted of:"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "A "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Terms of Use"
+                },
+                {
+                  "type": "text",
+                  "text": " and "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Privacy Policy"
+                },
+                {
+                  "type": "text",
+                  "text": " Page, customized for a non-profit platform collecting personal data in Peru"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Minimal "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Cookie consent banner"
+                },
+                {
+                  "type": "text",
+                  "text": ", which is GDPR-adjacent even though Peru's enforcement is lighter"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "SEO metadata"
+                },
+                {
+                  "type": "text",
+                  "text": ", OG social crawler image via IPFS, and favicon"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Google Search Console"
+                },
+                {
+                  "type": "text",
+                  "text": " submission and "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "G-Tag"
+                },
+                {
+                  "type": "text",
+                  "text": " integration"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Readme.txt file in English and Spanish"
+                },
+                {
+                  "type": "text",
+                  "text": ", as well as the "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "licensing file for MIT"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The prompt that unlocked a lot of this was: "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "\""
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            },
+            {
+              "type": "italic"
+            }
+          ],
+          "text": "We're getting ready to publish. Is there anything we're missing?\""
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": " "
+        },
+        {
+          "type": "text",
+          "text": "Asking your AI tool to audit before launch catches things you didn't think to ask about."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "The Most Complex Element of Adoptame.pe"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Designers focus on the front end, but in the case of "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://adoptame.pe/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "adoptame.pe"
+        },
+        {
+          "type": "text",
+          "text": ", that wasn't enough. Since I am managing the platform for now, I also needed the backend to be comfortable and easy to use. Especially thinking about scaling and the future of the page, where someone else besides me may be responsible for approving submissions, responding to adopters, and forwarding applications to rescuers. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The element I am most proud of on "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://adoptame.pe/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "adoptame.pe"
+        },
+        {
+          "type": "text",
+          "text": " is the admin panel. It lets me:"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Review and publish animal submissions as pending before they go live"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Edit any published animal profile, including images, descriptions, and health status"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Manage rescuer profiles independently, with the possibility to link each animal profile to their dedicated rescuer, with their social media and donation link"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Track adoption requests with adopter data, including LinkedIn, social profiles, and Peruvian ID (DNI/CE) for verification"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Mark animals as successfully adopted to track real impact"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Flag animals as "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "italic"
+                    }
+                  ],
+                  "text": "urgent"
+                },
+                {
+                  "type": "text",
+                  "text": " for those who need a home immediately or face a serious risk"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "figure",
+      "attrs": {
+        "float": "none",
+        "width": null
+      },
+      "content": [
+        {
+          "type": "image",
+          "attrs": {
+            "src": "https://storage.googleapis.com/papyrus_images/8d7eef079be789cd294d283fac23ff61219846cd5bcb0947e0e1fc295c3d7520.png",
+            "alt": null,
+            "title": null,
+            "blurdataurl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAATCAIAAAB+9pigAAAACXBIWXMAABYlAAAWJQFJUiTwAAADCUlEQVR4nKVUzW7TQBBejhx4AQ4cywNwQao4IyFUQQUVinJAgiKlVySQuHLgGTj30KotUEJVQBVVWwqU9EdNSBwnju3Usdf2bjZe27Edx02DYpM0tKVtxOjTauTxzsw3OzNgBIDbAIwB8PLq5TgAcQBGBsddAO6EGA310T4TmH50b+rh6GwitvzqxfunjxefJ5IT8fmJWIh4iNibxIPpR/dOw/j9mSdjbxKx2URsenysc3ZNoN2VVqvVbrehqmXzbJEXWI7P5tk0wzIcr0CtfZYctNt+EERO+gV4RrWHpmOymd3ZycmlZHJhbm5hbi45M/N2amrl80dDqzRMox++TRum0burlNj0xoZeFvo/ekYVNB2rH75tWFixMHTNqk20SKFI1aWya2Abq1STbaw6RKd65zffptHFwLP3fe+It6ZjHQ3QMAkWuEoxU1MEWMqJ2Z2aIuxxhezOti6JuFwQfm3BUq4m82J2p1LMNEzSdOrH/Z4cIPDqFMG1pQ8UqRZBnSLYnQQDzw68P14ixbdpT4lqFVWmYRr/DODb9KC1n95Ye3BzOJ36mdvZFjmmzOWRLNag7GA18nUi6gRZBFk6dLB2BgMTq5nN7wRWDFU2ykJdhyZWbaw2THLkkf/GofU0Bq0g2N3+emXoYmp9jdlO8esrlVxGYHMKX3SwFiV7YqG7DJRzMEAKu7lKda1OkE2rXrcdo77s6afgdAZNMbP5+lm8xOSK2V2Rzaoij+U9XRKRXFYlvirveQb+LwY2VlPLn0ysuUbVNaoOQa6BwxKfE2cxEJjUjeuXfqwul/KMxDFiISfzHIEVAitVKBma7BJ0nIE1AAOifVuZDxngKH23qzgEOQRFzf6PRjqLwb7vc4X08K2r31aWJa4gcflyIR8mrlCkUgQtooWjOwiD/s4LvLqhycl3UwRWqA5trJpYpTqk4TRQXaE6dAka7A16OyCa5NzW12tDFzZWv3BMVhGLEpfXJdEiyMRatD/CpTsIA60sBJ57uIt0ZWttsbM1+xKvQbl7QpfoA83Bb9J2GmcgHnbrAAAAAElFTkSuQmCC",
+            "nextheight": 1730,
+            "nextwidth": 2948
+          }
+        },
+        {
+          "type": "figcaption"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "None of this required me to write backend code from scratch. It required me to know what I needed and describe it clearly. After the decision to keep costs low was made, this admin panel was the natural consequence."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Which Vibe Coding Tool Should You Use?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "There is no real rule in place for that. I believe whatever feels most intuitive to you should be the winner of this selection party. For me, the winner is clearly "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://www.figma.com/make/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Figma Make"
+        },
+        {
+          "type": "text",
+          "text": ", especially now that it lets me switch back and forth between Claude and Figma Make."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "But I have tested others before, and they also did the job. Here is a short list of some tools you may want to check before finalizing a decision:"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.framer.com/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Framer"
+                },
+                {
+                  "type": "text",
+                  "text": " - Closest to Figma Make as it also offers direct UI control"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://claude.com/product/claude-code",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Claude Code (exclusively)"
+                },
+                {
+                  "type": "text",
+                  "text": " - The model(s) I mainly use in Figma Make give a good first draft, but lack manual controls."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://www.kimi.com/code?track_id=2323f481-132a-4169-a295-830e984f4adb",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "KIMI Code "
+                },
+                {
+                  "type": "text",
+                  "text": "- I haven't tried the CLI version yet, but I did try the standard code experience. It comes with pretty templates to help you get started building websites."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://lovable.dev/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Lovable"
+                },
+                {
+                  "type": "text",
+                  "text": " - It was the first tool I tried and what got me into testing vibe coding. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://cursor.com/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Cursor"
+                },
+                {
+                  "type": "text",
+                  "text": " - A tool I haven't tested yet, but I am genuinely curious about."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://replit.com/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    }
+                  ],
+                  "text": "Replit"
+                },
+                {
+                  "type": "text",
+                  "text": " - I haven't personally tested it. "
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Obviously, there are many more out there, and I am sure the list will grow in the next few months. I personally would choose the system that locks you in the least, gives you the most freedom, yet detailed control over your build."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "The Full Prompt Breakdown"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "I compiled all the prompts I used to build "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://adoptame.pe/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "adoptame.pe"
+        },
+        {
+          "type": "text",
+          "text": " into a structured template. It is organized by the five phases I strategically used to build the page. I generalized it into a template structure so you can apply it to your own projects. It's hosted via "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://fileverse.io/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "Fileverse "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://docs.fileverse.io/0xb46a30194a5ff63c73a58f413e2f5281136c05ba/5#key=BQz8wCOuuhVZWSMSvzT0B9DtCoiIbc0y1e0ZSLoOyJwKjtMDIWgomKsEqU82wlVh",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            },
+            {
+              "type": "bold"
+            }
+          ],
+          "text": "here"
+        },
+        {
+          "type": "text",
+          "text": ". "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Btw., I built "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://fileverse.io/",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "adoptame.pe"
+        },
+        {
+          "type": "text",
+          "text": " under the "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://en.wikipedia.org/wiki/MIT_License",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "MIT license"
+        },
+        {
+          "type": "text",
+          "text": ", which means if you want to re-create the same idea for your community, you can fork it from "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://github.com/The-ALANA-Project/AdoptaMe",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "GitHub"
+        },
+        {
+          "type": "text",
+          "text": ", translate it, and deploy it. If you use vibe coding, it will probably not take longer than half a day to get this done by having your AI framework read the "
+        },
+        {
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://github.com/The-ALANA-Project/AdoptaMe",
+                "target": "_blank",
+                "rel": "noopener noreferrer nofollow ugc",
+                "class": "dont-break-out"
+              }
+            }
+          ],
+          "text": "GitHub repository directly"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "horizontalRule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "textAlign": "left",
+        "level": 2
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Want To Do Me A Favor?"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "start": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Spread the news about "
+                },
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://adoptame.pe/",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "adoptame.pe"
+                },
+                {
+                  "type": "text",
+                  "text": "! It doesn't matter if you speak Spanish or not, but someone you may indirectly know or follow on your social media, maybe does, and even lives in Peru! Here is a folder with some images you can use to spread the news."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "http://paypal.me/misrescataditos",
+                        "target": "_blank",
+                        "rel": "noopener noreferrer nofollow ugc",
+                        "class": "dont-break-out"
+                      }
+                    },
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "text": "Support"
+                },
+                {
+                  "type": "text",
+                  "text": " Braelia, the first dog rescuer who trusted in my platform. She is kind and doing her utmost best!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "textAlign": "left"
+              },
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Use my template (GitHub repository) and build something beautiful that makes the world better for all of us!"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "textAlign": "left"
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "fK7TMr34k7orP52dVoIO",
+  "title": "BTS | Sea Breeze No1",
+  "subtitle": "Digital Fabric Design",
+  "slug": "bts-sea-breeze-no1-1",
+  "publishedAt": "1727707887303",
+  "updatedAt": "1789507982330",
+  "imageUrl": "https://storage.googleapis.com/papyrus_images/35bb7aae87d27cae80e3d3e3170bc556f259412e77d8c399d8a3fc349f9ff0cb.jpg",
+  "categories": [
+    "moonstone",
+    "made in substance",
+    "bts"
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/35bb7aae87d27cae80e3d3e3170bc556f259412e77d8c399d8a3fc349f9ff0cb.jpg",
+      "file": "35bb7aae87d27cae80e3d3e3170bc556f259412e77d8c399d8a3fc349f9ff0cb.jpg",
+      "bytes": 1128098
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/b4abd02b8cb2787b8a02bfa36261c4ff.png",
+      "file": "b4abd02b8cb2787b8a02bfa36261c4ff.png",
+      "bytes": 5033917
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/dae34863715dc49f52218a798501a3ea.png",
+      "file": "dae34863715dc49f52218a798501a3ea.png",
+      "bytes": 2140083
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/fc5034f82dc83b5f64f3800cfb965554.png",
+      "file": "fc5034f82dc83b5f64f3800cfb965554.png",
+      "bytes": 1940449
+    }
+  ]
+}

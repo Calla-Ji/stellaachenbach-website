@@ -1,0 +1,69 @@
+{
+  "id": "coZqJjlaQaUZL8CwPZpv",
+  "title": "Review | Art That Moves",
+  "subtitle": "Museu de Arte Moderna do Rio de Janeiro",
+  "slug": "review-or-art-that-moves",
+  "publishedAt": "1757599204012",
+  "updatedAt": "1757602744810",
+  "imageUrl": "https://storage.googleapis.com/papyrus_images/9e7a3f6bb652f848c8853d6be3fcec5227bb80ad29aaf562bbe8f2f8aa60c96c.jpg",
+  "categories": [
+    "mam",
+    "mamrio",
+    "museumreview",
+    "art",
+    "exhibition",
+    "artcollection"
+  ],
+  "images": [
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/9e7a3f6bb652f848c8853d6be3fcec5227bb80ad29aaf562bbe8f2f8aa60c96c.jpg",
+      "file": "9e7a3f6bb652f848c8853d6be3fcec5227bb80ad29aaf562bbe8f2f8aa60c96c.jpg",
+      "bytes": 1672886
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/ea7295a8f40b3b6eb751298e6c9db8ec.jpg",
+      "file": "ea7295a8f40b3b6eb751298e6c9db8ec.jpg",
+      "bytes": 1317699
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/554360d41c33c553a42633e12e9ebf172161e44848206697ae7d574f16524d21.png",
+      "file": "554360d41c33c553a42633e12e9ebf172161e44848206697ae7d574f16524d21.png",
+      "bytes": 1829714
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/d96e97462a31e7cb5e9a479384c56419b07c0360253082b9147fdc652ba145b0.gif",
+      "file": "d96e97462a31e7cb5e9a479384c56419b07c0360253082b9147fdc652ba145b0.gif",
+      "bytes": 8057642
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/9dca31caf90b199892eeef60eb28e4415becbf58dee8c024083c355a16227eb2.jpg",
+      "file": "9dca31caf90b199892eeef60eb28e4415becbf58dee8c024083c355a16227eb2.jpg",
+      "bytes": 813288
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/23c124bb126f0579f4ad84c1958ad2175d8f6536cd8b5e526c2d39aff34e2e30.png",
+      "file": "23c124bb126f0579f4ad84c1958ad2175d8f6536cd8b5e526c2d39aff34e2e30.png",
+      "bytes": 2642313
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/02c37724c38ee76a10c32aa753e1751081e0286c196c8f884c8c78f618edebca.gif",
+      "file": "02c37724c38ee76a10c32aa753e1751081e0286c196c8f884c8c78f618edebca.gif",
+      "bytes": 456738
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/18093188428b25def3e525e171f123a514a2f36a438e4c166007831444f71f5f.png",
+      "file": "18093188428b25def3e525e171f123a514a2f36a438e4c166007831444f71f5f.png",
+      "bytes": 981994
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/2017ccae14b7cc6ad4508e2f196deb32c0e598d61e97b5243a002804f10e8834.png",
+      "file": "2017ccae14b7cc6ad4508e2f196deb32c0e598d61e97b5243a002804f10e8834.png",
+      "bytes": 3130166
+    },
+    {
+      "url": "https://storage.googleapis.com/papyrus_images/df71cd2c4266bb322073551086ae6e43447ada7cc9d6edcdd01dde85026ccfca.png",
+      "file": "df71cd2c4266bb322073551086ae6e43447ada7cc9d6edcdd01dde85026ccfca.png",
+      "bytes": 2682803
+    }
+  ]
+}
