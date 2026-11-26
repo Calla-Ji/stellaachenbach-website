@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { formatDate } from '../../lib/formatDate'
 import { supabase } from '../../lib/supabaseClient'
+import { PageHeader } from '../PageHeader'
 
 const FILTERS = ['all', 'draft', 'scheduled', 'published']
 
@@ -18,7 +19,7 @@ export function PostList() {
   useEffect(() => {
     supabase
       .from('posts')
-      .select('id, slug, title, status, published_at, updated_at')
+      .select('id, slug, title, status, hero_image_url, published_at, updated_at')
       .order('updated_at', { ascending: false })
       .then(({ data, error: fetchError }) => {
         if (fetchError) setError(fetchError.message)
@@ -26,51 +27,65 @@ export function PostList() {
       })
   }, [])
 
-  if (error) return <p className="text-sm text-pink-dwarf">Couldn't load posts ({error}).</p>
-  if (!posts) return <p className="text-sm text-wormhole">Loading...</p>
-
-  const filtered = filter === 'all' ? posts : posts.filter((p) => p.status === filter)
-
   return (
     <div>
-      <div className="mb-6 flex items-center justify-between">
-        <h1 className="font-display text-2xl uppercase tracking-tight text-neutron">Posts</h1>
-        <div className="flex gap-1">
-          {FILTERS.map((f) => (
-            <button
-              key={f}
-              type="button"
-              onClick={() => setFilter(f)}
-              className={`font-display rounded-[4px] border px-3 py-1 text-xs uppercase tracking-[0.1em] transition-colors ${
-                filter === f
-                  ? 'border-neutron bg-neutron text-supernova'
-                  : 'border-neutron/20 text-wormhole hover:border-neutron/40'
-              }`}
-            >
-              {f}
-            </button>
-          ))}
-        </div>
-      </div>
+      <PageHeader topic="Admin" title="Posts" />
 
-      <div className="divide-y divide-neutron/10 rounded-[8px] border border-neutron/10">
-        {filtered.length === 0 && <p className="px-5 py-6 text-sm text-wormhole">No posts in this view.</p>}
-        {filtered.map((post) => (
-          <div key={post.id} className="flex items-center justify-between gap-4 px-5 py-4">
-            <div className="min-w-0">
-              <p className="truncate text-sm text-neutron">{post.title}</p>
-              <p className="mt-0.5 text-xs text-wormhole">
-                {post.published_at ? formatDate(new Date(post.published_at).getTime()) : 'no publish date'}
-              </p>
-            </div>
-            <span
-              className={`font-display shrink-0 text-[11px] uppercase tracking-[0.15em] ${STATUS_STYLES[post.status] ?? 'text-wormhole'}`}
-            >
-              {post.status}
-            </span>
+      {error && <p className="text-sm text-pink-dwarf">Couldn't load posts ({error}).</p>}
+      {!error && !posts && <p className="text-sm text-wormhole">Loading...</p>}
+
+      {posts && (
+        <>
+          <div className="mb-6 flex gap-1">
+            {FILTERS.map((f) => (
+              <button
+                key={f}
+                type="button"
+                onClick={() => setFilter(f)}
+                className={`font-display rounded-[4px] border px-3 py-1 text-xs uppercase tracking-[0.1em] transition-colors ${
+                  filter === f
+                    ? 'border-neutron bg-neutron text-supernova'
+                    : 'border-neutron/20 text-wormhole hover:border-neutron/40'
+                }`}
+              >
+                {f}
+              </button>
+            ))}
           </div>
-        ))}
-      </div>
+
+          <div className="divide-y divide-neutron/10 rounded-[8px] border border-neutron/10">
+            {posts.filter((p) => filter === 'all' || p.status === filter).length === 0 && (
+              <p className="px-5 py-6 text-sm text-wormhole">No posts in this view.</p>
+            )}
+            {posts
+              .filter((p) => filter === 'all' || p.status === filter)
+              .map((post) => (
+                <div key={post.id} className="flex items-center gap-4 px-5 py-3">
+                  {post.hero_image_url ? (
+                    <img
+                      src={post.hero_image_url}
+                      alt=""
+                      className="aspect-[2/1] h-14 w-24 shrink-0 rounded object-cover"
+                    />
+                  ) : (
+                    <div className="aspect-[2/1] h-14 w-24 shrink-0 rounded bg-neutron/10" />
+                  )}
+                  <div className="min-w-0 flex-1">
+                    <p className="truncate text-sm text-neutron">{post.title}</p>
+                    <p className="mt-0.5 text-xs text-wormhole">
+                      {post.published_at ? formatDate(new Date(post.published_at).getTime()) : 'no publish date'}
+                    </p>
+                  </div>
+                  <span
+                    className={`font-display shrink-0 text-[11px] uppercase tracking-[0.15em] ${STATUS_STYLES[post.status] ?? 'text-wormhole'}`}
+                  >
+                    {post.status}
+                  </span>
+                </div>
+              ))}
+          </div>
+        </>
+      )}
     </div>
   )
 }
