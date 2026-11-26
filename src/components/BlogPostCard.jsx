@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { excerptFromHtml } from '../lib/excerpt'
 import { formatDate } from '../lib/formatDate'
-import { getBlogPost } from '../lib/paragraphApi'
+import { getBlogPost } from '../lib/blogApi'
 import { splitCategoryFromTitle } from '../lib/postTitle'
 import { ReadNowButton } from './ReadNowButton'
 

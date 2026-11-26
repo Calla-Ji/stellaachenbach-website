@@ -1,6 +1,6 @@
-// Runs after `vite build` (see package.json). Fetches every post from
-// Paragraph and writes a real dist/blog/<slug>/index.html per post — its own
-// title/description/canonical/OG/Twitter tags and Article JSON-LD, plus a
+// Runs after `vite build` (see package.json). Fetches every published post
+// from Supabase and writes a real dist/blog/<slug>/index.html per post — its
+// own title/description/canonical/OG/Twitter tags and Article JSON-LD, plus a
 // brand-styled static snapshot of the post's header + hero image + body in
 // the page itself. That static snapshot is what crawlers that never run
 // JS (Slack, Twitter/X, iMessage, Discord, LinkedIn previews) actually see —
@@ -8,14 +8,14 @@
 // (main.jsx uses createRoot, not hydrateRoot, so it fully replaces this
 // markup rather than needing it to match exactly).
 //
-// A transient Paragraph API failure here shouldn't block deploying the rest
-// of the site, so failures are logged and swallowed (exit 0) rather than
+// A transient Supabase failure here shouldn't block deploying the rest of
+// the site, so failures are logged and swallowed (exit 0) rather than
 // failing the whole build — the next scheduled rebuild just tries again.
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { formatDate } from '../src/lib/formatDate.js'
-import { getBlogPost, listBlogPosts } from '../src/lib/paragraphApi.js'
+import { getBlogPost, listBlogPosts } from './lib/blogApiNode.mjs'
 import { splitCategoryFromTitle } from '../src/lib/postTitle.js'
 import { SITE_URL } from '../src/lib/useDocumentMeta.js'
 
@@ -206,12 +206,36 @@ async function updateSitemap(postEntries) {
   await writeFile(sitemapPath, updated)
 }
 
+function buildRssFeed(entries) {
+  const items = entries
+    .map(
+      ({ url, title, description, publishedAt }) => `
+    <item>
+      <title>${escapeHtml(title)}</title>
+      <link>${url}</link>
+      <guid>${url}</guid>
+      <pubDate>${new Date(Number(publishedAt)).toUTCString()}</pubDate>
+      <description>${escapeHtml(description)}</description>
+    </item>`,
+    )
+    .join('')
+
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>${escapeHtml(BLOG_INDEX_TITLE)}</title>
+    <link>${SITE_URL}/blog</link>
+    <description>${escapeHtml(BLOG_INDEX_DESCRIPTION)}</description>${items}
+  </channel>
+</rss>`
+}
+
 async function main() {
   let posts
   try {
     posts = await listBlogPosts()
   } catch (err) {
-    console.error('Blog prerender: could not reach Paragraph, skipping.', err)
+    console.error('Blog prerender: could not reach Supabase, skipping.', err)
     return
   }
 
@@ -263,12 +287,14 @@ async function main() {
   await updateSitemap(sitemapEntries)
 
   indexEntries.sort((a, b) => Number(b.publishedAt) - Number(a.publishedAt))
+
   const indexHtml = template
     .replace(SEO_BLOCK_RE, buildBlogIndexHead(indexEntries))
     .replace(PRERENDER_MARKER, buildBlogIndexBody(indexEntries))
   const blogDir = path.join(DIST_DIR, 'blog')
   await mkdir(blogDir, { recursive: true })
   await writeFile(path.join(blogDir, 'index.html'), indexHtml)
+  await writeFile(path.join(blogDir, 'rss.xml'), buildRssFeed(indexEntries))
 
   console.log(
     `Done — wrote ${sitemapEntries.length}/${posts.length} static blog page(s) plus the blog index, updated sitemap.xml.` +

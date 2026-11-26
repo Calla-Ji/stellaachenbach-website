@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { useParams } from 'react-router-dom'
-import { getBlogPost } from '../lib/paragraphApi'
+import { getBlogPost } from '../lib/blogApi'
 import { splitCategoryFromTitle } from '../lib/postTitle'
 import { useDocumentMeta } from '../lib/useDocumentMeta'
 import { LoadingScreen, MIN_VISIBLE_MS } from './LoadingScreen'

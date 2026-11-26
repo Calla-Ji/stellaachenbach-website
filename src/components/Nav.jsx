@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { NavLink, useLocation, useSearchParams } from 'react-router-dom'
-import { listBlogPosts } from '../lib/paragraphApi'
+import { listBlogPosts } from '../lib/blogApi'
 import { splitCategoryFromTitle } from '../lib/postTitle'
 import { SubscribeModal } from './SubscribeModal'
 

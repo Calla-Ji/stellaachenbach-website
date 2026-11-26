@@ -5,20 +5,11 @@
 import { readFile, readdir } from 'node:fs/promises'
 import path from 'node:path'
 import { createClient } from '@supabase/supabase-js'
+import { loadEnv } from './lib/env.mjs'
 
 const ROOT = process.cwd()
 const POSTS_DIR = path.join(ROOT, 'content', 'posts')
 const BUCKET = 'post-images'
-
-async function loadEnvLocal() {
-  const text = await readFile(path.join(ROOT, '.env.local'), 'utf8')
-  const env = {}
-  for (const line of text.split('\n')) {
-    const match = line.match(/^([A-Z_][A-Z0-9_]*)=(.*)$/)
-    if (match) env[match[1]] = match[2].trim()
-  }
-  return env
-}
 
 function replaceUrlsInDoc(node, urlMap) {
   if (!node || typeof node !== 'object') return
@@ -126,7 +117,7 @@ async function verify(supabase) {
 }
 
 async function main() {
-  const env = await loadEnvLocal()
+  const env = await loadEnv()
   const supabaseUrl = env.VITE_SUPABASE_URL
   const serviceRoleKey = env.SUPABASE_SERVICE_ROLE_KEY
   if (!supabaseUrl || !serviceRoleKey) {
