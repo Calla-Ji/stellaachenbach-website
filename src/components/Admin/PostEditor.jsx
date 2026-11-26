@@ -2,16 +2,26 @@ import { EditorContent, useEditor } from '@tiptap/react'
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { blogEditorExtensions } from '../../lib/tiptap/extensions'
-import { fetchAllCategories } from '../../lib/postCategories'
 import { uploadPostImage } from '../../lib/postImages'
+import { splitCategoryFromTitle } from '../../lib/postTitle'
 import { slugify } from '../../lib/slugify'
 import { supabase } from '../../lib/supabaseClient'
 import { PageHeader } from '../PageHeader'
-import { CategoryPicker } from './CategoryPicker'
 import { EditorToolbar } from './EditorToolbar'
 
 const AUTOSAVE_DELAY_MS = 1500
 const SAVE_LABELS = { idle: '', saving: 'Saving...', saved: 'Saved', error: "Couldn't save" }
+
+// The site's content pillars — the "Pillar | Title" prefix Nav.jsx's topic
+// filter and the "// pillar" badge (splitCategoryFromTitle, postTitle.js)
+// both parse back out of the post's own title. Distinct from `categories`
+// (the `categories` DB column), which is really a free-form tags list, not
+// this small fixed set — confirmed against all 30 real posts.
+const PILLARS = ['BTS', 'Event', 'Gaming', 'Journaling', 'Resources', 'Review']
+
+function composeTitle(pillar, titleText) {
+  return pillar ? `${pillar} | ${titleText}` : titleText
+}
 
 export function PostEditor() {
   const { id } = useParams()
@@ -21,20 +31,16 @@ export function PostEditor() {
 
   const [postData, setPostData] = useState(null)
   const [loadError, setLoadError] = useState(null)
-  const [title, setTitle] = useState('')
+  const [pillar, setPillar] = useState('')
+  const [titleText, setTitleText] = useState('')
   const [subtitle, setSubtitle] = useState('')
   const [slug, setSlug] = useState('')
   const [slugTouched, setSlugTouched] = useState(false)
-  const [categories, setCategories] = useState([])
-  const [categorySuggestions, setCategorySuggestions] = useState([])
+  const [tags, setTags] = useState('')
   const [heroImageUrl, setHeroImageUrl] = useState('')
   const [contentVersion, setContentVersion] = useState(0)
   const [saveState, setSaveState] = useState('idle')
   const [uploadingHero, setUploadingHero] = useState(false)
-
-  useEffect(() => {
-    fetchAllCategories().then(setCategorySuggestions).catch(() => {})
-  }, [])
 
   const editor = useEditor({
     extensions: blogEditorExtensions,
@@ -84,10 +90,12 @@ export function PostEditor() {
   // result; typing directly into the slug field decouples it from then on.
   useEffect(() => {
     if (!postData || !editor) return
-    setTitle(postData.title)
+    const { category, title: restTitle } = splitCategoryFromTitle(postData.title)
+    setPillar(category ?? '')
+    setTitleText(restTitle ?? '')
     setSubtitle(postData.subtitle ?? '')
     setSlug(postData.slug)
-    setCategories(postData.categories ?? [])
+    setTags((postData.categories ?? []).join(', '))
     setHeroImageUrl(postData.hero_image_url ?? '')
     editor.commands.setContent(postData.body_json ?? '')
   }, [postData, editor])
@@ -96,10 +104,13 @@ export function PostEditor() {
     if (!editor || !postData) return
     setSaveState('saving')
     const payload = {
-      title,
+      title: composeTitle(pillar, titleText),
       subtitle: subtitle || null,
       slug,
-      categories,
+      categories: tags
+        .split(',')
+        .map((t) => t.trim())
+        .filter(Boolean),
       hero_image_url: heroImageUrl || null,
       body_json: editor.getJSON(),
       body_html: editor.getHTML(),
@@ -117,11 +128,16 @@ export function PostEditor() {
     const timeout = setTimeout(() => save(), AUTOSAVE_DELAY_MS)
     return () => clearTimeout(timeout)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [title, subtitle, slug, categories, heroImageUrl, contentVersion])
+  }, [pillar, titleText, subtitle, slug, tags, heroImageUrl, contentVersion])
 
-  function handleTitleChange(value) {
-    setTitle(value)
-    if (!slugTouched) setSlug(slugify(value))
+  function handleTitleTextChange(value) {
+    setTitleText(value)
+    if (!slugTouched) setSlug(slugify(composeTitle(pillar, value)))
+  }
+
+  function handlePillarChange(value) {
+    setPillar(value)
+    if (!slugTouched) setSlug(slugify(composeTitle(value, titleText)))
   }
 
   async function handleHeroUpload(event) {
@@ -192,12 +208,26 @@ export function PostEditor() {
       </div>
 
       <div className="mb-8 grid gap-4 rounded-[8px] border border-neutron/10 p-5">
-        <input
-          value={title}
-          onChange={(e) => handleTitleChange(e.target.value)}
-          placeholder="Title"
-          className="font-display border-b border-neutron/10 pb-2 text-xl uppercase tracking-tight text-neutron outline-none focus:border-neutron/30"
-        />
+        <div className="flex gap-3">
+          <select
+            value={pillar}
+            onChange={(e) => handlePillarChange(e.target.value)}
+            className="font-display shrink-0 rounded-[4px] border border-neutron/20 px-2 text-xs uppercase tracking-[0.1em] text-neutron outline-none focus:border-neutron/40"
+          >
+            <option value="">No pillar</option>
+            {PILLARS.map((p) => (
+              <option key={p} value={p}>
+                {p}
+              </option>
+            ))}
+          </select>
+          <input
+            value={titleText}
+            onChange={(e) => handleTitleTextChange(e.target.value)}
+            placeholder="Title"
+            className="font-display flex-1 border-b border-neutron/10 pb-2 text-xl uppercase tracking-tight text-neutron outline-none focus:border-neutron/30"
+          />
+        </div>
         <input
           value={subtitle}
           onChange={(e) => setSubtitle(e.target.value)}
@@ -216,12 +246,14 @@ export function PostEditor() {
               className="mt-1 w-full rounded-[4px] border border-neutron/20 px-2 py-1.5 text-sm text-neutron outline-none focus:border-neutron/40"
             />
           </label>
-          <div className="text-xs text-wormhole">
-            Categories
-            <div className="mt-1">
-              <CategoryPicker value={categories} onChange={setCategories} suggestions={categorySuggestions} />
-            </div>
-          </div>
+          <label className="text-xs text-wormhole">
+            Tags (comma-separated)
+            <input
+              value={tags}
+              onChange={(e) => setTags(e.target.value)}
+              className="mt-1 w-full rounded-[4px] border border-neutron/20 px-2 py-1.5 text-sm text-neutron outline-none focus:border-neutron/40"
+            />
+          </label>
         </div>
         <div>
           <p className="mb-1 text-xs text-wormhole">Hero image</p>
