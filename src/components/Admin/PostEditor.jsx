@@ -2,10 +2,12 @@ import { EditorContent, useEditor } from '@tiptap/react'
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { blogEditorExtensions } from '../../lib/tiptap/extensions'
+import { fetchAllCategories } from '../../lib/postCategories'
 import { uploadPostImage } from '../../lib/postImages'
 import { slugify } from '../../lib/slugify'
 import { supabase } from '../../lib/supabaseClient'
 import { PageHeader } from '../PageHeader'
+import { CategoryPicker } from './CategoryPicker'
 import { EditorToolbar } from './EditorToolbar'
 
 const AUTOSAVE_DELAY_MS = 1500
@@ -23,11 +25,16 @@ export function PostEditor() {
   const [subtitle, setSubtitle] = useState('')
   const [slug, setSlug] = useState('')
   const [slugTouched, setSlugTouched] = useState(false)
-  const [categories, setCategories] = useState('')
+  const [categories, setCategories] = useState([])
+  const [categorySuggestions, setCategorySuggestions] = useState([])
   const [heroImageUrl, setHeroImageUrl] = useState('')
   const [contentVersion, setContentVersion] = useState(0)
   const [saveState, setSaveState] = useState('idle')
   const [uploadingHero, setUploadingHero] = useState(false)
+
+  useEffect(() => {
+    fetchAllCategories().then(setCategorySuggestions).catch(() => {})
+  }, [])
 
   const editor = useEditor({
     extensions: blogEditorExtensions,
@@ -71,13 +78,16 @@ export function PostEditor() {
   }, [id])
 
   // Populate fields + editor content once both the row and the editor exist.
+  // slugTouched stays false here (even for an existing post) so the slug
+  // keeps auto-following the title until she types into the slug field
+  // herself — editing a published post's title changes its URL too, as a
+  // result; typing directly into the slug field decouples it from then on.
   useEffect(() => {
     if (!postData || !editor) return
     setTitle(postData.title)
     setSubtitle(postData.subtitle ?? '')
     setSlug(postData.slug)
-    setSlugTouched(true)
-    setCategories((postData.categories ?? []).join(', '))
+    setCategories(postData.categories ?? [])
     setHeroImageUrl(postData.hero_image_url ?? '')
     editor.commands.setContent(postData.body_json ?? '')
   }, [postData, editor])
@@ -89,10 +99,7 @@ export function PostEditor() {
       title,
       subtitle: subtitle || null,
       slug,
-      categories: categories
-        .split(',')
-        .map((c) => c.trim())
-        .filter(Boolean),
+      categories,
       hero_image_url: heroImageUrl || null,
       body_json: editor.getJSON(),
       body_html: editor.getHTML(),
@@ -209,14 +216,12 @@ export function PostEditor() {
               className="mt-1 w-full rounded-[4px] border border-neutron/20 px-2 py-1.5 text-sm text-neutron outline-none focus:border-neutron/40"
             />
           </label>
-          <label className="text-xs text-wormhole">
-            Categories (comma-separated)
-            <input
-              value={categories}
-              onChange={(e) => setCategories(e.target.value)}
-              className="mt-1 w-full rounded-[4px] border border-neutron/20 px-2 py-1.5 text-sm text-neutron outline-none focus:border-neutron/40"
-            />
-          </label>
+          <div className="text-xs text-wormhole">
+            Categories
+            <div className="mt-1">
+              <CategoryPicker value={categories} onChange={setCategories} suggestions={categorySuggestions} />
+            </div>
+          </div>
         </div>
         <div>
           <p className="mb-1 text-xs text-wormhole">Hero image</p>
