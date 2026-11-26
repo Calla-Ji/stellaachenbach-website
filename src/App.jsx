@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { Route, Routes, useLocation } from 'react-router-dom'
 import { About } from './components/About'
 import { BlogIndex } from './components/BlogIndex'
@@ -7,6 +7,7 @@ import { ConsentBanner } from './components/ConsentBanner'
 import { Contact } from './components/Contact'
 import { Home } from './components/Home'
 import { Imprint } from './components/Imprint'
+import { LoadingScreen } from './components/LoadingScreen'
 import { Nav } from './components/Nav'
 import { Splash } from './components/Splash'
 import { GlassOverlay } from './components/worlds/GlassOverlay'
@@ -15,6 +16,10 @@ import { ReinaDeLaCasa } from './components/worlds/ReinaDeLaCasa'
 import { SeaBreeze } from './components/worlds/SeaBreeze'
 import { TravelingPatronageIndex } from './components/worlds/TravelingPatronageIndex'
 import { getStoredConsent, loadGoogleAnalytics, trackPageview } from './lib/analytics'
+
+// Lazy-loaded so the TipTap editor and the rest of the admin UI never ship
+// in the public bundle unless someone actually navigates to /admin.
+const AdminApp = lazy(() => import('./components/Admin/AdminApp'))
 
 function App() {
   const location = useLocation()
@@ -54,6 +59,16 @@ function App() {
   // menu) starts in parallel with the letters flying, not after.
   const [entered, setEntered] = useState(false)
   const showSplash = isHome && !splashDone
+
+  // The admin panel is a separate surface entirely — no public HUD nav,
+  // splash, or cookie banner — so it's handled before any of that renders.
+  if (location.pathname === '/admin' || location.pathname.startsWith('/admin/')) {
+    return (
+      <Suspense fallback={<LoadingScreen />}>
+        <AdminApp />
+      </Suspense>
+    )
+  }
 
   return (
     <div className={isHome ? 'flex h-screen flex-col overflow-hidden' : 'flex min-h-screen flex-col'}>
