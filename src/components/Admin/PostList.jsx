@@ -30,7 +30,7 @@ export function PostList() {
 
   return (
     <div>
-      <PageHeader topic="Admin" title="Posts" />
+      <PageHeader topic="Admin" title="Post Overview" />
 
       {error && <p className="text-sm text-pink-dwarf">Couldn't load posts ({error}).</p>}
       {!error && !posts && <p className="text-sm text-wormhole">Loading...</p>}

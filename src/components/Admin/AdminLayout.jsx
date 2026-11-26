@@ -1,9 +1,10 @@
 import { useState } from 'react'
-import { Link, NavLink } from 'react-router-dom'
+import { NavLink } from 'react-router-dom'
 import { supabase } from '../../lib/supabaseClient'
 
 const TABS = [
-  { to: '/admin', label: 'Posts', end: true },
+  { to: '/admin', label: 'Post Overview', end: true },
+  { to: '/admin/posts/new', label: 'New Post' },
   { to: '/admin/subscribers', label: 'Subscribers', soon: true },
   { to: '/admin/newsletter', label: 'Newsletter', soon: true },
 ]
@@ -58,15 +59,6 @@ export function AdminLayout({ children }) {
           >
             <ChevronIcon pointingRight={collapsed} />
           </button>
-
-          {!collapsed && (
-            <Link
-              to="/admin/posts/new"
-              className="font-display mb-6 rounded-[4px] border border-neutron bg-neutron px-3 py-1.5 text-center text-xs uppercase tracking-[0.1em] text-supernova transition-colors hover:bg-supernova hover:text-neutron"
-            >
-              New post
-            </Link>
-          )}
 
           {!collapsed && (
             <nav className="flex flex-col gap-4">
