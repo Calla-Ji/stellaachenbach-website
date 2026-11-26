@@ -30,15 +30,7 @@ export function PostList() {
 
   return (
     <div>
-      <div className="flex items-start justify-between">
-        <PageHeader topic="Admin" title="Posts" />
-        <Link
-          to="/admin/posts/new"
-          className="font-display mt-1 rounded-[4px] border border-neutron bg-neutron px-3 py-1.5 text-xs uppercase tracking-[0.1em] text-supernova transition-colors hover:bg-supernova hover:text-neutron"
-        >
-          New post
-        </Link>
-      </div>
+      <PageHeader topic="Admin" title="Posts" />
 
       {error && <p className="text-sm text-pink-dwarf">Couldn't load posts ({error}).</p>}
       {!error && !posts && <p className="text-sm text-wormhole">Loading...</p>}

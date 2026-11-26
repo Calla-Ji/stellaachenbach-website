@@ -29,7 +29,21 @@ export function PostEditor() {
   const [saveState, setSaveState] = useState('idle')
   const [uploadingHero, setUploadingHero] = useState(false)
 
-  const editor = useEditor({ extensions: blogEditorExtensions, content: '' })
+  const editor = useEditor({
+    extensions: blogEditorExtensions,
+    content: '',
+    editorProps: {
+      // These land on the real contenteditable element itself (unlike
+      // props passed to <EditorContent>, which only reach its wrapper div)
+      // — Grammarly and similar extensions key off exactly these to decide
+      // whether to attach their own overlay UI to a text field.
+      attributes: {
+        'data-gramm': 'false',
+        'data-gramm_editor': 'false',
+        'data-enable-grammarly': 'false',
+      },
+    },
+  })
 
   useEffect(() => {
     if (!editor) return

@@ -296,25 +296,13 @@ const Heading = TiptapHeading.extend({
 
 // Same class names the original Paragraph export used (task-list /
 // task-list-item), which is what .prose-blog's CSS is actually written
-// against — overriding only renderHTML (the output-serialization path);
-// the extension's own addNodeView (the live, clickable checkbox in the
-// editor) is untouched and still fully interactive.
-const TaskList = BaseTaskList.extend({
-  renderHTML({ HTMLAttributes }) {
-    return ['ul', mergeAttributes(this.options.HTMLAttributes, HTMLAttributes, { class: 'task-list' }), 0]
-  },
-})
-
-const TaskItem = BaseTaskItem.extend({
-  renderHTML({ node, HTMLAttributes }) {
-    return [
-      'li',
-      mergeAttributes(this.options.HTMLAttributes, HTMLAttributes, { 'data-type': this.name, class: 'task-list-item' }),
-      ['label', ['input', { type: 'checkbox', checked: node.attrs.checked ? 'checked' : null }], ['span']],
-      ['div', 0],
-    ]
-  },
-})
+// against. Set via `.configure({ HTMLAttributes })` below rather than an
+// overridden renderHTML — both extensions' stock renderHTML AND their
+// addNodeView (the live, clickable checkbox shown while editing) read
+// `this.options.HTMLAttributes` directly, so this one config fixes the
+// class in both the saved HTML and the live editor view; a renderHTML
+// override alone only would have fixed the former, which is why the
+// checkbox items were unstyled (no flex layout) while actually editing.
 
 export const blogEditorExtensions = [
   StarterKit.configure({
@@ -324,9 +312,9 @@ export const blogEditorExtensions = [
   }),
   Paragraph,
   Heading.configure({
-    // The real heading levels this site's typography supports (BlogPost.jsx
-    // renders through the same .prose-blog scale) — matches what's actually
-    // in the backed-up posts rather than allowing all six.
+    // Only the levels .prose-blog actually styles (index.css) — the 30
+    // real posts only ever use h2/h3, h4 is offered as a third tier for
+    // new posts going forward.
     levels: [2, 3, 4],
   }),
   Image,
@@ -334,8 +322,8 @@ export const blogEditorExtensions = [
   TableRow,
   TableHeader,
   TableCell,
-  TaskList,
-  TaskItem.configure({ nested: true }),
+  BaseTaskList.configure({ HTMLAttributes: { class: 'task-list' } }),
+  BaseTaskItem.configure({ nested: true, HTMLAttributes: { class: 'task-list-item' } }),
   YoutubeEmbed,
   Figure,
   Figcaption,

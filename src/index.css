@@ -72,8 +72,18 @@ body {
   color: var(--color-pink-dwarf);
 }
 
+.prose-blog h4 {
+  margin: 1.75em 0 0.5em;
+  font-family: var(--font-display);
+  font-size: 0.9375rem;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--color-neutron);
+}
+
 .prose-blog h2:first-child,
-.prose-blog h3:first-child {
+.prose-blog h3:first-child,
+.prose-blog h4:first-child {
   margin-top: 0;
 }
 
@@ -358,4 +368,22 @@ body {
   -webkit-box-orient: vertical;
   font-size: 0.8125rem;
   color: var(--color-wormhole);
+}
+
+/* The TipTap admin editor (PostEditor.jsx) — ProseMirror's own class on
+   the real contenteditable element. No border/outline of its own; the
+   editor's single visible border is the plain container PostEditor.jsx
+   wraps it in, so there's one box, not a nested one. */
+.ProseMirror {
+  min-height: 320px;
+  outline: none;
+}
+
+.ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  color: var(--color-wormhole);
+  opacity: 0.6;
+  pointer-events: none;
 }
