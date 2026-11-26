@@ -5,6 +5,8 @@ import { supabase } from '../../lib/supabaseClient'
 import { LoadingScreen } from '../LoadingScreen'
 import { AdminLayout } from './AdminLayout'
 import { AdminLogin } from './AdminLogin'
+import { NewPostRedirect } from './NewPostRedirect'
+import { PostEditor } from './PostEditor'
 import { PostList } from './PostList'
 
 export default function AdminApp() {
@@ -45,6 +47,8 @@ export default function AdminApp() {
     <AdminLayout>
       <Routes>
         <Route path="/admin" element={<PostList />} />
+        <Route path="/admin/posts/new" element={<NewPostRedirect />} />
+        <Route path="/admin/posts/:id" element={<PostEditor />} />
       </Routes>
     </AdminLayout>
   )

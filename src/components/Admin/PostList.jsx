@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import { formatDate } from '../../lib/formatDate'
 import { supabase } from '../../lib/supabaseClient'
 import { PageHeader } from '../PageHeader'
@@ -29,7 +30,15 @@ export function PostList() {
 
   return (
     <div>
-      <PageHeader topic="Admin" title="Posts" />
+      <div className="flex items-start justify-between">
+        <PageHeader topic="Admin" title="Posts" />
+        <Link
+          to="/admin/posts/new"
+          className="font-display mt-1 rounded-[4px] border border-neutron bg-neutron px-3 py-1.5 text-xs uppercase tracking-[0.1em] text-supernova transition-colors hover:bg-supernova hover:text-neutron"
+        >
+          New post
+        </Link>
+      </div>
 
       {error && <p className="text-sm text-pink-dwarf">Couldn't load posts ({error}).</p>}
       {!error && !posts && <p className="text-sm text-wormhole">Loading...</p>}
@@ -60,7 +69,11 @@ export function PostList() {
             {posts
               .filter((p) => filter === 'all' || p.status === filter)
               .map((post) => (
-                <div key={post.id} className="flex items-center gap-4 px-5 py-3">
+                <Link
+                  key={post.id}
+                  to={`/admin/posts/${post.id}`}
+                  className="flex items-center gap-4 px-5 py-3 transition-colors hover:bg-neutron/[0.03]"
+                >
                   {post.hero_image_url ? (
                     <img
                       src={post.hero_image_url}
@@ -81,7 +94,7 @@ export function PostList() {
                   >
                     {post.status}
                   </span>
-                </div>
+                </Link>
               ))}
           </div>
         </>
