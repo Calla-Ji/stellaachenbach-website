@@ -1,0 +1,5 @@
+# trigger-build must accept a browser's CORS preflight (OPTIONS has no
+# Authorization header by spec), so gateway-level JWT verification is off
+# here — the function authenticates the admin JWT / service_role key itself.
+[functions.trigger-build]
+verify_jwt = false
