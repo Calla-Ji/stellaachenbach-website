@@ -2,25 +2,80 @@ import { EditorContent, useEditor } from '@tiptap/react'
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { blogEditorExtensions } from '../../lib/tiptap/extensions'
+import { formatDate } from '../../lib/formatDate'
 import { uploadPostImage } from '../../lib/postImages'
 import { splitCategoryFromTitle } from '../../lib/postTitle'
 import { slugify } from '../../lib/slugify'
 import { supabase } from '../../lib/supabaseClient'
+import { triggerRebuild } from '../../lib/triggerRebuild'
 import { PageHeader } from '../PageHeader'
+import { ArweaveArchivePanel } from './ArweaveArchivePanel'
 import { EditorToolbar } from './EditorToolbar'
+import { PillarPicker } from './PillarPicker'
 
 const AUTOSAVE_DELAY_MS = 1500
 const SAVE_LABELS = { idle: '', saving: 'Saving...', saved: 'Saved', error: "Couldn't save" }
+
+// datetime-local inputs want/give local time with no timezone and no
+// seconds ("2026-12-01T09:30") — these convert to/from the UTC ISO strings
+// the DB actually stores.
+function toDatetimeLocal(isoString) {
+  if (!isoString) return ''
+  const date = new Date(isoString)
+  const pad = (n) => String(n).padStart(2, '0')
+  return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}T${pad(date.getHours())}:${pad(date.getMinutes())}`
+}
 
 // The site's content pillars — the "Pillar | Title" prefix Nav.jsx's topic
 // filter and the "// pillar" badge (splitCategoryFromTitle, postTitle.js)
 // both parse back out of the post's own title. Distinct from `categories`
 // (the `categories` DB column), which is really a free-form tags list, not
 // this small fixed set — confirmed against all 30 real posts.
-const PILLARS = ['BTS', 'Event', 'Gaming', 'Journaling', 'Resources', 'Review']
+const STATUS_STYLES = {
+  draft: 'text-wormhole',
+  scheduled: 'text-pink-dwarf',
+  published: 'text-neutron',
+}
+
+const ACTION_BUTTON_CLASSES =
+  'font-display rounded-[4px] border border-neutron/20 px-3 py-1.5 text-xs uppercase tracking-[0.1em] text-wormhole hover:border-neutron/40 disabled:opacity-50'
 
 function composeTitle(pillar, titleText) {
   return pillar ? `${pillar} | ${titleText}` : titleText
+}
+
+function escapeHtml(value) {
+  return String(value ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+}
+
+// A standalone, self-contained snapshot (no dependency on the site's own
+// compiled CSS) — the point of archiving to Arweave is a readable permanent
+// copy, not a pixel-perfect replica of the live page.
+function buildArchiveHtml({ title, subtitle, heroImageUrl, bodyHtml }) {
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>${escapeHtml(title)}</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body { font-family: Georgia, 'Times New Roman', serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #131718; }
+  h1 { font-family: system-ui, sans-serif; text-transform: uppercase; letter-spacing: 0.02em; }
+  img { max-width: 100%; height: auto; border-radius: 4px; }
+  .subtitle { color: #555; }
+</style>
+</head>
+<body>
+  <h1>${escapeHtml(title)}</h1>
+  ${subtitle ? `<p class="subtitle">${escapeHtml(subtitle)}</p>` : ''}
+  ${heroImageUrl ? `<img src="${escapeHtml(heroImageUrl)}" alt="" />` : ''}
+  <div>${bodyHtml}</div>
+</body>
+</html>`
 }
 
 export function PostEditor() {
@@ -38,9 +93,23 @@ export function PostEditor() {
   const [slugTouched, setSlugTouched] = useState(false)
   const [tags, setTags] = useState('')
   const [heroImageUrl, setHeroImageUrl] = useState('')
+  const [status, setStatus] = useState('draft')
+  const [publishedAt, setPublishedAt] = useState(null)
+  const [seoTitle, setSeoTitle] = useState('')
+  const [seoDescription, setSeoDescription] = useState('')
+  const [seoImageUrl, setSeoImageUrl] = useState('')
+  const [arweaveTxId, setArweaveTxId] = useState(null)
+  const [arweaveVersion, setArweaveVersion] = useState(0)
+  const [contentHash, setContentHash] = useState(null)
   const [contentVersion, setContentVersion] = useState(0)
   const [saveState, setSaveState] = useState('idle')
   const [uploadingHero, setUploadingHero] = useState(false)
+  const [uploadingSeoImage, setUploadingSeoImage] = useState(false)
+  const [publishState, setPublishState] = useState('idle') // idle | working | error
+  const [publishMessage, setPublishMessage] = useState('')
+  const [scheduleDraft, setScheduleDraft] = useState('')
+  const [showScheduleInput, setShowScheduleInput] = useState(false)
+  const seoImageFileInputRef = useRef(null)
 
   const editor = useEditor({
     extensions: blogEditorExtensions,
@@ -97,10 +166,18 @@ export function PostEditor() {
     setSlug(postData.slug)
     setTags((postData.categories ?? []).join(', '))
     setHeroImageUrl(postData.hero_image_url ?? '')
+    setStatus(postData.status)
+    setPublishedAt(postData.published_at)
+    setSeoTitle(postData.seo_title ?? '')
+    setSeoDescription(postData.seo_description ?? '')
+    setSeoImageUrl(postData.seo_image_url ?? '')
+    setArweaveTxId(postData.arweave_tx_id ?? null)
+    setArweaveVersion(postData.arweave_version ?? 0)
+    setContentHash(postData.content_hash ?? null)
     editor.commands.setContent(postData.body_json ?? '')
   }, [postData, editor])
 
-  async function save(statusOverride) {
+  async function save(extra = {}) {
     if (!editor || !postData) return
     setSaveState('saving')
     const payload = {
@@ -112,23 +189,145 @@ export function PostEditor() {
         .map((t) => t.trim())
         .filter(Boolean),
       hero_image_url: heroImageUrl || null,
+      seo_title: seoTitle || null,
+      seo_description: seoDescription || null,
+      seo_image_url: seoImageUrl || null,
       body_json: editor.getJSON(),
       body_html: editor.getHTML(),
       updated_at: new Date().toISOString(),
+      ...extra,
     }
-    if (statusOverride) payload.status = statusOverride
     const { error } = await supabase.from('posts').update(payload).eq('id', id)
     setSaveState(error ? 'error' : 'saved')
+    return { error }
   }
 
   // Debounced autosave — re-arms on every dependency change, so the timer
-  // always fires with this render's fresh values, not a stale closure.
+  // always fires with this render's fresh values, not a stale closure. Never
+  // touches status/published_at — those only change via the explicit
+  // publish/schedule/unpublish actions below.
   useEffect(() => {
     if (!postData) return
     const timeout = setTimeout(() => save(), AUTOSAVE_DELAY_MS)
     return () => clearTimeout(timeout)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [pillar, titleText, subtitle, slug, tags, heroImageUrl, contentVersion])
+  }, [pillar, titleText, subtitle, slug, tags, heroImageUrl, seoTitle, seoDescription, seoImageUrl, contentVersion])
+
+  async function handlePublishNow() {
+    setPublishState('working')
+    setPublishMessage('')
+    const nowIso = new Date().toISOString()
+    const { error } = await save({ status: 'published', published_at: nowIso })
+    if (error) {
+      setPublishState('error')
+      setPublishMessage(error.message)
+      return
+    }
+    setStatus('published')
+    setPublishedAt(nowIso)
+    try {
+      await triggerRebuild()
+      setPublishState('idle')
+      setPublishMessage('Published — site rebuild triggered.')
+    } catch (err) {
+      setPublishState('error')
+      setPublishMessage(`Published, but the rebuild trigger failed (${err.message}) — the site needs a manual rebuild to show it to non-JS crawlers.`)
+    }
+  }
+
+  async function handleUnpublish() {
+    setPublishState('working')
+    setPublishMessage('')
+    const { error } = await save({ status: 'draft' })
+    if (error) {
+      setPublishState('error')
+      setPublishMessage(error.message)
+      return
+    }
+    setStatus('draft')
+    try {
+      await triggerRebuild()
+      setPublishState('idle')
+      setPublishMessage('Unpublished — site rebuild triggered.')
+    } catch (err) {
+      setPublishState('error')
+      setPublishMessage(`Unpublished, but the rebuild trigger failed (${err.message}) — the live snapshot will linger until a manual rebuild.`)
+    }
+  }
+
+  async function handleConfirmSchedule() {
+    if (!scheduleDraft) return
+    setPublishState('working')
+    setPublishMessage('')
+    const iso = new Date(scheduleDraft).toISOString()
+    const { error } = await save({ status: 'scheduled', published_at: iso })
+    if (error) {
+      setPublishState('error')
+      setPublishMessage(error.message)
+      return
+    }
+    setStatus('scheduled')
+    setPublishedAt(iso)
+    setShowScheduleInput(false)
+    setPublishState('idle')
+    setPublishMessage("Scheduled — it'll go live and rebuild the site automatically (checked every 5 minutes).")
+  }
+
+  async function buildArweaveSnapshot() {
+    await save()
+    return buildArchiveHtml({
+      title: composeTitle(pillar, titleText),
+      subtitle,
+      heroImageUrl,
+      bodyHtml: editor.getHTML(),
+    })
+  }
+
+  async function handleArchived({ txId, hash }) {
+    const nextVersion = arweaveVersion + 1
+    const { error } = await supabase
+      .from('posts')
+      .update({ arweave_tx_id: txId, arweave_version: nextVersion, content_hash: hash })
+      .eq('id', id)
+    if (error) throw new Error(error.message)
+    setArweaveTxId(txId)
+    setArweaveVersion(nextVersion)
+    setContentHash(hash)
+  }
+
+  async function handleMoveToTrash() {
+    if (!window.confirm('Move this post to Trash? It stays recoverable there for 30 days.')) return
+    setPublishState('working')
+    setPublishMessage('')
+    const wasPublished = status === 'published'
+    const { error } = await save({ deleted_at: new Date().toISOString() })
+    if (error) {
+      setPublishState('error')
+      setPublishMessage(error.message)
+      return
+    }
+    if (wasPublished) {
+      try {
+        await triggerRebuild()
+      } catch {
+        // Non-fatal — the post is already gone from the admin's eyes either way.
+      }
+    }
+    navigate('/admin')
+  }
+
+  async function handleRebuildNow() {
+    setPublishState('working')
+    setPublishMessage('')
+    try {
+      await triggerRebuild()
+      setPublishState('idle')
+      setPublishMessage('Site rebuild triggered.')
+    } catch (err) {
+      setPublishState('error')
+      setPublishMessage(`Rebuild trigger failed (${err.message}).`)
+    }
+  }
 
   function handleTitleTextChange(value) {
     setTitleText(value)
@@ -151,6 +350,20 @@ export function PostEditor() {
       window.alert(`Image upload failed: ${err.message}`)
     } finally {
       setUploadingHero(false)
+    }
+  }
+
+  async function handleSeoImageUpload(event) {
+    const file = event.target.files?.[0]
+    event.target.value = ''
+    if (!file || !slug) return
+    setUploadingSeoImage(true)
+    try {
+      setSeoImageUrl(await uploadPostImage(slug, file))
+    } catch (err) {
+      window.alert(`Image upload failed: ${err.message}`)
+    } finally {
+      setUploadingSeoImage(false)
     }
   }
 
@@ -207,20 +420,79 @@ export function PostEditor() {
         </div>
       </div>
 
+      <div className="mb-8 flex flex-wrap items-center justify-between gap-4 rounded-[8px] border border-neutron/10 p-4">
+        <div className="flex items-center gap-3">
+          <span className={`font-display text-[11px] uppercase tracking-[0.15em] ${STATUS_STYLES[status] ?? 'text-wormhole'}`}>{status}</span>
+          {publishedAt && (
+            <span className="text-xs text-wormhole">
+              {status === 'scheduled' ? 'Scheduled for' : 'Published'} {formatDate(new Date(publishedAt).getTime())}
+            </span>
+          )}
+          {publishMessage && (
+            <span className={`text-xs ${publishState === 'error' ? 'text-pink-dwarf' : 'text-wormhole'}`}>{publishMessage}</span>
+          )}
+        </div>
+        <div className="flex flex-wrap items-center gap-2">
+          {status !== 'published' && (
+            <button type="button" onClick={handlePublishNow} disabled={publishState === 'working'} className={ACTION_BUTTON_CLASSES}>
+              Publish now
+            </button>
+          )}
+          {status === 'draft' && !showScheduleInput && (
+            <button
+              type="button"
+              onClick={() => {
+                setScheduleDraft(toDatetimeLocal(publishedAt))
+                setShowScheduleInput(true)
+              }}
+              className={ACTION_BUTTON_CLASSES}
+            >
+              Schedule...
+            </button>
+          )}
+          {showScheduleInput && (
+            <>
+              <input
+                type="datetime-local"
+                value={scheduleDraft}
+                onChange={(e) => setScheduleDraft(e.target.value)}
+                className="rounded-[4px] border border-neutron/20 px-2 py-1.5 text-xs text-neutron outline-none focus:border-neutron/40"
+              />
+              <button
+                type="button"
+                onClick={handleConfirmSchedule}
+                disabled={!scheduleDraft || publishState === 'working'}
+                className={ACTION_BUTTON_CLASSES}
+              >
+                Confirm schedule
+              </button>
+              <button type="button" onClick={() => setShowScheduleInput(false)} className={ACTION_BUTTON_CLASSES}>
+                Cancel
+              </button>
+            </>
+          )}
+          {(status === 'scheduled' || status === 'published') && (
+            <button type="button" onClick={handleUnpublish} disabled={publishState === 'working'} className={ACTION_BUTTON_CLASSES}>
+              {status === 'scheduled' ? 'Back to draft' : 'Unpublish'}
+            </button>
+          )}
+          <button type="button" onClick={handleRebuildNow} disabled={publishState === 'working'} className={ACTION_BUTTON_CLASSES}>
+            Rebuild site
+          </button>
+          <button
+            type="button"
+            onClick={handleMoveToTrash}
+            disabled={publishState === 'working'}
+            className="font-display rounded-[4px] border border-pink-dwarf/30 px-3 py-1.5 text-xs uppercase tracking-[0.1em] text-pink-dwarf hover:border-pink-dwarf/60 disabled:opacity-50"
+          >
+            Move to trash
+          </button>
+        </div>
+      </div>
+
       <div className="mb-8 grid gap-4 rounded-[8px] border border-neutron/10 p-5">
         <div className="flex gap-3">
-          <select
-            value={pillar}
-            onChange={(e) => handlePillarChange(e.target.value)}
-            className="font-display shrink-0 rounded-[4px] border border-neutron/20 px-2 text-xs uppercase tracking-[0.1em] text-neutron outline-none focus:border-neutron/40"
-          >
-            <option value="">No pillar</option>
-            {PILLARS.map((p) => (
-              <option key={p} value={p}>
-                {p}
-              </option>
-            ))}
-          </select>
+          <PillarPicker value={pillar} onChange={handlePillarChange} />
           <input
             value={titleText}
             onChange={(e) => handleTitleTextChange(e.target.value)}
@@ -234,27 +506,17 @@ export function PostEditor() {
           placeholder="Subtitle"
           className="border-b border-neutron/10 pb-2 text-sm text-wormhole outline-none focus:border-neutron/30"
         />
-        <div className="grid grid-cols-2 gap-4">
-          <label className="text-xs text-wormhole">
-            Slug
-            <input
-              value={slug}
-              onChange={(e) => {
-                setSlugTouched(true)
-                setSlug(e.target.value)
-              }}
-              className="mt-1 w-full rounded-[4px] border border-neutron/20 px-2 py-1.5 text-sm text-neutron outline-none focus:border-neutron/40"
-            />
-          </label>
-          <label className="text-xs text-wormhole">
-            Tags (comma-separated)
-            <input
-              value={tags}
-              onChange={(e) => setTags(e.target.value)}
-              className="mt-1 w-full rounded-[4px] border border-neutron/20 px-2 py-1.5 text-sm text-neutron outline-none focus:border-neutron/40"
-            />
-          </label>
-        </div>
+        <label className="text-xs text-wormhole">
+          Slug
+          <input
+            value={slug}
+            onChange={(e) => {
+              setSlugTouched(true)
+              setSlug(e.target.value)
+            }}
+            className="mt-1 w-full rounded-[4px] border border-neutron/20 px-2 py-1.5 text-sm text-neutron outline-none focus:border-neutron/40"
+          />
+        </label>
         <div>
           <p className="mb-1 text-xs text-wormhole">Hero image</p>
           <div className="flex items-center gap-3">
@@ -271,6 +533,66 @@ export function PostEditor() {
           </div>
         </div>
       </div>
+
+      <div className="mb-8 grid gap-4 rounded-[8px] border border-neutron/10 p-5">
+        <div>
+          <p className="font-display text-[11px] uppercase tracking-[0.15em] text-wormhole">SEO overrides (optional)</p>
+          <p className="mt-1 text-xs text-wormhole/70">
+            Leave these blank to use the title/subtitle/hero image above — only fill one in if you want the search result or
+            share preview to read differently than the post itself.
+          </p>
+        </div>
+        <label className="text-xs text-wormhole">
+          Title
+          <span className="ml-1 text-wormhole/60">— shown as the blue link text in Google results and the headline when this post's link is shared</span>
+          <input
+            value={seoTitle}
+            onChange={(e) => setSeoTitle(e.target.value)}
+            placeholder={composeTitle(pillar, titleText) || 'Defaults to the post title'}
+            className="mt-1 w-full rounded-[4px] border border-neutron/20 px-2 py-1.5 text-sm text-neutron outline-none focus:border-neutron/40"
+          />
+        </label>
+        <label className="text-xs text-wormhole">
+          Description
+          <span className="ml-1 text-wormhole/60">— the one or two lines of body text under that title, in both places</span>
+          <textarea
+            value={seoDescription}
+            onChange={(e) => setSeoDescription(e.target.value)}
+            placeholder={subtitle || 'Defaults to the subtitle, or an excerpt of the post body'}
+            rows={2}
+            className="mt-1 w-full rounded-[4px] border border-neutron/20 px-2 py-1.5 text-sm text-neutron outline-none focus:border-neutron/40"
+          />
+        </label>
+        <div>
+          <p className="mb-1 text-xs text-wormhole">
+            Social share image <span className="text-wormhole/60">— the preview photo on Slack/Twitter/iMessage/LinkedIn links (defaults to the hero image above)</span>
+          </p>
+          <div className="flex items-center gap-3">
+            {seoImageUrl && <img src={seoImageUrl} alt="" className="h-14 w-24 rounded object-cover" />}
+            <button
+              type="button"
+              onClick={() => seoImageFileInputRef.current?.click()}
+              disabled={uploadingSeoImage}
+              className={ACTION_BUTTON_CLASSES}
+            >
+              {uploadingSeoImage ? 'Uploading...' : seoImageUrl ? 'Replace' : 'Upload'}
+            </button>
+            {seoImageUrl && (
+              <button type="button" onClick={() => setSeoImageUrl('')} className={ACTION_BUTTON_CLASSES}>
+                Clear
+              </button>
+            )}
+            <input ref={seoImageFileInputRef} type="file" accept="image/*" className="hidden" onChange={handleSeoImageUpload} />
+          </div>
+        </div>
+      </div>
+
+      <ArweaveArchivePanel
+        getContent={buildArweaveSnapshot}
+        existingTxId={arweaveTxId}
+        existingHash={contentHash}
+        onArchived={handleArchived}
+      />
 
       <EditorToolbar editor={editor} onInsertImage={() => fileInputRef.current?.click()} onInsertTable={insertTable} onInsertDetails={insertDetails} />
       <input ref={fileInputRef} type="file" accept="image/*" className="hidden" onChange={handleInsertImage} />
