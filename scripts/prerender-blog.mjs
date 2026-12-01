@@ -250,16 +250,16 @@ async function main() {
     try {
       const full = await getBlogPost(post.slug)
       const { category, title } = splitCategoryFromTitle(full.title)
-      const description = full.subtitle || excerptFromHtml(full.staticHtml) || title
-      const image = full.imageUrl || DEFAULT_OG_IMAGE
+      const description = full.seoDescription || full.subtitle || excerptFromHtml(full.staticHtml) || title
+      const image = full.seoImageUrl || full.imageUrl || DEFAULT_OG_IMAGE
       const url = `${SITE_URL}/blog/${full.slug}`
 
       const head = buildHead({
         url,
-        title,
+        title: full.seoTitle || title,
         description,
         image,
-        isDefaultImage: !full.imageUrl,
+        isDefaultImage: !(full.seoImageUrl || full.imageUrl),
         publishedAt: full.publishedAt,
       })
       const body = buildBodySnapshot({

@@ -133,8 +133,8 @@ export function BlogPost() {
   const { category, title } = post ? splitCategoryFromTitle(post.title) : { category: null, title: null }
 
   useDocumentMeta({
-    title: post ? `${title} — Stella Achenbach` : undefined,
-    description: post?.subtitle,
+    title: post ? `${post.seoTitle || title} — Stella Achenbach` : undefined,
+    description: post?.seoDescription || post?.subtitle,
   })
 
   if (error) {
