@@ -3,7 +3,7 @@ import { useParams } from 'react-router-dom'
 import { getBlogPost } from '../lib/blogApi'
 import { splitCategoryFromTitle } from '../lib/postTitle'
 import { useDocumentMeta } from '../lib/useDocumentMeta'
-import { LoadingScreen, MIN_VISIBLE_MS } from './LoadingScreen'
+import { LoadingScreen } from './LoadingScreen'
 import { PageHeader } from './PageHeader'
 import { WipeReveal } from './WipeReveal'
 
@@ -34,12 +34,8 @@ export function BlogPost() {
   useEffect(() => {
     setPost(null)
     setError(null)
-    const start = Date.now()
     getBlogPost(slug)
-      .then((data) => {
-        const remaining = Math.max(MIN_VISIBLE_MS - (Date.now() - start), 0)
-        setTimeout(() => setPost(data), remaining)
-      })
+      .then((data) => setPost(data))
       .catch((err) => setError(err.message))
   }, [slug])
 

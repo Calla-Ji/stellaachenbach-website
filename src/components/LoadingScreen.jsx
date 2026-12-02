@@ -1,9 +1,8 @@
 // A deliberate, full-screen loading beat — reuses the same circular
 // hairline language as HudFrame's arc-draw (Pink Dwarf track, Neutron
 // sweep, stitchhole dot) so entering a sub-page reads as part of the same
-// HUD, not a generic spinner. Held open for at least MIN_VISIBLE_MS so it
-// never flashes past too fast to register as intentional.
-export const MIN_VISIBLE_MS = 2400
+// HUD, not a generic spinner. Shown only for as long as data actually takes
+// to load — no artificial minimum display time.
 
 const keyframes = `
   @keyframes hud-loading-spin { to { transform: rotate(360deg); } }

@@ -5,7 +5,7 @@ import { formatDate } from '../lib/formatDate'
 import { getBlogPost, listBlogPosts } from '../lib/blogApi'
 import { splitCategoryFromTitle } from '../lib/postTitle'
 import { useDocumentMeta } from '../lib/useDocumentMeta'
-import { LoadingScreen, MIN_VISIBLE_MS } from './LoadingScreen'
+import { LoadingScreen } from './LoadingScreen'
 import { ReadNowButton } from './ReadNowButton'
 import { WipeReveal } from './WipeReveal'
 
@@ -21,7 +21,6 @@ export function BlogIndex() {
   })
 
   useEffect(() => {
-    const start = Date.now()
     listBlogPosts()
       .then(async (items) => {
         const sorted = items.sort((a, b) => Number(b.publishedAt) - Number(a.publishedAt))
@@ -32,11 +31,8 @@ export function BlogIndex() {
               .catch(() => ''),
           ),
         )
-        const remaining = Math.max(MIN_VISIBLE_MS - (Date.now() - start), 0)
-        setTimeout(() => {
-          setPosts(sorted)
-          setBodiesBySlug(Object.fromEntries(sorted.map((post, i) => [post.slug, bodies[i]])))
-        }, remaining)
+        setPosts(sorted)
+        setBodiesBySlug(Object.fromEntries(sorted.map((post, i) => [post.slug, bodies[i]])))
       })
       .catch((err) => setError(err.message))
   }, [])
