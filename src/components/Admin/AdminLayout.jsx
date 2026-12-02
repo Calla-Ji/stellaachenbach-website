@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useState } from 'react'
 import { NavLink } from 'react-router-dom'
 import { supabase } from '../../lib/supabaseClient'
 
@@ -26,24 +26,17 @@ function ChevronIcon({ pointingRight }) {
 
 export function AdminLayout({ children }) {
   const [collapsed, setCollapsed] = useState(false)
-  const headerRef = useRef(null)
-  const [headerHeight, setHeaderHeight] = useState(0)
-
-  // Measured rather than hardcoded so anything docking below the header
-  // (e.g. the post editor's sticky toolbar) stays pixel-exact even if the
-  // header's own height ever changes (font load, responsive padding, etc.).
-  useEffect(() => {
-    const header = headerRef.current
-    if (!header) return
-    const observer = new ResizeObserver(([entry]) => setHeaderHeight(entry.contentRect.height))
-    observer.observe(header)
-    return () => observer.disconnect()
-  }, [])
 
   return (
-    <div className="flex min-h-screen flex-col bg-supernova" style={{ '--admin-header-h': `${headerHeight}px` }}>
-      {/* Same sticky glass header as the public blog's Nav.jsx. */}
-      <header ref={headerRef} className="sticky top-0 z-30 border-b border-white/25 bg-white/24 backdrop-blur-[8px]">
+    // h-screen + the header as a plain shrink-0 flex item (not sticky) means
+    // the header structurally never scrolls — only `main` below does, via
+    // its own overflow-y-auto. That makes the editor toolbar's `sticky
+    // top: 0` inside main correct by construction: it sticks to the top of
+    // main's own scrollport, which already starts right below the header,
+    // with no header-height measurement/calc needed at all.
+    <div className="flex h-screen flex-col bg-supernova">
+      {/* Same glass look as the public blog's Nav.jsx, but not sticky here — see above. */}
+      <header className="z-30 shrink-0 border-b border-white/25 bg-white/24 backdrop-blur-[8px]">
         <div className="flex w-full items-center justify-between gap-2 px-4 py-4 sm:gap-6 sm:px-10">
           <span className="font-display shrink-0 text-sm font-medium uppercase tracking-[0.15em] text-pink-dwarf sm:text-base sm:tracking-[0.2em]">
             // Admin
@@ -58,9 +51,9 @@ export function AdminLayout({ children }) {
         </div>
       </header>
 
-      <div className="flex flex-1">
+      <div className="flex flex-1 overflow-hidden">
         <aside
-          className={`flex shrink-0 flex-col border-r border-neutron/10 py-6 transition-[width] duration-200 ${
+          className={`flex shrink-0 flex-col overflow-y-auto border-r border-neutron py-6 transition-[width] duration-200 ${
             collapsed ? 'w-12 items-center px-2' : 'w-56 px-6'
           }`}
         >
@@ -68,7 +61,7 @@ export function AdminLayout({ children }) {
             type="button"
             onClick={() => setCollapsed((c) => !c)}
             aria-label={collapsed ? 'Expand sidebar' : 'Collapse sidebar'}
-            className="mb-6 flex h-7 w-7 shrink-0 items-center justify-center rounded-[4px] border border-neutron/20 text-neutron transition-colors hover:border-neutron/40"
+            className="mb-6 flex h-7 w-7 shrink-0 items-center justify-center rounded-[4px] border border-neutron text-neutron transition-colors hover:bg-neutron/10"
           >
             <ChevronIcon pointingRight={collapsed} />
           </button>
@@ -104,7 +97,7 @@ export function AdminLayout({ children }) {
             </nav>
           )}
         </aside>
-        <main className="flex-1">
+        <main className="flex-1 overflow-y-auto">
           <div className="mx-auto max-w-5xl px-6 py-20">{children}</div>
         </main>
       </div>

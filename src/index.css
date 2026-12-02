@@ -2,23 +2,6 @@
 @import "@fontsource/geist-sans/400.css";
 @import "@fontsource/geist-sans/500.css";
 @import "@fontsource/geist-sans/600.css";
-@import "@fontsource/material-icons-round";
-
-/* fontsource only ships the @font-face above, not Google's own icon-rendering
-   class — this is their standard recipe for it (ligature text like "format_bold"
-   renders as the glyph; disabling ligatures anywhere upstream would break this). */
-.material-icons-round {
-  font-family: "Material Icons Round";
-  font-weight: normal;
-  font-style: normal;
-  display: inline-block;
-  line-height: 1;
-  text-transform: none;
-  letter-spacing: normal;
-  word-wrap: normal;
-  white-space: nowrap;
-  direction: ltr;
-}
 
 /* Real display/print font — the custom "AG_Stella" cut of Akzidenz-Grotesk BQ. */
 @font-face {

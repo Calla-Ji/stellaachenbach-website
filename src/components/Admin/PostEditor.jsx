@@ -617,8 +617,16 @@ export function PostEditor() {
 
       {/* -ml-16/w-[calc(100%+4rem)] add the toolbar's own width (w-12) plus the
           gap (gap-4) as extra space on the left, so the content box keeps its
-          original width instead of sharing it with the toolbar. */}
-      <div className="-ml-16 flex w-[calc(100%+4rem)] items-start gap-4">
+          original width instead of sharing it with the toolbar. min-h-[48rem]
+          gives this row just enough room for the toolbar's own ~741px of
+          stacked buttons (17 buttons + 3 dividers + gaps + padding) plus the
+          top-4 sticky offset — a sticky child can only move within its
+          containing block's height, and on a short draft the toolbar would
+          otherwise BE the tallest thing in the row, leaving it no room to
+          slide into its stuck position. Sized to the toolbar's own known,
+          fixed height rather than min-h-screen, which forced every page to
+          a full viewport tall regardless of actual content. */}
+      <div className="-ml-16 flex w-[calc(100%+4rem)] min-h-[48rem] items-start gap-4">
         <EditorToolbar
           editor={editor}
           onInsertImage={() => fileInputRef.current?.click()}

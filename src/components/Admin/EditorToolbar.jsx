@@ -1,14 +1,63 @@
+import checklistSvg from '@material-design-icons/svg/round/checklist.svg?raw'
+import collectionsSvg from '@material-design-icons/svg/round/collections.svg?raw'
+import boldSvg from '@material-design-icons/svg/round/format_bold.svg?raw'
+import italicSvg from '@material-design-icons/svg/round/format_italic.svg?raw'
+import bulletedSvg from '@material-design-icons/svg/round/format_list_bulleted.svg?raw'
+import numberedSvg from '@material-design-icons/svg/round/format_list_numbered.svg?raw'
+import quoteSvg from '@material-design-icons/svg/round/format_quote.svg?raw'
+import strikethroughSvg from '@material-design-icons/svg/round/format_strikethrough.svg?raw'
+import underlinedSvg from '@material-design-icons/svg/round/format_underlined.svg?raw'
+import horizontalRuleSvg from '@material-design-icons/svg/round/horizontal_rule.svg?raw'
+import imageSvg from '@material-design-icons/svg/round/image.svg?raw'
+import linkSvg from '@material-design-icons/svg/round/link.svg?raw'
+import looksTwoSvg from '@material-design-icons/svg/round/looks_two.svg?raw'
+import looks3Svg from '@material-design-icons/svg/round/looks_3.svg?raw'
+import looks4Svg from '@material-design-icons/svg/round/looks_4.svg?raw'
+import tableSvg from '@material-design-icons/svg/round/table_chart.svg?raw'
+import unfoldMoreSvg from '@material-design-icons/svg/round/unfold_more.svg?raw'
+
+// Real SVGs (official Material Icons Round set) rather than the ligature
+// webfont this replaced — a font's glyph can sit off-center within its own
+// advance width in ways no amount of box-centering CSS can correct. An SVG's
+// viewBox is an exact, uniformly-scaled coordinate system, so centering it
+// in a fixed box is deterministic instead of a per-glyph guessing game.
+const ICONS = {
+  format_bold: boldSvg,
+  format_italic: italicSvg,
+  format_underlined: underlinedSvg,
+  format_strikethrough: strikethroughSvg,
+  looks_two: looksTwoSvg,
+  looks_3: looks3Svg,
+  looks_4: looks4Svg,
+  format_list_bulleted: bulletedSvg,
+  format_list_numbered: numberedSvg,
+  checklist: checklistSvg,
+  format_quote: quoteSvg,
+  link: linkSvg,
+  image: imageSvg,
+  collections: collectionsSvg,
+  table_chart: tableSvg,
+  unfold_more: unfoldMoreSvg,
+  horizontal_rule: horizontalRuleSvg,
+}
+
+// 34px, not 36px (w-9): the toolbar is 48px wide (border-box) with a 1px
+// border + 6px padding per side, leaving exactly 48 - 2*1 - 2*6 = 34px of
+// content width. w-9 (36px) was 2px too wide for that — measured directly
+// (see PR discussion), the button overflowed its own container by 2px,
+// which the browser resolved asymmetrically rather than erroring, hence the
+// consistent rightward bias. mx-auto is kept as a second safety net now
+// that the sizes actually fit.
 const BUTTON_CLASS =
-  'flex h-9 w-9 items-center justify-center rounded-[4px] border transition-colors'
+  'mx-auto flex h-[34px] w-[34px] items-center justify-center rounded-[4px] border border-neutron transition-colors'
 
 function Icon({ name }) {
-  // Ligature-based — the glyph renders from this literal icon name, per
-  // Google's Material Icons Round font (see src/index.css for the @font-face
-  // and the .material-icons-round rendering rules it doesn't ship itself).
   return (
-    <span className="material-icons-round text-[20px] leading-none" aria-hidden="true">
-      {name}
-    </span>
+    <span
+      className="block h-5 w-5 [&>svg]:block [&>svg]:h-full [&>svg]:w-full [&>svg]:fill-current"
+      aria-hidden="true"
+      dangerouslySetInnerHTML={{ __html: ICONS[name] }}
+    />
   )
 }
 
@@ -19,7 +68,7 @@ function ToolbarButton({ active, onClick, title, icon }) {
       title={title}
       aria-label={title}
       onClick={onClick}
-      className={`${BUTTON_CLASS} ${active ? 'border-neutron bg-neutron text-supernova' : 'border-neutron/20 text-wormhole hover:border-neutron/40'}`}
+      className={`${BUTTON_CLASS} ${active ? 'bg-neutron text-supernova' : 'text-neutron hover:bg-neutron/10'}`}
     >
       <Icon name={icon} />
     </button>
@@ -34,8 +83,11 @@ export function EditorToolbar({ editor, onInsertImage, onInsertGallery, onInsert
 
   return (
     <div
-      className="sticky z-20 flex w-12 shrink-0 flex-col gap-1.5 self-start rounded-[8px] border border-neutron/10 bg-supernova p-1.5"
-      style={{ top: `calc(var(--admin-header-h) + 0.75rem)` }}
+      // AdminLayout's <main> is the actual scroll container (the header
+      // sits outside it, never scrolling) — so `top` here is relative to
+      // main's own scrollport, which already starts right below the header.
+      // No header-height measurement needed.
+      className="sticky top-4 z-20 flex w-12 shrink-0 flex-col items-center gap-1.5 self-start rounded-[8px] border border-neutron bg-supernova p-1.5"
     >
       <ToolbarButton title="Bold" icon="format_bold" active={editor.isActive('bold')} onClick={() => editor.chain().focus().toggleBold().run()} />
       <ToolbarButton title="Italic" icon="format_italic" active={editor.isActive('italic')} onClick={() => editor.chain().focus().toggleItalic().run()} />
@@ -52,7 +104,7 @@ export function EditorToolbar({ editor, onInsertImage, onInsertGallery, onInsert
         onClick={() => editor.chain().focus().toggleStrike().run()}
       />
 
-      <div className="h-px w-full bg-neutron/10" />
+      <div className="h-px w-full bg-neutron" />
 
       {/* Circled-number icons stand in for heading levels — tooltip spells out "Heading N". */}
       {[
@@ -69,7 +121,7 @@ export function EditorToolbar({ editor, onInsertImage, onInsertGallery, onInsert
         />
       ))}
 
-      <div className="h-px w-full bg-neutron/10" />
+      <div className="h-px w-full bg-neutron" />
 
       <ToolbarButton
         title="Bullet list"
@@ -96,7 +148,7 @@ export function EditorToolbar({ editor, onInsertImage, onInsertGallery, onInsert
         onClick={() => editor.chain().focus().toggleBlockquote().run()}
       />
 
-      <div className="h-px w-full bg-neutron/10" />
+      <div className="h-px w-full bg-neutron" />
 
       <ToolbarButton
         title="Link"
