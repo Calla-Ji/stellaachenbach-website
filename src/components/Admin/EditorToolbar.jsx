@@ -1,72 +1,106 @@
 const BUTTON_CLASS =
-  'font-display rounded-[4px] border px-2.5 py-1 text-[11px] uppercase tracking-[0.08em] transition-colors'
+  'flex h-9 w-9 items-center justify-center rounded-[4px] border transition-colors'
 
-function ToolbarButton({ active, onClick, children, title }) {
+function Icon({ name }) {
+  // Ligature-based — the glyph renders from this literal icon name, per
+  // Google's Material Icons Round font (see src/index.css for the @font-face
+  // and the .material-icons-round rendering rules it doesn't ship itself).
+  return (
+    <span className="material-icons-round text-[20px] leading-none" aria-hidden="true">
+      {name}
+    </span>
+  )
+}
+
+function ToolbarButton({ active, onClick, title, icon }) {
   return (
     <button
       type="button"
       title={title}
+      aria-label={title}
       onClick={onClick}
       className={`${BUTTON_CLASS} ${active ? 'border-neutron bg-neutron text-supernova' : 'border-neutron/20 text-wormhole hover:border-neutron/40'}`}
     >
-      {children}
+      <Icon name={icon} />
     </button>
   )
 }
 
-// Text-label buttons rather than an icon set — keeps this dependency-free
-// and matches the site's plain, HUD-label typography instead of importing
-// a whole icon library for a handful of glyphs.
-export function EditorToolbar({ editor, onInsertImage, onInsertTable, onInsertDetails }) {
+// A single-file vertical strip of icon buttons — sleeker than the old
+// text-label grid, and narrow enough to sit beside the content column
+// without crowding it.
+export function EditorToolbar({ editor, onInsertImage, onInsertGallery, onInsertTable, onInsertDetails }) {
   if (!editor) return null
 
   return (
-    <div className="mb-3 flex flex-wrap gap-1.5 rounded-[8px] border border-neutron/10 bg-neutron/[0.02] p-2">
-      <ToolbarButton title="Bold" active={editor.isActive('bold')} onClick={() => editor.chain().focus().toggleBold().run()}>
-        B
-      </ToolbarButton>
-      <ToolbarButton title="Italic" active={editor.isActive('italic')} onClick={() => editor.chain().focus().toggleItalic().run()}>
-        I
-      </ToolbarButton>
-      <ToolbarButton title="Underline" active={editor.isActive('underline')} onClick={() => editor.chain().focus().toggleUnderline().run()}>
-        U
-      </ToolbarButton>
-      <ToolbarButton title="Strikethrough" active={editor.isActive('strike')} onClick={() => editor.chain().focus().toggleStrike().run()}>
-        S
-      </ToolbarButton>
+    <div
+      className="sticky z-20 flex w-12 shrink-0 flex-col gap-1.5 self-start rounded-[8px] border border-neutron/10 bg-supernova p-1.5"
+      style={{ top: `calc(var(--admin-header-h) + 0.75rem)` }}
+    >
+      <ToolbarButton title="Bold" icon="format_bold" active={editor.isActive('bold')} onClick={() => editor.chain().focus().toggleBold().run()} />
+      <ToolbarButton title="Italic" icon="format_italic" active={editor.isActive('italic')} onClick={() => editor.chain().focus().toggleItalic().run()} />
+      <ToolbarButton
+        title="Underline"
+        icon="format_underlined"
+        active={editor.isActive('underline')}
+        onClick={() => editor.chain().focus().toggleUnderline().run()}
+      />
+      <ToolbarButton
+        title="Strikethrough"
+        icon="format_strikethrough"
+        active={editor.isActive('strike')}
+        onClick={() => editor.chain().focus().toggleStrike().run()}
+      />
 
-      <div className="mx-1 w-px self-stretch bg-neutron/10" />
+      <div className="h-px w-full bg-neutron/10" />
 
-      {[2, 3, 4].map((level) => (
+      {/* Circled-number icons stand in for heading levels — tooltip spells out "Heading N". */}
+      {[
+        [2, 'looks_two'],
+        [3, 'looks_3'],
+        [4, 'looks_4'],
+      ].map(([level, icon]) => (
         <ToolbarButton
           key={level}
           title={`Heading ${level}`}
+          icon={icon}
           active={editor.isActive('heading', { level })}
           onClick={() => editor.chain().focus().toggleHeading({ level }).run()}
-        >
-          H{level}
-        </ToolbarButton>
+        />
       ))}
 
-      <div className="mx-1 w-px self-stretch bg-neutron/10" />
+      <div className="h-px w-full bg-neutron/10" />
 
-      <ToolbarButton title="Bullet list" active={editor.isActive('bulletList')} onClick={() => editor.chain().focus().toggleBulletList().run()}>
-        List
-      </ToolbarButton>
-      <ToolbarButton title="Numbered list" active={editor.isActive('orderedList')} onClick={() => editor.chain().focus().toggleOrderedList().run()}>
-        1. List
-      </ToolbarButton>
-      <ToolbarButton title="Task list" active={editor.isActive('taskList')} onClick={() => editor.chain().focus().toggleTaskList().run()}>
-        Tasks
-      </ToolbarButton>
-      <ToolbarButton title="Quote" active={editor.isActive('blockquote')} onClick={() => editor.chain().focus().toggleBlockquote().run()}>
-        Quote
-      </ToolbarButton>
+      <ToolbarButton
+        title="Bullet list"
+        icon="format_list_bulleted"
+        active={editor.isActive('bulletList')}
+        onClick={() => editor.chain().focus().toggleBulletList().run()}
+      />
+      <ToolbarButton
+        title="Numbered list"
+        icon="format_list_numbered"
+        active={editor.isActive('orderedList')}
+        onClick={() => editor.chain().focus().toggleOrderedList().run()}
+      />
+      <ToolbarButton
+        title="Task list"
+        icon="checklist"
+        active={editor.isActive('taskList')}
+        onClick={() => editor.chain().focus().toggleTaskList().run()}
+      />
+      <ToolbarButton
+        title="Quote"
+        icon="format_quote"
+        active={editor.isActive('blockquote')}
+        onClick={() => editor.chain().focus().toggleBlockquote().run()}
+      />
 
-      <div className="mx-1 w-px self-stretch bg-neutron/10" />
+      <div className="h-px w-full bg-neutron/10" />
 
       <ToolbarButton
         title="Link"
+        icon="link"
         active={editor.isActive('link')}
         onClick={() => {
           const href = window.prompt('Link URL', editor.getAttributes('link').href ?? 'https://')
@@ -74,21 +108,12 @@ export function EditorToolbar({ editor, onInsertImage, onInsertTable, onInsertDe
           if (href === '') editor.chain().focus().unsetLink().run()
           else editor.chain().focus().setLink({ href, target: '_blank', rel: 'noopener noreferrer nofollow ugc' }).run()
         }}
-      >
-        Link
-      </ToolbarButton>
-      <ToolbarButton title="Image" onClick={onInsertImage}>
-        Image
-      </ToolbarButton>
-      <ToolbarButton title="Table" onClick={onInsertTable}>
-        Table
-      </ToolbarButton>
-      <ToolbarButton title="Collapsible section" onClick={onInsertDetails}>
-        Details
-      </ToolbarButton>
-      <ToolbarButton title="Horizontal rule" onClick={() => editor.chain().focus().setHorizontalRule().run()}>
-        ―
-      </ToolbarButton>
+      />
+      <ToolbarButton title="Image" icon="image" onClick={onInsertImage} />
+      <ToolbarButton title="Gallery (multiple images in one row)" icon="collections" onClick={onInsertGallery} />
+      <ToolbarButton title="Table" icon="table_chart" onClick={onInsertTable} />
+      <ToolbarButton title="Collapsible section" icon="unfold_more" onClick={onInsertDetails} />
+      <ToolbarButton title="Horizontal rule" icon="horizontal_rule" onClick={() => editor.chain().focus().setHorizontalRule().run()} />
     </div>
   )
 }

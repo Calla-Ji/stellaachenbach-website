@@ -2,6 +2,23 @@
 @import "@fontsource/geist-sans/400.css";
 @import "@fontsource/geist-sans/500.css";
 @import "@fontsource/geist-sans/600.css";
+@import "@fontsource/material-icons-round";
+
+/* fontsource only ships the @font-face above, not Google's own icon-rendering
+   class — this is their standard recipe for it (ligature text like "format_bold"
+   renders as the glyph; disabling ligatures anywhere upstream would break this). */
+.material-icons-round {
+  font-family: "Material Icons Round";
+  font-weight: normal;
+  font-style: normal;
+  display: inline-block;
+  line-height: 1;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  white-space: nowrap;
+  direction: ltr;
+}
 
 /* Real display/print font — the custom "AG_Stella" cut of Akzidenz-Grotesk BQ. */
 @font-face {
@@ -162,6 +179,29 @@ body {
 }
 
 .prose-blog figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid color-mix(in srgb, #fff 25%, transparent);
+  border-radius: 0.25rem;
+  box-shadow: 0 8px 20px -6px rgba(19, 23, 24, 0.18);
+}
+
+/* auto-fit/minmax rather than a fixed column count keyed to how many images
+   are in the row — reads as N-up on desktop (3 images ~= 3 columns at a
+   typical post width) and gracefully drops to fewer columns on narrow
+   screens, for any image count without per-post tuning. */
+.prose-blog .gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.75rem;
+  margin: 2.5em 0;
+}
+
+/* Natural width/height, same as a regular figure image — no forced crop, so
+   a comparison row only lines up evenly when the source images actually
+   share the same ratio (intentional, not auto-cropped for you). */
+.prose-blog .gallery img {
   display: block;
   width: 100%;
   height: auto;

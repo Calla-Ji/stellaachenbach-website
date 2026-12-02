@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { NavLink } from 'react-router-dom'
 import { supabase } from '../../lib/supabaseClient'
 
@@ -26,11 +26,24 @@ function ChevronIcon({ pointingRight }) {
 
 export function AdminLayout({ children }) {
   const [collapsed, setCollapsed] = useState(false)
+  const headerRef = useRef(null)
+  const [headerHeight, setHeaderHeight] = useState(0)
+
+  // Measured rather than hardcoded so anything docking below the header
+  // (e.g. the post editor's sticky toolbar) stays pixel-exact even if the
+  // header's own height ever changes (font load, responsive padding, etc.).
+  useEffect(() => {
+    const header = headerRef.current
+    if (!header) return
+    const observer = new ResizeObserver(([entry]) => setHeaderHeight(entry.contentRect.height))
+    observer.observe(header)
+    return () => observer.disconnect()
+  }, [])
 
   return (
-    <div className="flex min-h-screen flex-col bg-supernova">
+    <div className="flex min-h-screen flex-col bg-supernova" style={{ '--admin-header-h': `${headerHeight}px` }}>
       {/* Same sticky glass header as the public blog's Nav.jsx. */}
-      <header className="sticky top-0 z-30 border-b border-white/25 bg-white/24 backdrop-blur-[8px]">
+      <header ref={headerRef} className="sticky top-0 z-30 border-b border-white/25 bg-white/24 backdrop-blur-[8px]">
         <div className="flex w-full items-center justify-between gap-2 px-4 py-4 sm:gap-6 sm:px-10">
           <span className="font-display shrink-0 text-sm font-medium uppercase tracking-[0.15em] text-pink-dwarf sm:text-base sm:tracking-[0.2em]">
             // Admin

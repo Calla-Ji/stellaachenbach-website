@@ -113,6 +113,22 @@ const Figcaption = Node.create({
   },
 })
 
+// Multiple images side by side in one row, e.g. for a 3-way outfit/look
+// comparison — bare `image` children rather than `figure`s, since these are
+// meant to be read together as one row, not individually captioned.
+const Gallery = Node.create({
+  name: 'gallery',
+  group: 'block',
+  content: 'image+',
+  draggable: true,
+  parseHTML() {
+    return [{ tag: 'div[data-type="gallery"]' }]
+  },
+  renderHTML() {
+    return ['div', { 'data-type': 'gallery', class: 'gallery' }, 0]
+  },
+})
+
 // An image that's also a link (e.g. a game screenshot linking out to a
 // playable demo) — <a href>, same target/rel as a regular text link,
 // wrapping a single image.
@@ -327,6 +343,7 @@ export const blogEditorExtensions = [
   YoutubeEmbed,
   Figure,
   Figcaption,
+  Gallery,
   ImageLink,
   Embedly,
   Emoji,

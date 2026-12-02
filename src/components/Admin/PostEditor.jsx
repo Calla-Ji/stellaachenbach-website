@@ -11,6 +11,7 @@ import { triggerRebuild } from '../../lib/triggerRebuild'
 import { PageHeader } from '../PageHeader'
 import { ArweaveArchivePanel } from './ArweaveArchivePanel'
 import { EditorToolbar } from './EditorToolbar'
+import { TableBubbleMenu } from './TableBubbleMenu'
 import { PillarPicker } from './PillarPicker'
 
 const AUTOSAVE_DELAY_MS = 1500
@@ -82,6 +83,7 @@ export function PostEditor() {
   const { id } = useParams()
   const navigate = useNavigate()
   const fileInputRef = useRef(null)
+  const galleryInputRef = useRef(null)
   const heroFileInputRef = useRef(null)
 
   const [postData, setPostData] = useState(null)
@@ -383,6 +385,22 @@ export function PostEditor() {
     }
   }
 
+  async function handleInsertGallery(event) {
+    const files = Array.from(event.target.files ?? [])
+    event.target.value = ''
+    if (!files.length || !slug || !editor) return
+    try {
+      const urls = await Promise.all(files.map((file) => uploadPostImage(slug, file)))
+      editor
+        .chain()
+        .focus()
+        .insertContent({ type: 'gallery', content: urls.map((src) => ({ type: 'image', attrs: { src } })) })
+        .run()
+    } catch (err) {
+      window.alert(`Gallery upload failed: ${err.message}`)
+    }
+  }
+
   function insertTable() {
     editor?.chain().focus().insertTable({ rows: 3, cols: 3, withHeaderRow: true }).run()
   }
@@ -594,11 +612,24 @@ export function PostEditor() {
         onArchived={handleArchived}
       />
 
-      <EditorToolbar editor={editor} onInsertImage={() => fileInputRef.current?.click()} onInsertTable={insertTable} onInsertDetails={insertDetails} />
       <input ref={fileInputRef} type="file" accept="image/*" className="hidden" onChange={handleInsertImage} />
+      <input ref={galleryInputRef} type="file" accept="image/*" multiple className="hidden" onChange={handleInsertGallery} />
 
-      <div className="prose-blog rounded-[8px] border border-neutron/10 px-6 py-8 text-sm leading-relaxed text-wormhole">
-        <EditorContent editor={editor} />
+      {/* -ml-16/w-[calc(100%+4rem)] add the toolbar's own width (w-12) plus the
+          gap (gap-4) as extra space on the left, so the content box keeps its
+          original width instead of sharing it with the toolbar. */}
+      <div className="-ml-16 flex w-[calc(100%+4rem)] items-start gap-4">
+        <EditorToolbar
+          editor={editor}
+          onInsertImage={() => fileInputRef.current?.click()}
+          onInsertGallery={() => galleryInputRef.current?.click()}
+          onInsertTable={insertTable}
+          onInsertDetails={insertDetails}
+        />
+        <div className="prose-blog min-w-0 flex-1 rounded-[8px] border border-neutron/10 px-6 py-8 text-sm leading-relaxed text-wormhole">
+          <TableBubbleMenu editor={editor} />
+          <EditorContent editor={editor} />
+        </div>
       </div>
     </div>
   )
