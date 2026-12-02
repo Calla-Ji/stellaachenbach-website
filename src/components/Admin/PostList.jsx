@@ -41,6 +41,12 @@ export function PostList() {
         supabase
           .from('posts')
           .select('id, slug, title, status, hero_image_url, published_at, updated_at, deleted_at')
+          // Primary sort is the actual publish date, not last-edited time —
+          // editing an old post (or re-importing it) shouldn't make it jump
+          // to the top of the list. Drafts have no published_at yet, so they
+          // sort after everything published/scheduled, ordered among
+          // themselves by recency.
+          .order('published_at', { ascending: false, nullsFirst: false })
           .order('updated_at', { ascending: false }),
       )
       .then(({ data, error: fetchError }) => {
