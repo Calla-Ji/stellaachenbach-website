@@ -34,7 +34,7 @@ export function BlogPostCard({ slug }) {
         <img
           src={post.imageUrl}
           alt={title}
-          className="aspect-[2/1] w-[12.1rem] shrink-0 rounded object-cover sm:w-[15.4rem]"
+          className="aspect-[2/1] w-[12.1rem] shrink-0 rounded border border-neutron/10 object-cover sm:w-[15.4rem]"
         />
       )}
       <div className="flex min-w-0 flex-1 flex-col self-stretch">

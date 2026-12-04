@@ -165,7 +165,7 @@ body {
   display: block;
   width: 100%;
   height: auto;
-  border: 1px solid color-mix(in srgb, #fff 25%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-neutron) 10%, transparent);
   border-radius: 0.25rem;
   box-shadow: 0 8px 20px -6px rgba(19, 23, 24, 0.18);
 }
@@ -188,7 +188,7 @@ body {
   display: block;
   width: 100%;
   height: auto;
-  border: 1px solid color-mix(in srgb, #fff 25%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-neutron) 10%, transparent);
   border-radius: 0.25rem;
   box-shadow: 0 8px 20px -6px rgba(19, 23, 24, 0.18);
 }

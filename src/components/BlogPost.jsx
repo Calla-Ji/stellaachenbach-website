@@ -3,6 +3,7 @@ import { useParams } from 'react-router-dom'
 import { getBlogPost } from '../lib/blogApi'
 import { splitCategoryFromTitle } from '../lib/postTitle'
 import { useDocumentMeta } from '../lib/useDocumentMeta'
+import { BlogHero } from './BlogHero'
 import { LoadingScreen } from './LoadingScreen'
 import { PageHeader } from './PageHeader'
 import { WipeReveal } from './WipeReveal'
@@ -145,23 +146,33 @@ export function BlogPost() {
     return <LoadingScreen />
   }
 
+  // A post with a hero image gets the same full-bleed, large-image treatment
+  // as the blog index's pinned post (BlogHero) — the title/topic sit on the
+  // image instead of in a separate PageHeader above it. A post with no hero
+  // image keeps the plain PageHeader, since there's no image for it to sit on.
   return (
     <WipeReveal>
-      <section className="mx-auto max-w-3xl px-6 py-20">
-        <PageHeader topic={category ?? 'Blog'} title={title} description={post.subtitle} />
-        {post.imageUrl && (
-          <img
-            src={post.imageUrl}
-            alt={title}
-            className="mb-10 w-full rounded-[4px] border border-white/25 shadow-[0_8px_20px_-6px_rgba(19,23,24,0.18)]"
+      {post.imageUrl ? (
+        <section>
+          <BlogHero imageUrl={post.imageUrl} category={category} title={title} subtitle={post.subtitle} />
+          <div className="mx-auto max-w-3xl px-6 pb-20 pt-10">
+            <div
+              ref={contentRef}
+              className="prose-blog text-sm leading-relaxed text-wormhole"
+              dangerouslySetInnerHTML={{ __html: post.staticHtml }}
+            />
+          </div>
+        </section>
+      ) : (
+        <section className="mx-auto max-w-3xl px-6 py-20">
+          <PageHeader topic={category ?? 'Blog'} title={title} description={post.subtitle} />
+          <div
+            ref={contentRef}
+            className="prose-blog text-sm leading-relaxed text-wormhole"
+            dangerouslySetInnerHTML={{ __html: post.staticHtml }}
           />
-        )}
-        <div
-          ref={contentRef}
-          className="prose-blog text-sm leading-relaxed text-wormhole"
-          dangerouslySetInnerHTML={{ __html: post.staticHtml }}
-        />
-      </section>
+        </section>
+      )}
     </WipeReveal>
   )
 }

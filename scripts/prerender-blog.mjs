@@ -92,8 +92,32 @@ function buildHead({ url, title, description, image, isDefaultImage, publishedAt
 
 // Mirrors PageHeader + BlogPost's own hero/body treatment (same Tailwind
 // classes, already compiled into the build's CSS) so the static snapshot
-// looks like a real page from this brand, not a bare content dump.
+// looks like a real page from this brand, not a bare content dump. A post
+// with a hero image gets BlogPost.jsx's full-bleed BlogHero treatment
+// (title/topic overlaid on the image); one without falls back to the plain
+// PageHeader block.
 function buildBodySnapshot({ category, title, subtitle, image, staticHtml }) {
+  const body = `<div class="prose-blog text-sm leading-relaxed text-wormhole">${staticHtml || ''}</div>`
+
+  if (image) {
+    return `<!-- PRERENDER:START -->
+    <section>
+      <div class="relative block w-full overflow-hidden">
+        <img src="${escapeHtml(image)}" alt="${escapeHtml(title)}" class="block w-full" />
+        <div class="absolute inset-0" style="background: linear-gradient(90deg, rgba(19,23,24,0.92) 0%, rgba(19,23,24,0.65) 32%, rgba(19,23,24,0.05) 65%, rgba(19,23,24,0) 100%);"></div>
+        <div class="absolute inset-0 flex flex-col justify-center px-6 sm:px-14">
+          <div class="max-w-md">
+            <p class="font-display mb-2 text-xs uppercase tracking-[0.2em] sm:mb-3 sm:text-sm" style="color: var(--color-pink-dwarf);">// ${escapeHtml(category ?? 'Blog')}</p>
+            <h1 class="font-display mb-2 text-2xl uppercase tracking-tight text-white sm:mb-4 sm:text-3xl lg:text-4xl">${escapeHtml(title)}</h1>
+            ${subtitle ? `<p class="line-clamp-2 text-sm leading-relaxed text-white/80 sm:line-clamp-3">${escapeHtml(subtitle)}</p>` : ''}
+          </div>
+        </div>
+      </div>
+      <div class="mx-auto max-w-3xl px-6 pb-20 pt-10">${body}</div>
+    </section>
+    <!-- PRERENDER:END -->`
+  }
+
   return `<!-- PRERENDER:START -->
     <section class="mx-auto max-w-3xl px-6 py-20">
       <div class="mb-10">
@@ -101,8 +125,7 @@ function buildBodySnapshot({ category, title, subtitle, image, staticHtml }) {
         <h1 class="font-display mb-4 text-3xl uppercase tracking-tight text-neutron">${escapeHtml(title)}</h1>
         ${subtitle ? `<p class="max-w-2xl text-sm leading-relaxed text-wormhole">${escapeHtml(subtitle)}</p>` : ''}
       </div>
-      ${image ? `<img src="${escapeHtml(image)}" alt="" class="mb-10 w-full rounded-[4px] border border-white/25 shadow-[0_8px_20px_-6px_rgba(19,23,24,0.18)]" />` : ''}
-      <div class="prose-blog text-sm leading-relaxed text-wormhole">${staticHtml || ''}</div>
+      ${body}
     </section>
     <!-- PRERENDER:END -->`
 }
@@ -162,12 +185,12 @@ function buildBlogIndexHead(entries) {
 // an actual on-page path to each post from the index, the same way a real
 // visitor would find them, rather than relying on the sitemap alone.
 function buildBlogIndexBody(entries) {
-  const rows = entries
+  const cards = entries
     .map(
       ({ url, category, title, publishedAt, image, description }) => `
-      <a href="${url}" class="flex items-start gap-5 border-b border-neutron/10 py-6">
-        ${image ? `<img src="${escapeHtml(image)}" alt="${escapeHtml(title)}" class="aspect-[2/1] w-[12.1rem] shrink-0 rounded object-cover" />` : ''}
-        <div class="flex min-w-0 flex-1 flex-col">
+      <a href="${url}" class="flex h-full flex-col overflow-hidden rounded-[4px] border border-neutron/10 shadow-[0_8px_20px_-6px_rgba(19,23,24,0.18)]">
+        ${image ? `<img src="${escapeHtml(image)}" alt="${escapeHtml(title)}" class="block w-full" />` : ''}
+        <div class="flex flex-1 flex-col p-5">
           <p class="font-display mb-1.5 flex items-center gap-2 text-[11px] uppercase tracking-[0.15em] text-wormhole">
             ${category ? `<span class="text-pink-dwarf">// ${escapeHtml(category)}</span>` : ''}
             <span>${publishedAt ? formatDate(publishedAt) : ''}</span>
@@ -180,13 +203,13 @@ function buildBlogIndexBody(entries) {
     .join('\n')
 
   return `<!-- PRERENDER:START -->
-    <section class="mx-auto max-w-3xl px-6 py-20">
+    <section class="mx-auto max-w-6xl px-6 py-20 sm:px-14">
       <div class="mb-10">
         <p class="font-display mb-2 text-base uppercase tracking-[0.2em] text-pink-dwarf">// Blog</p>
         <h1 class="font-display mb-4 text-3xl uppercase tracking-tight text-neutron">Blog</h1>
         <p class="max-w-2xl text-sm leading-relaxed text-wormhole">${escapeHtml(BLOG_INDEX_DESCRIPTION)}</p>
       </div>
-      <div>${rows}</div>
+      <div class="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">${cards}</div>
     </section>
     <!-- PRERENDER:END -->`
 }

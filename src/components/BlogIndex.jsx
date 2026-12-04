@@ -5,6 +5,7 @@ import { formatDate } from '../lib/formatDate'
 import { getBlogPost, listBlogPosts } from '../lib/blogApi'
 import { splitCategoryFromTitle } from '../lib/postTitle'
 import { useDocumentMeta } from '../lib/useDocumentMeta'
+import { BlogHero } from './BlogHero'
 import { LoadingScreen } from './LoadingScreen'
 import { ReadNowButton } from './ReadNowButton'
 import { WipeReveal } from './WipeReveal'
@@ -71,27 +72,37 @@ export function BlogIndex() {
           <p className="mx-auto max-w-3xl px-6 py-16 text-sm text-wormhole">No articles match that topic.</p>
         )}
 
-        <div className="mx-auto max-w-3xl divide-y divide-neutron/10 px-6 py-4">
-          {rest.map((post) => {
-            const { category, title } = splitCategoryFromTitle(post.title)
-            const excerpt = excerptFromHtml(bodiesBySlug[post.slug], 3) || post.subtitle || ''
-            return (
-              <div key={post.id} className="flex items-start gap-5 py-6 first:pt-6">
-                {post.imageUrl && (
-                  <img src={post.imageUrl} alt={title} className="aspect-[2/1] w-[12.1rem] shrink-0 rounded object-cover sm:w-[15.4rem]" />
-                )}
-                <div className="flex min-w-0 flex-1 flex-col self-stretch">
-                  <p className="font-display mb-1.5 flex items-center gap-2 text-[11px] uppercase tracking-[0.15em] text-wormhole">
-                    {category && <span className="text-pink-dwarf">{`// ${category}`}</span>}
-                    <span>{formatDate(post.publishedAt)}</span>
-                  </p>
-                  <h2 className="font-display mb-2 text-base uppercase tracking-tight text-neutron">{title}</h2>
-                  {excerpt && <p className="line-clamp-3 text-sm leading-relaxed text-wormhole">{excerpt}</p>}
-                </div>
-                <ReadNowButton slug={post.slug} variant="dark" className="shrink-0 self-end" />
-              </div>
-            )
-          })}
+        {/* A bounded-card grid rather than a single-column list — each story
+            gets a hard edge (the card's own border) so a mixed run of
+            headlines reads as discrete, scannable units, the way a
+            newspaper/magazine front page chunks its index instead of
+            running everything down one column. */}
+        <div className="mx-auto max-w-6xl px-6 py-16 sm:px-14">
+          <div className="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+            {rest.map((post) => {
+              const { category, title } = splitCategoryFromTitle(post.title)
+              const excerpt = excerptFromHtml(bodiesBySlug[post.slug], 3) || post.subtitle || ''
+              return (
+                <article
+                  key={post.id}
+                  className="flex h-full flex-col overflow-hidden rounded-[4px] border border-neutron/10 shadow-[0_8px_20px_-6px_rgba(19,23,24,0.18)]"
+                >
+                  {post.imageUrl && <img src={post.imageUrl} alt={title} className="block w-full" />}
+                  <div className="flex flex-1 flex-col p-5">
+                    <p className="font-display mb-1.5 flex items-center gap-2 text-[11px] uppercase tracking-[0.15em] text-wormhole">
+                      {category && <span className="text-pink-dwarf">{`// ${category}`}</span>}
+                      <span>{formatDate(post.publishedAt)}</span>
+                    </p>
+                    <h2 className="font-display mb-2 text-base uppercase tracking-tight text-neutron">{title}</h2>
+                    {excerpt && <p className="mb-4 line-clamp-3 text-sm leading-relaxed text-wormhole">{excerpt}</p>}
+                    <div className="mt-auto pt-2">
+                      <ReadNowButton slug={post.slug} variant="dark" />
+                    </div>
+                  </div>
+                </article>
+              )
+            })}
+          </div>
         </div>
       </section>
     </WipeReveal>
@@ -102,33 +113,10 @@ export function BlogIndex() {
 // renders in place; the page's own WipeReveal already covers the reveal.
 function PinnedPost({ post, excerpt }) {
   const { category, title } = splitCategoryFromTitle(post.title)
-  const categoryText = category ? `// ${category}` : ''
 
   return (
-    <div className="relative block min-h-[420px] w-full overflow-hidden">
-      {/* Natural width/height, not a fixed-height object-cover box — the
-          box's own height used to be tied to viewport height (70vh) while
-          its width tracked the container, so the crop got more aggressive
-          the narrower the window got. Letting the image set its own height
-          here means it's always shown in full, proportionally, at any
-          width. */}
-      {post.imageUrl && <img src={post.imageUrl} alt={title} className="block w-full" />}
-      <div
-        className="absolute inset-0"
-        style={{ background: 'linear-gradient(90deg, rgba(19,23,24,0.92) 0%, rgba(19,23,24,0.65) 32%, rgba(19,23,24,0.05) 65%, rgba(19,23,24,0) 100%)' }}
-      />
-      <div className="absolute inset-0 flex flex-col justify-center px-10">
-        <div className="max-w-md">
-          {categoryText && (
-            <p className="font-display mb-3 text-sm uppercase tracking-[0.2em]" style={{ color: 'var(--color-pink-dwarf)' }}>
-              {categoryText}
-            </p>
-          )}
-          <h1 className="font-display mb-4 text-3xl uppercase tracking-tight text-white sm:text-4xl">{title}</h1>
-          {excerpt && <p className="mb-5 text-sm leading-relaxed text-white/80">{excerpt}</p>}
-          <ReadNowButton slug={post.slug} />
-        </div>
-      </div>
-    </div>
+    <BlogHero imageUrl={post.imageUrl} category={category} title={title} subtitle={excerpt}>
+      <ReadNowButton slug={post.slug} />
+    </BlogHero>
   )
 }
