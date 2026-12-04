@@ -277,8 +277,19 @@ const DetailsSummary = Node.create({
   parseHTML() {
     return [{ tag: 'p[data-type="detailsSummary"]' }]
   },
+  // ProseMirror requires the content hole (0) to be the only child of its
+  // immediate parent, so it can't sit directly next to the ▼ span the way
+  // the flat saved HTML does (`<p><span>▼</span>text</p>`) — wrapping it in
+  // its own span satisfies that while rendering visually identically (see
+  // the `:first-child` scoping on `.detailsSummary span` in index.css,
+  // which keeps the pink/rotating icon styling off this wrapper).
   renderHTML() {
-    return ['p', { 'data-type': 'detailsSummary', class: 'detailsSummary' }, ['span', { style: 'margin-right: 8px' }, '▼'], 0]
+    return [
+      'p',
+      { 'data-type': 'detailsSummary', class: 'detailsSummary' },
+      ['span', { style: 'margin-right: 8px' }, '▼'],
+      ['span', 0],
+    ]
   },
 })
 

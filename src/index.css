@@ -310,13 +310,13 @@ body {
   user-select: none;
 }
 
-.prose-blog .detailsSummary span {
+.prose-blog .detailsSummary > span:first-child {
   display: inline-block;
   color: var(--color-pink-dwarf);
   transition: transform 150ms ease-out;
 }
 
-.prose-blog .details:not(.is-open) .detailsSummary span {
+.prose-blog .details:not(.is-open) .detailsSummary > span:first-child {
   transform: rotate(-90deg);
 }
 
