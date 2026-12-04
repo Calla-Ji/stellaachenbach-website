@@ -1,11 +1,12 @@
 import { useState } from 'react'
 import { NavLink } from 'react-router-dom'
+import { buttonClasses } from '../../lib/buttonStyles'
 import { supabase } from '../../lib/supabaseClient'
 
 const TABS = [
   { to: '/admin', label: 'Post Overview', end: true },
   { to: '/admin/posts/new', label: 'New Post' },
-  { to: '/admin/subscribers', label: 'Subscribers', soon: true },
+  { to: '/admin/subscribers', label: 'Subscribers' },
   { to: '/admin/newsletter', label: 'Newsletter', soon: true },
 ]
 
@@ -41,11 +42,7 @@ export function AdminLayout({ children }) {
           <span className="font-display shrink-0 text-sm font-medium uppercase tracking-[0.15em] text-pink-dwarf sm:text-base sm:tracking-[0.2em]">
             // Admin
           </span>
-          <button
-            type="button"
-            onClick={() => supabase.auth.signOut()}
-            className="font-display shrink-0 rounded-[4px] border border-neutron bg-supernova px-2.5 py-1.5 text-xs uppercase tracking-[0.05em] text-neutron transition-colors hover:bg-neutron hover:text-supernova sm:px-4 sm:tracking-[0.1em]"
-          >
+          <button type="button" onClick={() => supabase.auth.signOut()} className={buttonClasses('dark', 'shrink-0')}>
             Sign out
           </button>
         </div>

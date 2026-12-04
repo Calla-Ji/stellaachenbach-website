@@ -1,6 +1,7 @@
 import { EditorContent, useEditor } from '@tiptap/react'
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
+import { buttonClasses } from '../../lib/buttonStyles'
 import { blogEditorExtensions } from '../../lib/tiptap/extensions'
 import { formatDate } from '../../lib/formatDate'
 import { uploadPostImage } from '../../lib/postImages'
@@ -38,8 +39,7 @@ const STATUS_STYLES = {
   published: 'text-neutron',
 }
 
-const ACTION_BUTTON_CLASSES =
-  'font-display rounded-[4px] border border-neutron/20 px-3 py-1.5 text-xs uppercase tracking-[0.1em] text-wormhole hover:border-neutron/40 disabled:opacity-50'
+const ACTION_BUTTON_CLASSES = buttonClasses('dark')
 
 function composeTitle(pillar, titleText) {
   return pillar ? `${pillar} | ${titleText}` : titleText
@@ -428,11 +428,7 @@ export function PostEditor() {
         <PageHeader topic="Admin" title="Edit post" />
         <div className="flex items-center gap-3 pt-1">
           <span className="text-xs text-wormhole">{SAVE_LABELS[saveState]}</span>
-          <button
-            type="button"
-            onClick={() => navigate('/admin')}
-            className="font-display rounded-[4px] border border-neutron/20 px-3 py-1.5 text-xs uppercase tracking-[0.1em] text-wormhole hover:border-neutron/40"
-          >
+          <button type="button" onClick={() => navigate('/admin')} className={ACTION_BUTTON_CLASSES}>
             Back to posts
           </button>
         </div>
@@ -474,7 +470,7 @@ export function PostEditor() {
                 type="datetime-local"
                 value={scheduleDraft}
                 onChange={(e) => setScheduleDraft(e.target.value)}
-                className="rounded-[4px] border border-neutron/20 px-2 py-1.5 text-xs text-neutron outline-none focus:border-neutron/40"
+                className="h-10 rounded-[4px] border border-neutron/20 px-3 text-xs text-neutron outline-none focus:border-neutron/40"
               />
               <button
                 type="button"
@@ -497,12 +493,7 @@ export function PostEditor() {
           <button type="button" onClick={handleRebuildNow} disabled={publishState === 'working'} className={ACTION_BUTTON_CLASSES}>
             Rebuild site
           </button>
-          <button
-            type="button"
-            onClick={handleMoveToTrash}
-            disabled={publishState === 'working'}
-            className="font-display rounded-[4px] border border-pink-dwarf/30 px-3 py-1.5 text-xs uppercase tracking-[0.1em] text-pink-dwarf hover:border-pink-dwarf/60 disabled:opacity-50"
-          >
+          <button type="button" onClick={handleMoveToTrash} disabled={publishState === 'working'} className={buttonClasses('danger')}>
             Move to trash
           </button>
         </div>

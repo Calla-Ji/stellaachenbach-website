@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { NavLink, useLocation, useSearchParams } from 'react-router-dom'
 import { listBlogPosts } from '../lib/blogApi'
+import { buttonClasses } from '../lib/buttonStyles'
 import { splitCategoryFromTitle } from '../lib/postTitle'
 import { SubscribeModal } from './SubscribeModal'
 
@@ -164,11 +165,7 @@ export function Nav() {
         {isBlogIndex && (
           <div className="flex min-w-0 items-center gap-2 sm:gap-3">
             <TopicDropdown topics={topics} value={topic} onChange={setTopic} />
-            <button
-              type="button"
-              onClick={() => setSubscribeOpen(true)}
-              className="font-display shrink-0 rounded-[4px] border border-neutron bg-supernova px-2.5 py-1.5 text-xs uppercase tracking-[0.05em] text-neutron transition-colors hover:bg-neutron hover:text-supernova sm:px-4 sm:tracking-[0.1em]"
-            >
+            <button type="button" onClick={() => setSubscribeOpen(true)} className={buttonClasses('dark', 'shrink-0')}>
               Subscribe
             </button>
           </div>

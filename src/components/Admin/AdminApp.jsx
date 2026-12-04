@@ -8,6 +8,7 @@ import { AdminLogin } from './AdminLogin'
 import { NewPostRedirect } from './NewPostRedirect'
 import { PostEditor } from './PostEditor'
 import { PostList } from './PostList'
+import { SubscriberList } from './SubscriberList'
 
 export default function AdminApp() {
   const [session, setSession] = useState(undefined) // undefined = not checked yet, null = signed out
@@ -49,6 +50,7 @@ export default function AdminApp() {
         <Route path="/admin" element={<PostList />} />
         <Route path="/admin/posts/new" element={<NewPostRedirect />} />
         <Route path="/admin/posts/:id" element={<PostEditor />} />
+        <Route path="/admin/subscribers" element={<SubscriberList />} />
       </Routes>
     </AdminLayout>
   )
