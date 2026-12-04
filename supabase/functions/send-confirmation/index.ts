@@ -24,54 +24,66 @@ const CORS_HEADERS = {
 const FROM_ADDRESS = 'Stella Achenbach <hello@mail.stellaachenbach.com>'
 
 // Matches the reference layout Stella supplied (Confirmation email.svg):
-// left-aligned throughout (not centered), bold reserved for the wordmark,
-// heading and button only — body copy is regular weight, which is the
-// actual brand convention (PageHeader etc. on the site itself never center
-// a text block either).
+// left-aligned throughout (not centered), bold reserved for the heading and
+// button only — body copy is regular weight, which is the actual brand
+// convention (PageHeader etc. on the site itself never center a text block
+// either).
+//
+// Three things the first version got wrong, confirmed against a real
+// screenshot of this landing in Gmail:
+// - The wordmark was plain bold text. The real logo (public/brand/
+//   wordmark.svg, a flat solid-neutron version of the site's wordmark — the
+//   animated arc/outline effect on the homepage itself is a live React/SVG
+//   component, not a static asset, so it can't be reused here) is rasterized
+//   at build time and hosted at /brand/wordmark-email.png — email clients
+//   have very patchy inline-SVG support, but <img> is universal.
+// - font-family was only set on the outer table, relying on inheritance.
+//   Gmail strips inherited styling more aggressively than direct styling on
+//   the leaf element, which is why body text rendered in a different
+//   fallback font than the heading — every span/a below repeats
+//   font-family directly instead of relying on the table's cascade.
+// - The button had no border-radius, unlike every button on the actual
+//   site (rounded-[4px]).
 //
 // Geist is genuinely on Google Fonts (confirmed by fetching its css2 URL
-// directly), imported here via @import in a <style> block — clients that
-// honor that (Apple Mail, most webmail) render real Geist; Gmail and others
-// that strip custom fonts entirely fall through to Helvetica/Arial, which
-// is close enough in character (both plain grotesque sans) not to look
-// like a mismatched typeface. Brand colors (--color-supernova/neutron/
-// pink-dwarf in index.css) are literal hex since CSS custom properties
-// aren't supported in most email clients either. Table-based layout +
-// inline styles throughout, since email HTML can't rely on a real
-// stylesheet.
+// directly) — a <link> in <head> gives clients that honor it (Apple Mail,
+// some webmail) a shot at loading the real font; Gmail and others that
+// strip custom fonts/links entirely fall through to Helvetica/Arial, close
+// enough in character not to look like a mismatched typeface. Brand colors
+// (--color-supernova/neutron/pink-dwarf in index.css) are literal hex since
+// CSS custom properties aren't supported in most email clients either.
 function confirmationEmailHtml(confirmUrl) {
   const bodyFont = `'Geist', Helvetica, Arial, sans-serif`
+  const fontStyle = `font-family:${bodyFont};`
   return `<!doctype html>
 <html>
   <head>
     <meta charset="utf-8" />
-    <style>
-      @import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap');
-    </style>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" />
   </head>
   <body style="margin:0;padding:0;background-color:#FEE6EA;">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#FEE6EA;">
       <tr>
         <td align="center" style="padding:56px 24px;">
-          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;font-family:${bodyFont};">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;">
             <tr>
               <td style="padding-bottom:40px;">
-                <span style="font-size:28px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#131718;">Stella &middot; Achenbach</span>
+                <img src="https://stellaachenbach.com/brand/wordmark-email.png" width="300" height="21" alt="Stella Achenbach" style="display:block;border:0;" />
               </td>
             </tr>
             <tr>
               <td style="padding-bottom:10px;">
-                <span style="font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#FF99D8;">// The Claim</span>
+                <span style="${fontStyle}font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#FF99D8;">// The Claim</span>
               </td>
             </tr>
             <tr>
               <td style="padding-bottom:20px;">
-                <span style="font-size:26px;font-weight:700;letter-spacing:0.3px;text-transform:uppercase;color:#131718;">Confirm your subscription</span>
+                <span style="${fontStyle}font-size:26px;font-weight:700;letter-spacing:0.3px;text-transform:uppercase;color:#131718;">Confirm your subscription</span>
               </td>
             </tr>
             <tr>
               <td style="padding-bottom:16px;">
-                <span style="font-size:15px;font-weight:400;line-height:1.7;color:#131718;">You're almost in, and I'm genuinely happy you stopped by.<br />
+                <span style="${fontStyle}font-size:15px;font-weight:400;line-height:1.7;color:#131718;">You're almost in, and I'm genuinely happy you stopped by.<br />
 This blog is where I think out loud about design, creation, game culture,<br />
 the future of creative ownership and technology.<br />
 I'd love for you to join my journey and watch it unfold over time.</span>
@@ -79,17 +91,17 @@ I'd love for you to join my journey and watch it unfold over time.</span>
             </tr>
             <tr>
               <td style="padding-bottom:32px;">
-                <span style="font-size:15px;font-weight:400;line-height:1.7;color:#131718;">Confirm your email below, and you'll be part of everything that follows.</span>
+                <span style="${fontStyle}font-size:15px;font-weight:400;line-height:1.7;color:#131718;">Confirm your email below, and you'll be part of everything that follows.</span>
               </td>
             </tr>
             <tr>
               <td align="left" style="padding-bottom:40px;">
-                <a href="${confirmUrl}" style="display:inline-block;background-color:#131718;color:#FEE6EA;text-decoration:none;font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;padding:16px 28px;">Confirm your subscription</a>
+                <a href="${confirmUrl}" style="${fontStyle}display:inline-block;background-color:#131718;color:#FEE6EA;text-decoration:none;font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;padding:16px 28px;border-radius:4px;">Confirm your subscription</a>
               </td>
             </tr>
             <tr>
               <td align="right">
-                <a href="https://stellaachenbach.com/blog" style="font-size:12px;font-weight:500;letter-spacing:0.5px;text-transform:uppercase;color:#131718;text-decoration:none;">stellaachenbach.com/blog</a>
+                <a href="https://stellaachenbach.com/blog" style="${fontStyle}font-size:12px;font-weight:500;letter-spacing:0.5px;text-transform:uppercase;color:#131718;text-decoration:none;">stellaachenbach.com/blog</a>
               </td>
             </tr>
           </table>
