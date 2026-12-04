@@ -31,12 +31,13 @@ const FROM_ADDRESS = 'Stella Achenbach <hello@mail.stellaachenbach.com>'
 //
 // Three things the first version got wrong, confirmed against a real
 // screenshot of this landing in Gmail:
-// - The wordmark was plain bold text. The real logo (public/brand/
-//   wordmark.svg, a flat solid-neutron version of the site's wordmark — the
+// - The wordmark was plain bold text. The real logo (a flat solid-neutron
+//   wordmark Stella supplied directly, rasterized from her SVG — the
 //   animated arc/outline effect on the homepage itself is a live React/SVG
-//   component, not a static asset, so it can't be reused here) is rasterized
-//   at build time and hosted at /brand/wordmark-email.png — email clients
-//   have very patchy inline-SVG support, but <img> is universal.
+//   component, not a static asset, so it can't be reused here) is checked
+//   into public/brand/wordmark-email.png and served from the live site —
+//   email clients have very patchy inline-SVG support, but <img> is
+//   universal.
 // - font-family was only set on the outer table, relying on inheritance.
 //   Gmail strips inherited styling more aggressively than direct styling on
 //   the leaf element, which is why body text rendered in a different
@@ -68,12 +69,12 @@ function confirmationEmailHtml(confirmUrl) {
           <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;">
             <tr>
               <td style="padding-bottom:40px;">
-                <img src="https://stellaachenbach.com/brand/wordmark-email.png" width="300" height="21" alt="Stella Achenbach" style="display:block;border:0;" />
+                <img src="https://stellaachenbach.com/brand/wordmark-email.png" width="600" height="42" alt="Stella Achenbach" style="display:block;border:0;" />
               </td>
             </tr>
             <tr>
               <td style="padding-bottom:10px;">
-                <span style="${fontStyle}font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#FF99D8;">// The Claim</span>
+                <span style="${fontStyle}font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#FF99D8;">// Subscription</span>
               </td>
             </tr>
             <tr>
