@@ -410,3 +410,26 @@ body {
   opacity: 0.6;
   pointer-events: none;
 }
+
+/* Admin checkboxes (SubscriberList's row/select-all checkboxes) — a plain
+   `accent-color` only lets the browser pick its own (usually white) check
+   mark color, which can't be set to neutron on its own, so this replaces
+   the native checked appearance outright with a pink-dwarf fill and an
+   explicit neutron check mark drawn as a background SVG. */
+.checkbox-pink {
+  appearance: none;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 3px;
+  border: 1px solid color-mix(in srgb, var(--color-neutron) 30%, transparent);
+  background-color: var(--color-supernova);
+  background-repeat: no-repeat;
+  background-position: center;
+  cursor: pointer;
+}
+
+.checkbox-pink:checked {
+  background-color: var(--color-pink-dwarf);
+  border-color: var(--color-pink-dwarf);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M3 8.5l3 3L13 5' stroke='%23131718' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}

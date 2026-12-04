@@ -55,7 +55,7 @@ function TopicDropdown({ topics, value, onChange }) {
         ref={buttonRef}
         type="button"
         onClick={toggleOpen}
-        className="flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-[4px] border border-neutron/20 bg-supernova/60 px-2.5 py-1.5 text-xs uppercase tracking-[0.1em] text-neutron focus:border-neutron/40 focus:outline-none sm:px-3"
+        className="flex h-10 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-[4px] border border-neutron/20 bg-supernova/60 px-2.5 text-xs uppercase tracking-[0.1em] text-neutron focus:border-neutron/40 focus:outline-none sm:px-3"
       >
         {value || 'All Topics'}
         <svg

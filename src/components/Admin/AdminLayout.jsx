@@ -49,9 +49,14 @@ export function AdminLayout({ children }) {
       </header>
 
       <div className="flex flex-1 overflow-hidden">
+        {/* Same horizontal padding as the header (px-4 sm:px-10) so the
+            chevron and nav labels line up under "// Admin" instead of
+            sitting further left than it. Width bumped from w-56 to w-64 to
+            keep the same amount of room for labels like "Post Overview"
+            now that more of that width goes to padding. */}
         <aside
           className={`flex shrink-0 flex-col overflow-y-auto border-r border-neutron py-6 transition-[width] duration-200 ${
-            collapsed ? 'w-12 items-center px-2' : 'w-56 px-6'
+            collapsed ? 'w-12 items-center px-2' : 'w-64 px-4 sm:px-10'
           }`}
         >
           <button

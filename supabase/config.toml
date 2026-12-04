@@ -3,3 +3,18 @@
 # here — the function authenticates the admin JWT / service_role key itself.
 [functions.trigger-build]
 verify_jwt = false
+
+# Same CORS-preflight reasoning as trigger-build — called directly from the
+# public subscribe form with no user session.
+[functions.send-confirmation]
+verify_jwt = false
+
+# Clicked straight from an email link (confirm-subscriber) or visited
+# directly (unsubscribe) — a plain top-level navigation carries no
+# Authorization/apikey header at all, so gateway verification would reject
+# every real click before the function's own token lookup ever ran.
+[functions.confirm-subscriber]
+verify_jwt = false
+
+[functions.unsubscribe]
+verify_jwt = false

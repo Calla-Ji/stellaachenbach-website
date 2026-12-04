@@ -424,29 +424,39 @@ export function PostEditor() {
 
   return (
     <div>
-      <div className="mb-6 flex items-start justify-between gap-4">
+      <div className="mb-8">
         <PageHeader topic="Admin" title="Edit post" />
-        <div className="flex items-center gap-3 pt-1">
-          <span className="text-xs text-wormhole">{SAVE_LABELS[saveState]}</span>
-          <button type="button" onClick={() => navigate('/admin')} className={ACTION_BUTTON_CLASSES}>
-            Back to posts
-          </button>
+        {/* Status/saved/published-date line, right under the title instead
+            of its own bordered card — each present segment joined by a
+            plain "|" rather than wrapping every piece in its own card. */}
+        {/* ml-1: the box edges are already pixel-flush with the title above,
+            but the huge size/tracking contrast between "Edit post" and this
+            tiny heavily-letter-spaced line reads as slightly misaligned to
+            the eye, even though it measures identical — this is a purely
+            cosmetic nudge to compensate for that illusion, not a real offset fix. */}
+        <div className="-mt-8 mb-6 ml-[2px] flex flex-wrap items-center gap-2">
+          {[
+            { text: status, className: `font-display text-[11px] uppercase tracking-[0.15em] ${STATUS_STYLES[status] ?? 'text-wormhole'}` },
+            SAVE_LABELS[saveState] && { text: SAVE_LABELS[saveState], className: 'text-xs text-wormhole' },
+            publishedAt && {
+              text: `${status === 'scheduled' ? 'Scheduled for' : 'Published'} ${formatDate(new Date(publishedAt).getTime())}`,
+              className: 'text-xs text-wormhole',
+            },
+            publishMessage && { text: publishMessage, className: `text-xs ${publishState === 'error' ? 'text-pink-dwarf' : 'text-wormhole'}` },
+          ]
+            .filter(Boolean)
+            .map((segment, i) => (
+              <span key={i} className="flex items-center gap-2">
+                {i > 0 && <span className="text-wormhole/40">|</span>}
+                <span className={segment.className}>{segment.text}</span>
+              </span>
+            ))}
         </div>
-      </div>
 
-      <div className="mb-8 flex flex-wrap items-center justify-between gap-4 rounded-[8px] border border-neutron/10 p-4">
-        <div className="flex items-center gap-3">
-          <span className={`font-display text-[11px] uppercase tracking-[0.15em] ${STATUS_STYLES[status] ?? 'text-wormhole'}`}>{status}</span>
-          {publishedAt && (
-            <span className="text-xs text-wormhole">
-              {status === 'scheduled' ? 'Scheduled for' : 'Published'} {formatDate(new Date(publishedAt).getTime())}
-            </span>
-          )}
-          {publishMessage && (
-            <span className={`text-xs ${publishState === 'error' ? 'text-pink-dwarf' : 'text-wormhole'}`}>{publishMessage}</span>
-          )}
-        </div>
-        <div className="flex flex-wrap items-center gap-2">
+        {/* Plain toolbar, not a bordered card — the card was squeezing this
+            flex-wrap row of buttons into a narrow box, which is what made
+            it wrap onto multiple lines so readily. */}
+        <div className="flex flex-wrap items-center justify-end gap-2">
           {status !== 'published' && (
             <button type="button" onClick={handlePublishNow} disabled={publishState === 'working'} className={ACTION_BUTTON_CLASSES}>
               Publish now

@@ -10,6 +10,7 @@ import { Imprint } from './components/Imprint'
 import { LoadingScreen } from './components/LoadingScreen'
 import { Nav } from './components/Nav'
 import { Splash } from './components/Splash'
+import { SubscribeStatus } from './components/SubscribeStatus'
 import { GlassOverlay } from './components/worlds/GlassOverlay'
 import { InterstellarParadise } from './components/worlds/InterstellarParadise'
 import { ReinaDeLaCasa } from './components/worlds/ReinaDeLaCasa'
@@ -81,6 +82,8 @@ function App() {
           <Route path="/contact" element={<Contact />} />
           <Route path="/blog" element={<BlogIndex />} />
           <Route path="/blog/:slug" element={<BlogPost />} />
+          <Route path="/subscribe/confirmed" element={<SubscribeStatus kind="confirmed" />} />
+          <Route path="/subscribe/unsubscribed" element={<SubscribeStatus kind="unsubscribed" />} />
           <Route path="/worlds/traveling-patronage" element={<TravelingPatronageIndex />} />
           <Route path="/worlds/interstellar-paradise" element={<InterstellarParadise />} />
           <Route path="/worlds/sea-breeze" element={<SeaBreeze />} />

@@ -1,13 +1,14 @@
 import { useEffect, useRef, useState } from 'react'
 import { buttonClasses } from '../../lib/buttonStyles'
 import { parseCsv } from '../../lib/csv'
+import { isValidEmail } from '../../lib/email'
 import { formatDate } from '../../lib/formatDate'
 import { mapParagraphSubscriberRow } from '../../lib/paragraphSubscribers'
 import { supabase } from '../../lib/supabaseClient'
+import { resolveWalletInput } from '../../lib/wallet'
 import { PageHeader } from '../PageHeader'
 
 const FILTERS = ['all', 'pending', 'active', 'unsubscribed', 'bounced', 'complained']
-const WALLET_RE = /^0x[a-fA-F0-9]{40}$/
 
 const STATUS_STYLES = {
   pending: 'text-wormhole',
@@ -28,6 +29,11 @@ const FORM_INPUT_CLASSES = 'h-10 min-w-0 flex-1 rounded-[4px] border border-neut
 // there's no double opt-in flow built yet (that's the Resend/newsletter
 // work, still "Soon"), and these are already-consenting people from an
 // existing list, not new public signups going through a confirmation email.
+//
+// Email isn't required on its own here (same as the public subscribe
+// form) — only one of email/wallet has to be given, so an Ethermail-only
+// person with no classic inbox can still be added. Enforced at the DB
+// level too (a check constraint), not just in this form.
 export function SubscriberList() {
   const [subscribers, setSubscribers] = useState(null)
   const [error, setError] = useState(null)
@@ -60,22 +66,33 @@ export function SubscriberList() {
   async function handleAdd(event) {
     event.preventDefault()
     const email = emailDraft.trim().toLowerCase()
-    const wallet = walletDraft.trim()
-    if (!email) return
-    if (wallet && !WALLET_RE.test(wallet)) {
+    if (!email && !walletDraft.trim()) {
       setAddState('error')
-      setAddMessage('That wallet address doesn’t look right — expecting 0x followed by 40 hex characters.')
+      setAddMessage('Enter an email or a wallet address.')
+      return
+    }
+    if (email && !isValidEmail(email)) {
+      setAddState('error')
+      setAddMessage('That doesn’t look like a real email address.')
       return
     }
     setAddState('working')
     setAddMessage('')
+    let walletAddress
+    try {
+      walletAddress = await resolveWalletInput(walletDraft)
+    } catch (err) {
+      setAddState('error')
+      setAddMessage(err.message)
+      return
+    }
     const nowIso = new Date().toISOString()
     const { data, error: insertError } = await supabase
       .from('subscribers')
       .insert({
-        email,
+        email: email || null,
         name: nameDraft.trim() || null,
-        wallet_address: wallet || null,
+        wallet_address: walletAddress,
         status: 'active',
         source: 'manual',
         consent_at: nowIso,
@@ -121,7 +138,11 @@ export function SubscriberList() {
   }
 
   async function setStatus(subscriber, status) {
-    const extra = status === 'unsubscribed' ? { unsubscribed_at: new Date().toISOString() } : { unsubscribed_at: null }
+    const extra = { unsubscribed_at: status === 'unsubscribed' ? new Date().toISOString() : null }
+    // Flipping pending -> active manually (wallet-only signups, or an
+    // override) — confirmed_at would otherwise stay null forever even
+    // though the row is now active.
+    if (status === 'active' && !subscriber.confirmed_at) extra.confirmed_at = new Date().toISOString()
     const { error: updateError } = await supabase.from('subscribers').update({ status, ...extra }).eq('id', subscriber.id)
     if (updateError) {
       setError(updateError.message)
@@ -131,7 +152,7 @@ export function SubscriberList() {
   }
 
   async function handleDeleteForever(subscriber) {
-    if (!window.confirm(`Permanently remove ${subscriber.email}? This can't be undone.`)) return
+    if (!window.confirm(`Permanently remove ${subscriber.email ?? subscriber.wallet_address}? This can't be undone.`)) return
     const { error: deleteError } = await supabase.from('subscribers').delete().eq('id', subscriber.id)
     if (deleteError) {
       setError(deleteError.message)
@@ -204,19 +225,12 @@ export function SubscriberList() {
       />
 
       <form onSubmit={handleAdd} className="mb-4 flex flex-wrap items-start gap-3">
-        <input
-          type="email"
-          required
-          value={emailDraft}
-          onChange={(e) => setEmailDraft(e.target.value)}
-          placeholder="name@example.com"
-          className={FORM_INPUT_CLASSES}
-        />
+        <input type="email" value={emailDraft} onChange={(e) => setEmailDraft(e.target.value)} placeholder="name@example.com" className={FORM_INPUT_CLASSES} />
         <input value={nameDraft} onChange={(e) => setNameDraft(e.target.value)} placeholder="Name (optional)" className={FORM_INPUT_CLASSES} />
         <input
           value={walletDraft}
           onChange={(e) => setWalletDraft(e.target.value)}
-          placeholder="0x wallet (optional)"
+          placeholder="0x wallet or name.eth"
           className={`${FORM_INPUT_CLASSES} font-mono`}
         />
         <button type="submit" disabled={addState === 'working'} className={buttonClasses('dark')}>
@@ -276,58 +290,73 @@ export function SubscriberList() {
                   checked={allVisibleSelected}
                   onChange={(e) => toggleSelectAllVisible(e.target.checked)}
                   aria-label="Select all visible subscribers"
-                  className="h-4 w-4 accent-neutron"
+                  className="checkbox-pink"
                 />
                 <span className="text-xs text-wormhole">Select all</span>
               </div>
             )}
 
-            {visibleSubscribers.map((subscriber) => (
-              <div key={subscriber.id} className="flex items-center gap-4 px-5 py-3">
-                <input
-                  type="checkbox"
-                  checked={selectedIds.has(subscriber.id)}
-                  onChange={() => toggleSelected(subscriber.id)}
-                  aria-label={`Select ${subscriber.email}`}
-                  className="h-4 w-4 shrink-0 accent-neutron"
-                />
-                <div className="min-w-0 flex-1">
-                  <p className="truncate text-sm text-neutron">{subscriber.name ? `${subscriber.name} — ${subscriber.email}` : subscriber.email}</p>
-                  <p className="mt-0.5 truncate text-xs text-wormhole">
-                    Added {formatDate(new Date(subscriber.created_at).getTime())}
-                    {subscriber.source ? ` — ${subscriber.source}` : ''}
-                    {subscriber.wallet_address ? ` — ${subscriber.wallet_address}` : ''}
-                  </p>
-                </div>
-                {duplicateWalletIds.has(subscriber.id) && (
-                  <span
-                    className="font-display shrink-0 rounded-[3px] border border-dashed border-pink-dwarf/60 px-1.5 text-[9px] uppercase tracking-[0.1em] text-pink-dwarf"
-                    title="This wallet address is also used by another subscriber — verify before deleting either one."
-                  >
-                    Duplicate wallet
+            {visibleSubscribers.map((subscriber) => {
+              // Wallet-only subscribers (no email) use the wallet as their
+              // primary identifier instead — shown once, not duplicated in
+              // both the name line and the details line below it.
+              const primary = subscriber.email ?? subscriber.wallet_address ?? 'Unknown'
+              const walletInDetails = subscriber.wallet_address && subscriber.email
+              return (
+                <div key={subscriber.id} className="flex items-center gap-4 px-5 py-3">
+                  <input
+                    type="checkbox"
+                    checked={selectedIds.has(subscriber.id)}
+                    onChange={() => toggleSelected(subscriber.id)}
+                    aria-label={`Select ${primary}`}
+                    className="checkbox-pink shrink-0"
+                  />
+                  <div className="min-w-0 flex-1">
+                    <p className="truncate text-sm text-neutron">{subscriber.name ? `${subscriber.name} — ${primary}` : primary}</p>
+                    <p className="mt-0.5 truncate text-xs text-wormhole">
+                      Added {formatDate(new Date(subscriber.created_at).getTime())}
+                      {subscriber.source ? ` — ${subscriber.source}` : ''}
+                      {walletInDetails ? ` — ${subscriber.wallet_address}` : ''}
+                    </p>
+                  </div>
+                  {duplicateWalletIds.has(subscriber.id) && (
+                    <span
+                      className="font-display shrink-0 rounded-[3px] border border-dashed border-pink-dwarf/60 px-1.5 text-[9px] uppercase tracking-[0.1em] text-pink-dwarf"
+                      title="This wallet address is also used by another subscriber — verify before deleting either one."
+                    >
+                      Duplicate wallet
+                    </span>
+                  )}
+                  <span className={`font-display shrink-0 text-[11px] uppercase tracking-[0.15em] ${STATUS_STYLES[subscriber.status] ?? 'text-wormhole'}`}>
+                    {subscriber.status}
                   </span>
-                )}
-                <span className={`font-display shrink-0 text-[11px] uppercase tracking-[0.15em] ${STATUS_STYLES[subscriber.status] ?? 'text-wormhole'}`}>
-                  {subscriber.status}
-                </span>
-                {subscriber.status === 'unsubscribed' ? (
-                  <button type="button" onClick={() => setStatus(subscriber, 'active')} className={ACTION_BUTTON_CLASSES}>
-                    Reactivate
+                  {subscriber.status === 'unsubscribed' ? (
+                    <button type="button" onClick={() => setStatus(subscriber, 'active')} className={ACTION_BUTTON_CLASSES}>
+                      Reactivate
+                    </button>
+                  ) : subscriber.status === 'pending' ? (
+                    // Wallet-only signups have no confirm email to click —
+                    // this is their only path to active. Email signups
+                    // normally confirm themselves via that link, but this
+                    // still works as a manual override if needed.
+                    <button type="button" onClick={() => setStatus(subscriber, 'active')} className={ACTION_BUTTON_CLASSES}>
+                      Activate
+                    </button>
+                  ) : (
+                    <button type="button" onClick={() => setStatus(subscriber, 'unsubscribed')} className={ACTION_BUTTON_CLASSES}>
+                      Unsubscribe
+                    </button>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => handleDeleteForever(subscriber)}
+                    className="font-display shrink-0 text-[11px] uppercase tracking-[0.15em] text-pink-dwarf hover:text-neutron"
+                  >
+                    Delete
                   </button>
-                ) : (
-                  <button type="button" onClick={() => setStatus(subscriber, 'unsubscribed')} className={ACTION_BUTTON_CLASSES}>
-                    Unsubscribe
-                  </button>
-                )}
-                <button
-                  type="button"
-                  onClick={() => handleDeleteForever(subscriber)}
-                  className="font-display shrink-0 text-[11px] uppercase tracking-[0.15em] text-pink-dwarf hover:text-neutron"
-                >
-                  Delete
-                </button>
-              </div>
-            ))}
+                </div>
+              )
+            })}
           </div>
         </>
       )}

@@ -1,4 +1,5 @@
-const WALLET_RE = /^0x[a-fA-F0-9]{40}$/
+import { WALLET_RE } from './wallet'
+
 const KNOWN_STATUSES = new Set(['pending', 'active', 'unsubscribed', 'bounced', 'complained'])
 
 function toIso(value) {
@@ -12,19 +13,23 @@ function toIso(value) {
 // utm) onto our `subscribers` table shape. `paid`/`utm`/`receivesNewsletter`
 // are dropped — empty or always-false across every row in the real export,
 // and `receivesNewsletter` duplicates the `status` column we already have.
-// Returns null for a row with no usable email, so the caller can filter it out.
+// Returns null for a row with neither a usable email nor wallet, so the
+// caller can filter it out — email alone used to be required, which
+// silently dropped 19 of 251 real rows that were wallet-only (Ethermail-style)
+// signups with no email at all.
 export function mapParagraphSubscriberRow(row) {
-  const email = row.email?.trim().toLowerCase()
-  if (!email) return null
+  const email = row.email?.trim().toLowerCase() || null
+  const walletRaw = row.walletAddress?.trim()
+  const wallet = walletRaw && WALLET_RE.test(walletRaw) ? walletRaw : null
+  if (!email && !wallet) return null
 
   const status = KNOWN_STATUSES.has(row.status?.toLowerCase()) ? row.status.toLowerCase() : 'active'
   const subscribedAt = toIso(row.subscribedAt) ?? new Date().toISOString()
-  const wallet = row.walletAddress?.trim()
 
   return {
     email,
     name: row.name?.trim() || null,
-    wallet_address: wallet && WALLET_RE.test(wallet) ? wallet : null,
+    wallet_address: wallet,
     status,
     source: `paragraph-${(row.source || 'import').trim().toLowerCase()}`,
     consent_at: subscribedAt,
