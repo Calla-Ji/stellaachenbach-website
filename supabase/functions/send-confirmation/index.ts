@@ -23,51 +23,73 @@ const CORS_HEADERS = {
 
 const FROM_ADDRESS = 'Stella Achenbach <hello@mail.stellaachenbach.com>'
 
-// Email clients strip @font-face/web fonts entirely, so this approximates
-// the site's font-display stack (index.css: "AG Stella", "Arial Black",
-// "Helvetica Neue", ...) with its own first real fallback rather than an
-// unrelated font — same bold/blocky/uppercase feel, not the site's exact
-// custom cut. Brand colors (--color-supernova/neutron/pink-dwarf/wormhole in
-// index.css) are used as literal hex since CSS custom properties aren't
-// supported in most email clients either. Table-based layout + inline
-// styles throughout, since email HTML can't rely on a real stylesheet.
+// Matches the reference layout Stella supplied (Confirmation email.svg):
+// left-aligned throughout (not centered), bold reserved for the wordmark,
+// heading and button only — body copy is regular weight, which is the
+// actual brand convention (PageHeader etc. on the site itself never center
+// a text block either).
+//
+// Geist is genuinely on Google Fonts (confirmed by fetching its css2 URL
+// directly), imported here via @import in a <style> block — clients that
+// honor that (Apple Mail, most webmail) render real Geist; Gmail and others
+// that strip custom fonts entirely fall through to Helvetica/Arial, which
+// is close enough in character (both plain grotesque sans) not to look
+// like a mismatched typeface. Brand colors (--color-supernova/neutron/
+// pink-dwarf in index.css) are literal hex since CSS custom properties
+// aren't supported in most email clients either. Table-based layout +
+// inline styles throughout, since email HTML can't rely on a real
+// stylesheet.
 function confirmationEmailHtml(confirmUrl) {
-  const displayFont = `'Arial Black', 'Helvetica Neue', Arial, sans-serif`
+  const bodyFont = `'Geist', Helvetica, Arial, sans-serif`
   return `<!doctype html>
 <html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap');
+    </style>
+  </head>
   <body style="margin:0;padding:0;background-color:#FEE6EA;">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#FEE6EA;">
       <tr>
-        <td align="center" style="padding:48px 24px;">
-          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:480px;font-family:Helvetica,Arial,sans-serif;">
+        <td align="center" style="padding:56px 24px;">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;font-family:${bodyFont};">
             <tr>
-              <td style="padding-bottom:28px;text-align:center;">
-                <span style="font-family:${displayFont};font-size:15px;font-weight:900;letter-spacing:3px;text-transform:uppercase;color:#131718;">Stella Achenbach</span>
+              <td style="padding-bottom:40px;">
+                <span style="font-size:28px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#131718;">Stella &middot; Achenbach</span>
               </td>
             </tr>
             <tr>
-              <td style="padding-bottom:8px;text-align:center;">
-                <span style="font-family:${displayFont};font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase;color:#FF99D8;">// Subscribe</span>
+              <td style="padding-bottom:10px;">
+                <span style="font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#FF99D8;">// The Claim</span>
               </td>
             </tr>
             <tr>
-              <td style="padding-bottom:20px;text-align:center;">
-                <span style="font-family:${displayFont};font-size:24px;font-weight:900;letter-spacing:0.5px;text-transform:uppercase;color:#131718;">Confirm your subscription</span>
+              <td style="padding-bottom:20px;">
+                <span style="font-size:26px;font-weight:700;letter-spacing:0.3px;text-transform:uppercase;color:#131718;">Confirm your subscription</span>
               </td>
             </tr>
             <tr>
-              <td style="padding-bottom:28px;text-align:center;">
-                <span style="font-size:14px;line-height:1.6;color:#4E5455;">One click and you're set — new posts from the blog land straight in your inbox.</span>
+              <td style="padding-bottom:16px;">
+                <span style="font-size:15px;font-weight:400;line-height:1.7;color:#131718;">You're almost in, and I'm genuinely happy you stopped by.<br />
+This blog is where I think out loud about design, creation, game culture,<br />
+the future of creative ownership and technology.<br />
+I'd love for you to join my journey and watch it unfold over time.</span>
               </td>
             </tr>
             <tr>
-              <td align="center" style="padding-bottom:32px;">
-                <a href="${confirmUrl}" style="display:inline-block;background-color:#131718;color:#FEE6EA;text-decoration:none;font-family:${displayFont};font-weight:900;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:14px 32px;border-radius:4px;">Confirm subscription</a>
+              <td style="padding-bottom:32px;">
+                <span style="font-size:15px;font-weight:400;line-height:1.7;color:#131718;">Confirm your email below, and you'll be part of everything that follows.</span>
               </td>
             </tr>
             <tr>
-              <td style="text-align:center;">
-                <span style="font-size:12px;line-height:1.5;color:#4E5455;">If you didn't request this, you can ignore this email — nothing happens unless you click above.</span>
+              <td align="left" style="padding-bottom:40px;">
+                <a href="${confirmUrl}" style="display:inline-block;background-color:#131718;color:#FEE6EA;text-decoration:none;font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;padding:16px 28px;">Confirm your subscription</a>
+              </td>
+            </tr>
+            <tr>
+              <td align="right">
+                <a href="https://stellaachenbach.com/blog" style="font-size:12px;font-weight:500;letter-spacing:0.5px;text-transform:uppercase;color:#131718;text-decoration:none;">stellaachenbach.com/blog</a>
               </td>
             </tr>
           </table>
@@ -79,7 +101,14 @@ function confirmationEmailHtml(confirmUrl) {
 }
 
 function confirmationEmailText(confirmUrl) {
-  return `Confirm your subscription to Stella Achenbach's blog:\n\n${confirmUrl}\n\nIf you didn't request this, you can ignore this email.`
+  return `You're almost in, and I'm genuinely happy you stopped by.
+This blog is where I think out loud about design, creation, game culture,
+the future of creative ownership and technology.
+I'd love for you to join my journey and watch it unfold over time.
+
+Confirm your email below, and you'll be part of everything that follows.
+
+${confirmUrl}`
 }
 
 function jsonResponse(body, status = 200) {
