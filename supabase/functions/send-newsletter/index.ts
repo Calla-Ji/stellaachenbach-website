@@ -97,8 +97,9 @@ function newsletterEmailHtml(heroImageUrl, subject, bodyHtml, unsubscribeUrl) {
       .nl-content p { font-family: 'Geist', Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.7; color: #131718; margin: 0 0 16px; }
       .nl-content a { color: #131718; text-decoration: underline; }
       .nl-content blockquote { margin: 0 0 16px; padding-left: 16px; border-left: 3px solid #FF99D8; font-style: italic; color: #4E5455; }
-      .nl-content ul, .nl-content ol { font-family: 'Geist', Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.7; color: #131718; margin: 0 0 16px; padding-left: 20px; }
-      .nl-content li::marker { color: #FF99D8; }
+      .nl-content ul, .nl-content ol { font-family: 'Geist', Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.7; margin: 0 0 16px; padding-left: 20px; }
+      .nl-content .task-list { list-style: none; padding-left: 0; }
+      .nl-content .task-list-item { list-style: none; }
       .nl-content img { max-width: 100%; display: block; border-radius: 4px; margin: 0 0 16px; border: 1px solid rgba(19,23,24,0.1); }
       .nl-content hr { border: none; border-top: 1px solid rgba(19,23,24,0.15); margin: 24px 0; }
     </style>
@@ -127,6 +128,11 @@ function newsletterEmailHtml(heroImageUrl, subject, bodyHtml, unsubscribeUrl) {
             <tr>
               <td bgcolor="#FEE6EA" class="force-bg" style="padding:0 24px 20px;background-color:#FEE6EA;">
                 <span class="force-text" style="${fontStyle}font-size:24px;font-weight:700;letter-spacing:0.3px;text-transform:uppercase;color:#131718;">${escapeHtml(subject)}</span>
+              </td>
+            </tr>
+            <tr>
+              <td bgcolor="#FEE6EA" class="force-bg" style="padding:0 24px 24px;background-color:#FEE6EA;">
+                <div style="border-top:1px solid rgba(19,23,24,0.15);font-size:0;line-height:0;">&nbsp;</div>
               </td>
             </tr>
             <tr>

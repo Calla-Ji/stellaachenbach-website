@@ -1,5 +1,6 @@
 import { mergeAttributes, Node } from '@tiptap/core'
 import { Image } from '@tiptap/extension-image'
+import { ListItem, TaskItem as BaseTaskItem, TaskList as BaseTaskList } from '@tiptap/extension-list'
 import Placeholder from '@tiptap/extension-placeholder'
 import StarterKit from '@tiptap/starter-kit'
 
@@ -89,14 +90,20 @@ const YoutubeLink = Node.create({
   // bars above/below any real 16:9 video — mqdefault (and maxresdefault,
   // when it exists) are the only sizes that are genuinely 16:9 with no
   // bars, but mqdefault is guaranteed to exist for every public video,
-  // unlike maxresdefault. The outer div + padding-top:56.25% + absolutely
-  // positioned, object-fit:cover img is the standard "bulletproof" email
-  // aspect-ratio box (modern `aspect-ratio` CSS isn't reliably supported in
-  // older email clients; this percentage-padding technique is) — a second,
-  // belt-and-suspenders layer against letterboxing even if a specific video
-  // somehow isn't true 16:9. Dropped the "▶" prefix on the link text — on
-  // Stella's own test send it rendered as a large colorful emoji glyph
-  // rather than a plain triangle, not the plain icon intended.
+  // unlike maxresdefault, so no fallback logic is even needed: mqdefault
+  // alone is already correctly 16:9.
+  //
+  // The first fix wrapped this in a padding-top:56.25% box with the <img>
+  // absolutely positioned inside it, to crop as a second safety net. That
+  // backfired badly in Gmail: Gmail's sanitizer strips `position` from
+  // inline styles outright, so the image fell back to a normal block
+  // element below the now-unfilled padded box instead of filling it,
+  // producing exactly the large blank gap Stella saw. Since mqdefault
+  // doesn't actually need cropping, the fix is just not adding fragile
+  // CSS on top of an already-correct image.
+  //
+  // Dropped the "▶" prefix on the link text too — on a real test send it
+  // rendered as a large colorful emoji glyph rather than a plain triangle.
   renderHTML({ node }) {
     const id = node.attrs.videoId
     const url = `https://www.youtube.com/watch?v=${id}`
@@ -106,18 +113,7 @@ const YoutubeLink = Node.create({
       [
         'a',
         { href: url, style: 'display:block;text-decoration:none;margin:0 0 8px;' },
-        [
-          'div',
-          { style: 'position:relative;width:100%;padding-top:56.25%;border-radius:4px;overflow:hidden;background-color:#131718;' },
-          [
-            'img',
-            {
-              src: `https://img.youtube.com/vi/${id}/mqdefault.jpg`,
-              alt: 'Video thumbnail',
-              style: 'position:absolute;top:0;left:0;display:block;width:100%;height:100%;object-fit:cover;',
-            },
-          ],
-        ],
+        ['img', { src: `https://img.youtube.com/vi/${id}/mqdefault.jpg`, alt: 'Video thumbnail', style: 'display:block;width:100%;height:auto;' }],
       ],
       [
         'a',
@@ -147,24 +143,64 @@ const YoutubeLink = Node.create({
   },
 })
 
+// `li::marker { color }` (the first attempt at pink bullets/numbers) relies
+// on the CSS ::marker pseudo-element, which isn't reliably supported across
+// email clients — on a real test send in Gmail neither the bullet nor the
+// number showed up at all, not just in the wrong color. `color` set
+// directly on the <li> itself is far older, plainer CSS that reliably
+// colors the native marker in effectively every renderer — the tradeoff is
+// that marker color and text color can't differ that way (a <li>'s color
+// is one value), so the actual text is wrapped in its own span forcing it
+// back to the body's dark color, leaving only the marker glyph pink.
+const PinkMarkerListItem = ListItem.extend({
+  renderHTML({ HTMLAttributes }) {
+    return ['li', mergeAttributes(HTMLAttributes, { style: 'color:#FF99D8;' }), ['span', { style: 'color:#131718;' }, 0]]
+  },
+})
+
+// Same checklist block as the blog post editor (src/lib/tiptap/
+// extensions.js) — a real <input type="checkbox"> (disabled, so it can't
+// be toggled from inside a sent email, just shows its checked/unchecked
+// state) rather than a text glyph, since any Unicode box/check character
+// risks the same "renders as an unexpected emoji on some platform" problem
+// already hit with the YouTube link's "▶". Checkbox color matches the rest
+// of the site's checkbox styling (accent-color, see .checkbox-pink/
+// .prose-blog .task-list-item input in index.css) — some very old clients
+// may strip the input entirely, which just leaves the text with no marker,
+// a plain fallback rather than a broken one.
+const NewsletterTaskItem = BaseTaskItem.extend({
+  renderHTML({ node, HTMLAttributes }) {
+    return [
+      'li',
+      mergeAttributes(HTMLAttributes, { 'data-checked': node.attrs.checked }),
+      ['label', {}, ['input', { type: 'checkbox', disabled: 'disabled', checked: node.attrs.checked ? 'checked' : null, style: 'accent-color:#FF99D8;margin-right:8px;' }]],
+      ['span', { style: 'color:#131718;' }, 0],
+    ]
+  },
+})
+
 // Deliberately restricted compared to the blog post editor's extension set
 // (src/lib/tiptap/extensions.js) — only block types that actually render
 // reliably across email clients: paragraphs, one heading level, bold/
-// italic, links, blockquotes, images, lists, dividers, plus the two custom
-// nodes above (button, YouTube-as-thumbnail). No tables, galleries, or
-// collapsible sections — none of those survive real email HTML, confirmed
-// repeatedly while building the confirmation email. A single fixed heading
-// level (rather than the blog's 2/3/4) and no font/color controls at all,
-// matching "my aesthetics, hardcoded" — this is a content editor within a
-// brand-locked template, not a design tool.
+// italic, links, blockquotes, images, lists (including checklists),
+// dividers, plus the two custom nodes above (button, YouTube-as-thumbnail).
+// No tables, galleries, or collapsible sections — none of those survive
+// real email HTML, confirmed repeatedly while building the confirmation
+// email. A single fixed heading level (rather than the blog's 2/3/4) and no
+// font/color controls at all, matching "my aesthetics, hardcoded" — this is
+// a content editor within a brand-locked template, not a design tool.
 export const newsletterEditorExtensions = [
   StarterKit.configure({
     codeBlock: false,
     code: false,
     strike: false,
     underline: false,
+    listItem: false,
     heading: { levels: [2] },
   }),
+  PinkMarkerListItem,
+  BaseTaskList.configure({ HTMLAttributes: { class: 'task-list' } }),
+  NewsletterTaskItem.configure({ nested: true, HTMLAttributes: { class: 'task-list-item' } }),
   Image,
   CtaButton,
   YoutubeLink,

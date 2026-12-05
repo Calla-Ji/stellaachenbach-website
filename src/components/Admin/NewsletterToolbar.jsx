@@ -1,3 +1,4 @@
+import checklistSvg from '@material-design-icons/svg/round/checklist.svg?raw'
 import boldSvg from '@material-design-icons/svg/round/format_bold.svg?raw'
 import italicSvg from '@material-design-icons/svg/round/format_italic.svg?raw'
 import bulletedSvg from '@material-design-icons/svg/round/format_list_bulleted.svg?raw'
@@ -12,6 +13,7 @@ import youtubeSvg from '@material-design-icons/svg/round/smart_display.svg?raw'
 import { extractYoutubeId } from '../../lib/tiptap/newsletterExtensions'
 
 const ICONS = {
+  checklist: checklistSvg,
   format_bold: boldSvg,
   format_italic: italicSvg,
   format_list_bulleted: bulletedSvg,
@@ -53,8 +55,8 @@ function ToolbarButton({ active, onClick, title, icon }) {
 }
 
 // Only buttons for exactly what newsletterEditorExtensions supports — no
-// underline/strikethrough/task-list/table/gallery/details buttons like the
-// blog post toolbar has, since none of those extensions are loaded here.
+// underline/strikethrough/table/gallery/details buttons like the blog post
+// toolbar has, since none of those extensions are loaded here.
 export function NewsletterToolbar({ editor, onInsertImage }) {
   if (!editor) return null
 
@@ -104,6 +106,12 @@ export function NewsletterToolbar({ editor, onInsertImage }) {
         icon="format_list_numbered"
         active={editor.isActive('orderedList')}
         onClick={() => editor.chain().focus().toggleOrderedList().run()}
+      />
+      <ToolbarButton
+        title="Task list"
+        icon="checklist"
+        active={editor.isActive('taskList')}
+        onClick={() => editor.chain().focus().toggleTaskList().run()}
       />
       <ToolbarButton
         title="Quote"

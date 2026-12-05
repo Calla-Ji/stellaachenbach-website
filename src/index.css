@@ -483,6 +483,22 @@ body {
   color: var(--color-pink-dwarf);
 }
 
+/* Checklist items (NewsletterTaskItem) render their own checkbox directly,
+   so the native li bullet would just be a redundant second marker. */
+.prose-newsletter .task-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.prose-newsletter .task-list-item {
+  list-style: none;
+}
+
+.prose-newsletter .task-list-item input[type='checkbox'] {
+  accent-color: var(--color-pink-dwarf);
+  margin-right: 0.5rem;
+}
+
 .prose-newsletter img {
   max-width: 100%;
   display: block;

@@ -14,6 +14,7 @@ export function NewsletterPreview({ subject, heroImageUrl, bodyHtml }) {
       )}
       <p className="font-display mb-2 text-xs uppercase tracking-[0.2em] text-pink-dwarf">// Newsletter</p>
       <h1 className="font-display mb-6 text-2xl uppercase tracking-tight text-neutron">{subject || 'Untitled newsletter'}</h1>
+      <div className="mb-6 border-t border-neutron/15" />
       <div className="prose-newsletter" dangerouslySetInnerHTML={{ __html: bodyHtml || '' }} />
     </div>
   )
