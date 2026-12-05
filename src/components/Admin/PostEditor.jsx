@@ -355,7 +355,7 @@ export function PostEditor() {
     const content = {
       type: 'doc',
       content: [
-        ...(subtitle ? [{ type: 'paragraph', content: [{ type: 'text', text: subtitle }] }] : []),
+        ...(subtitle ? [{ type: 'paragraph', content: [{ type: 'text', text: subtitle, marks: [{ type: 'bold' }] }] }] : []),
         ...(bodyExcerpt ? [{ type: 'paragraph', content: [{ type: 'text', text: bodyExcerpt }] }] : []),
         { type: 'ctaButton', attrs: { label: 'Read Now', href: postUrl } },
       ],
