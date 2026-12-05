@@ -21,3 +21,8 @@ verify_jwt = false
 
 [functions.unsubscribe]
 verify_jwt = false
+
+# Same CORS-preflight reasoning as trigger-build — the real admin check
+# happens inside the function itself.
+[functions.send-newsletter]
+verify_jwt = false

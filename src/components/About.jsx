@@ -9,6 +9,7 @@ import { PageHeader } from './PageHeader'
 const EXTERNAL_LINKS = [
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/stella-achenbach/' },
   { label: 'YouTube', href: 'https://www.youtube.com/@stellaachenbach' },
+  { label: 'Bluesky', href: 'https://bsky.app/profile/stellaachenbach.bsky.social' },
   { label: 'Instagram', href: 'https://www.instagram.com/stellaachenbach/' },
   { label: 'TikTok', href: 'https://www.tiktok.com/@stellaachenbach' },
 ]

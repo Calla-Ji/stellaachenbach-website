@@ -7,7 +7,7 @@ const TABS = [
   { to: '/admin', label: 'Post Overview', end: true },
   { to: '/admin/posts/new', label: 'New Post' },
   { to: '/admin/subscribers', label: 'Subscribers' },
-  { to: '/admin/newsletter', label: 'Newsletter', soon: true },
+  { to: '/admin/newsletter', label: 'Newsletter' },
 ]
 
 // Same chevron language as Nav.jsx's TopicDropdown arrow — plain stroke,

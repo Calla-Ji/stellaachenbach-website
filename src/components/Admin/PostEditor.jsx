@@ -10,6 +10,7 @@ import { splitCategoryFromTitle } from '../../lib/postTitle'
 import { slugify } from '../../lib/slugify'
 import { supabase } from '../../lib/supabaseClient'
 import { triggerRebuild } from '../../lib/triggerRebuild'
+import { SITE_URL } from '../../lib/useDocumentMeta'
 import { PageHeader } from '../PageHeader'
 import { ArweaveArchivePanel } from './ArweaveArchivePanel'
 import { EditorToolbar } from './EditorToolbar'
@@ -337,6 +338,39 @@ export function PostEditor() {
     }
   }
 
+  // Pre-fills a newsletter draft from this post (hero image, title,
+  // subtitle, a link back) and hands off to the newsletter editor to add
+  // anything else around it — not an auto-send, since she wants to compose
+  // freely rather than always just re-advertising the post verbatim.
+  async function handleDraftNewsletter() {
+    const postUrl = `${SITE_URL}/blog/${slug}`
+    const content = {
+      type: 'doc',
+      content: [
+        { type: 'heading', attrs: { level: 2 }, content: [{ type: 'text', text: composeTitle(pillar, titleText) }] },
+        ...(subtitle ? [{ type: 'paragraph', content: [{ type: 'text', text: subtitle }] }] : []),
+        { type: 'ctaButton', attrs: { label: 'Read Now', href: postUrl } },
+      ],
+    }
+    const { data, error } = await supabase
+      .from('newsletter_sends')
+      .insert({
+        subject: composeTitle(pillar, titleText),
+        post_id: id,
+        hero_image_url: heroImageUrl || null,
+        body_json: content,
+        body_html: '',
+        status: 'draft',
+      })
+      .select('id')
+      .single()
+    if (error) {
+      window.alert(`Couldn't create newsletter draft: ${error.message}`)
+      return
+    }
+    navigate(`/admin/newsletter/${data.id}`)
+  }
+
   function handleTitleTextChange(value) {
     setTitleText(value)
     if (!slugTouched) setSlug(slugify(composeTitle(pillar, value)))
@@ -504,6 +538,11 @@ export function PostEditor() {
           {(status === 'scheduled' || status === 'published') && (
             <button type="button" onClick={handleUnpublish} disabled={publishState === 'working'} className={ACTION_BUTTON_CLASSES}>
               {status === 'scheduled' ? 'Back to draft' : 'Unpublish'}
+            </button>
+          )}
+          {status === 'published' && (
+            <button type="button" onClick={handleDraftNewsletter} className={ACTION_BUTTON_CLASSES}>
+              Draft as newsletter
             </button>
           )}
           <button type="button" onClick={handleRebuildNow} disabled={publishState === 'working'} className={ACTION_BUTTON_CLASSES}>

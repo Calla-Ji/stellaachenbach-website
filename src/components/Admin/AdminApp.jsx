@@ -6,6 +6,8 @@ import { LoadingScreen } from '../LoadingScreen'
 import { AdminLayout } from './AdminLayout'
 import { AdminLogin } from './AdminLogin'
 import { NewPostRedirect } from './NewPostRedirect'
+import { NewsletterEditor } from './NewsletterEditor'
+import { NewsletterList } from './NewsletterList'
 import { PostEditor } from './PostEditor'
 import { PostList } from './PostList'
 import { SubscriberList } from './SubscriberList'
@@ -51,6 +53,8 @@ export default function AdminApp() {
         <Route path="/admin/posts/new" element={<NewPostRedirect />} />
         <Route path="/admin/posts/:id" element={<PostEditor />} />
         <Route path="/admin/subscribers" element={<SubscriberList />} />
+        <Route path="/admin/newsletter" element={<NewsletterList />} />
+        <Route path="/admin/newsletter/:id" element={<NewsletterEditor />} />
       </Routes>
     </AdminLayout>
   )
