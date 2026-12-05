@@ -11,27 +11,29 @@ const INPUT_CLASSES = 'h-10 w-full rounded-[4px] border border-neutron/20 px-3 t
 // WardrobeScene's inventory panel, rather than a bare form on the blurred
 // backdrop with no edge of its own.
 //
-// Writes straight to the `subscribers` table (same one the admin panel
-// manages) as a `pending`, unconfirmed row — RLS only lets a public request
-// create a row in that exact state, since there's no confirmation-email
-// flow yet to legitimize "active" from here. Name and wallet match what the
-// admin side already collects (the Paragraph CSV import, manual add).
+// Goes through the `subscribe` Edge Function rather than inserting into
+// `subscribers` directly — that function can look up an existing row by
+// email (the public anon key has no read access to the table at all) and
+// decide what to do, which a direct client-side insert can't: resubmitting
+// an email already sitting there as `pending` (the first confirmation email
+// never arrived, say) used to just fail with "you're already on the list,"
+// a dead end with no way to get a fresh link. Now it resets to pending and
+// sends a new one instead. An already-`active` email is a true no-op — see
+// the function for the full state table.
 //
 // Email isn't required on its own — only one of email/wallet has to be
 // given (enforced at the DB level too, not just here), so an Ethermail-only
 // person can subscribe with just a wallet and no classic inbox at all. A
 // wallet-only signup has no confirmation loop to go through (nothing to
 // click), so it just sits `pending` until manually activated from the
-// admin panel; an email signup gets a real confirm link via the
-// send-confirmation Edge Function, best-effort (a failed send isn't fatal
-// to the subscribe action itself — they're already correctly in the table).
+// admin panel.
 export function SubscribeModal({ onClose }) {
   const [email, setEmail] = useState('')
   const [name, setName] = useState('')
   const [wallet, setWallet] = useState('')
   const [state, setState] = useState('idle') // idle | working | done | error
   const [message, setMessage] = useState('')
-  const [confirmedByEmail, setConfirmedByEmail] = useState(false)
+  const [result, setResult] = useState('wallet-only') // wallet-only | confirm-email | already-active
 
   useEffect(() => {
     const handleKey = (event) => {
@@ -68,31 +70,21 @@ export function SubscribeModal({ onClose }) {
       return
     }
 
-    const { data, error } = await supabase
-      .from('subscribers')
-      .insert({
-        email: trimmedEmail || null,
-        name: name.trim() || null,
-        wallet_address: walletAddress,
-        status: 'pending',
-        source: 'site-form',
-        consent_at: new Date().toISOString(),
-      })
-      .select('id')
-      .single()
+    const { data, error } = await supabase.functions.invoke('subscribe', {
+      body: { email: trimmedEmail || null, name: name.trim() || null, walletAddress },
+    })
     if (error) {
+      // supabase-js puts the raw Response on error.context for a non-2xx
+      // function reply — this.data is null in that case, not the JSON body.
+      const serverMessage = await error.context
+        ?.json()
+        .then((body) => body?.error)
+        .catch(() => null)
       setState('error')
-      setMessage(error.code === '23505' ? "You're already on the list." : 'Something went wrong — try again in a moment.')
+      setMessage(serverMessage || 'Something went wrong — try again in a moment.')
       return
     }
-    if (trimmedEmail) {
-      try {
-        await supabase.functions.invoke('send-confirmation', { body: { subscriberId: data.id } })
-      } catch {
-        // Best-effort — see the comment above the component.
-      }
-    }
-    setConfirmedByEmail(Boolean(trimmedEmail))
+    setResult(data.alreadyActive ? 'already-active' : data.confirmedByEmail ? 'confirm-email' : 'wallet-only')
     setState('done')
   }
 
@@ -112,9 +104,13 @@ export function SubscribeModal({ onClose }) {
       >
         {state === 'done' ? (
           <div className="text-center">
-            <p className="font-display mb-2 text-xl uppercase tracking-tight text-neutron">You're in</p>
+            <p className="font-display mb-2 text-xl uppercase tracking-tight text-neutron">
+              {result === 'already-active' ? "You're already subscribed" : "You're in"}
+            </p>
             <p className="text-sm text-wormhole">
-              {confirmedByEmail ? 'Check your inbox for a confirmation link.' : "Thanks — I'll take it from here."}
+              {result === 'confirm-email' && 'Check your inbox for a confirmation link.'}
+              {result === 'wallet-only' && "Thanks — I'll take it from here."}
+              {result === 'already-active' && 'No action needed — new posts are already landing in your inbox.'}
             </p>
           </div>
         ) : (

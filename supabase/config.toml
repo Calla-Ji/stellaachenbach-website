@@ -9,6 +9,9 @@ verify_jwt = false
 [functions.send-confirmation]
 verify_jwt = false
 
+[functions.subscribe]
+verify_jwt = false
+
 # Clicked straight from an email link (confirm-subscriber) or visited
 # directly (unsubscribe) — a plain top-level navigation carries no
 # Authorization/apikey header at all, so gateway verification would reject
