@@ -59,12 +59,19 @@ const SOCIAL_LINKS = [
 // - The hero image leads, full-bleed at the very top — "I'm a designer,
 //   visuals are what we do" — with the wordmark moved down into the
 //   footer instead of leading.
-// - The hero renders at a fixed 360px height via the same
-//   background-image + table-cell technique as the YouTube thumbnail
-//   (bulletproof in email, no CSS a client can strip), cover-cropped
-//   regardless of the uploaded image's own aspect ratio, and spans the
-//   full 640px card edge to edge — a real "hero," not a bordered photo
-//   the width of the body text column.
+// - The hero sits in its own full-width <tr>, outside (above) the
+//   max-width:640px content table entirely, so it genuinely spans the
+//   whole rendered width rather than just the 640px card — a prior
+//   attempt kept it inside that table, which only ever bled to the edge
+//   of the card, not the real email canvas. It's a plain width:100%
+//   height:auto <img>, not a cropped fixed-height box: hero uploads are
+//   authored at a fixed 2160x1080 (2:1), so letting the image's own
+//   aspect ratio drive the height already reproduces that ratio exactly
+//   at any width, with no cropping needed.
+// - Subject is uppercased in JS (escapeHtml(subject).toUpperCase()), not
+//   left to the text-transform:uppercase CSS alone — belt-and-suspenders
+//   against any client that ignores that rule, same class of risk as
+//   position/::marker/accent-color elsewhere in this file.
 // - li::marker colors the bullet/number itself pink-dwarf, not just the
 //   list text (plain `color` on an <li> only reaches its own text, not the
 //   marker glyph, in most renderers).
@@ -121,22 +128,18 @@ function newsletterEmailHtml(heroImageUrl, subject, bodyHtml, unsubscribeUrl) {
     <u></u>
     <div class="gmail-fix">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#FEE6EA" class="force-bg" style="background-color:#FEE6EA;">
+      ${
+        heroImageUrl
+          ? `<tr>
+        <td bgcolor="#FEE6EA" class="force-bg" style="background-color:#FEE6EA;">
+          <img src="${heroImageUrl}" alt="" style="display:block;width:100%;height:auto;" />
+        </td>
+      </tr>`
+          : ''
+      }
       <tr>
         <td align="center" bgcolor="#FEE6EA" class="force-bg" style="padding:0 0 56px;background-color:#FEE6EA;">
           <table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#FEE6EA" class="force-bg" style="max-width:640px;background-color:#FEE6EA;">
-            ${
-              heroImageUrl
-                ? `<tr>
-              <td bgcolor="#FEE6EA" class="force-bg" style="background-color:#FEE6EA;">
-                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="width:100%;">
-                  <tr>
-                    <td align="center" valign="middle" height="360" background="${heroImageUrl}" style="height:360px;background-image:url('${heroImageUrl}');background-size:cover;background-position:center;background-repeat:no-repeat;"></td>
-                  </tr>
-                </table>
-              </td>
-            </tr>`
-                : ''
-            }
             <tr>
               <td bgcolor="#FEE6EA" class="force-bg" style="padding:${heroImageUrl ? '32px' : '0'} 24px 10px;background-color:#FEE6EA;">
                 <span class="force-accent" style="${fontStyle}font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#FF99D8;">// Newsletter</span>
@@ -144,7 +147,7 @@ function newsletterEmailHtml(heroImageUrl, subject, bodyHtml, unsubscribeUrl) {
             </tr>
             <tr>
               <td bgcolor="#FEE6EA" class="force-bg" style="padding:0 24px 20px;background-color:#FEE6EA;">
-                <span class="force-text" style="${fontStyle}font-size:24px;font-weight:700;letter-spacing:0.3px;text-transform:uppercase;color:#131718;">${escapeHtml(subject)}</span>
+                <span class="force-text" style="${fontStyle}font-size:24px;font-weight:700;letter-spacing:0.3px;text-transform:uppercase;color:#131718;">${escapeHtml(subject).toUpperCase()}</span>
               </td>
             </tr>
             <tr>

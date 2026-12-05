@@ -8,9 +8,13 @@
 // left that could re-save over it.
 export function NewsletterPreview({ subject, heroImageUrl, bodyHtml }) {
   return (
-    <div className="mx-auto max-w-2xl overflow-hidden rounded-[8px] bg-supernova shadow-[0_8px_20px_-6px_rgba(19,23,24,0.18)]">
-      {heroImageUrl && <img src={heroImageUrl} alt="" className="block h-[360px] w-full object-cover" />}
-      <div className="p-8">
+    <div className="mx-auto max-w-2xl">
+      {/* Natural width/height, not a fixed-height object-cover crop — hero
+          uploads are authored at a fixed 2160x1080 (2:1), so the image's own
+          aspect ratio already reproduces that exactly at any width. Matches
+          the sent email's own hero treatment (see send-newsletter). */}
+      {heroImageUrl && <img src={heroImageUrl} alt="" className="mb-8 block w-full rounded-[8px]" />}
+      <div className="rounded-[8px] bg-supernova p-8 shadow-[0_8px_20px_-6px_rgba(19,23,24,0.18)]">
         <p className="font-display mb-2 text-xs uppercase tracking-[0.2em] text-pink-dwarf">// Newsletter</p>
         <h1 className="font-display mb-6 text-2xl uppercase tracking-tight text-neutron">{subject || 'Untitled newsletter'}</h1>
         <div className="mb-6 border-t border-neutron/15" />
