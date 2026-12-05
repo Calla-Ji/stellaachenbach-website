@@ -1,6 +1,6 @@
 import { EditorContent, useEditor } from '@tiptap/react'
 import { useEffect, useRef, useState } from 'react'
-import { useParams } from 'react-router-dom'
+import { Link, useParams } from 'react-router-dom'
 import { buttonClasses } from '../../lib/buttonStyles'
 import { flattenImageBackground } from '../../lib/flattenImage'
 import { formatDate } from '../../lib/formatDate'
@@ -62,7 +62,7 @@ export function NewsletterEditor() {
     let cancelled = false
     supabase
       .from('newsletter_sends')
-      .select('*')
+      .select('*, posts(title)')
       .eq('id', id)
       .single()
       .then(({ data, error }) => {
@@ -207,6 +207,14 @@ export function NewsletterEditor() {
           <span className={`font-display text-[11px] uppercase tracking-[0.15em] ${STATUS_STYLES[issue.status] ?? 'text-wormhole'}`}>
             {issue.status}
           </span>
+          {issue.post_id && issue.posts?.title && (
+            <span className="flex items-center gap-2">
+              <span className="text-wormhole/40">|</span>
+              <Link to={`/admin/posts/${issue.post_id}`} className="text-xs text-wormhole underline hover:text-neutron">
+                Drafted from: {issue.posts.title}
+              </Link>
+            </span>
+          )}
           {SAVE_LABELS[saveState] && (
             <span className="flex items-center gap-2">
               <span className="text-wormhole/40">|</span>

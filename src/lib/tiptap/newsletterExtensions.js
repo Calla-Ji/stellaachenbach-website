@@ -18,19 +18,16 @@ export function extractYoutubeId(input) {
   return match ? match[1] : null
 }
 
-// Matches buttonClasses' real proportions (h-10/px-5/text-xs/tracking-
-// [0.15em]) rather than an arbitrary size — this used to run noticeably
-// bigger than every other button on the site. font-family is Geist (the
-// email's own body font, loaded via the <head> Google Fonts link) rather
-// than the site's actual --font-display ("AG Stella"), since a custom,
-// non-Google-Fonts face has no reliable way to load in email at all.
+// Matches buttonClasses' real h-10/px-5/text-xs/tracking-[0.15em]
+// proportions, not an arbitrary size. font-family is Geist (loaded via the
+// email's own <head> link), not the site's --font-display ("AG Stella"),
+// which has no reliable way to load in email.
 const BUTTON_STYLE =
   'display:inline-block;background-color:#131718;color:#FEE6EA;text-decoration:none;font-weight:700;font-size:12px;line-height:16px;letter-spacing:1.8px;text-transform:uppercase;padding:12px 20px;border:1px solid #FEE6EA;border-radius:4px;font-family:Geist,Helvetica,Arial,sans-serif;'
 
-// A styled CTA button, e.g. linking out to a post — renderHTML produces the
-// exact same bordered/filled pill style used everywhere else (buttonClasses'
-// "dark" variant), as real inline styles rather than CSS classes, since
-// that's what the sent email actually needs.
+// A styled CTA button, e.g. linking out to a post — matches buttonClasses'
+// "dark" variant via real inline styles, since that's what a sent email
+// needs instead of a CSS class.
 const CtaButton = Node.create({
   name: 'ctaButton',
   group: 'block',
@@ -77,14 +74,12 @@ const CtaButton = Node.create({
   },
 })
 
-// Videos can't actually play inside any email client (no client supports
-// iframe/video playback — a universal limitation, not a per-client bug to
-// work around), so this stores just a video ID and renders a clickable
-// thumbnail + "Watch on YouTube" link instead. The editor view shows a real
-// playable embed for Stella's own convenience while composing — that
-// addNodeView is only ever shown in the browser-based editor, never in what
-// actually gets emailed (renderHTML is the only thing that ends up in
-// body_html, see save() in NewsletterEditor).
+// No email client can play video (iframe/video embeds are blocked
+// universally), so this stores just a video ID and renders a clickable
+// thumbnail instead. addNodeView shows a real playable embed only in the
+// browser editor, for Stella's own convenience while composing — renderHTML
+// is the only thing that ends up in body_html (see save() in
+// NewsletterEditor).
 const YoutubeLink = Node.create({
   name: 'youtubeLink',
   group: 'block',
@@ -95,33 +90,16 @@ const YoutubeLink = Node.create({
   parseHTML() {
     return [{ tag: 'div[data-type="youtube-link"]' }]
   },
-  // Researched properly rather than guessed twice: YouTube's hqdefault/
-  // sddefault thumbnails are baked onto a 4:3 canvas with black letterbox
-  // bars above/below any real 16:9 video — mqdefault (and maxresdefault,
-  // when it exists) are the only sizes that are genuinely 16:9 with no
-  // bars, but mqdefault is guaranteed to exist for every public video,
-  // unlike maxresdefault, so no fallback logic is even needed: mqdefault
-  // alone is already correctly 16:9.
-  //
-  // The first fix wrapped this in a padding-top:56.25% box with the <img>
-  // absolutely positioned inside it, to crop as a second safety net. That
-  // backfired badly in Gmail: Gmail's sanitizer strips `position` from
-  // inline styles outright, so the image fell back to a normal block
-  // element below the now-unfilled padded box instead of filling it,
-  // producing exactly the large blank gap Stella saw. Since mqdefault
-  // doesn't actually need cropping, no overlay trick was needed for that.
-  //
-  // The play-icon overlay (replacing a separate "Watch on YouTube" text
-  // link) can't reuse that same position:absolute technique for the same
-  // reason it just failed. Email's actual bulletproof way to lay one image
-  // over another is much older: a <td background="..."> with a foreground
-  // <img> centered inside the same cell via align/valign — this has been
-  // the standard email technique for exactly this (banner text/icon over a
-  // photo) since long before CSS positioning was usable in email at all,
-  // because it needs no positioning context whatsoever. background-size is
-  // included for clients that render it (stretches the thumbnail to fill
-  // the fixed-height cell); the plain `background` attribute is the much
-  // older fallback every client honors at minimum.
+  // mqdefault.jpg is the smallest YouTube thumbnail that's genuinely 16:9
+  // (hqdefault/sddefault are letterboxed on a 4:3 canvas) and, unlike
+  // maxresdefault, guaranteed to exist for every video — no fallback or
+  // cropping needed. An earlier version cropped via a position:absolute
+  // aspect-ratio box anyway; Gmail strips `position` from inline styles
+  // entirely, which left a large blank gap instead of a cropped image.
+  // The play-icon overlay uses the classic email technique for layering one
+  // image over another — a <td background> with a centered foreground
+  // <img> — since it needs no positioning context at all (the `background`
+  // attribute is the older fallback every client honors at minimum).
   renderHTML({ node }) {
     const id = node.attrs.videoId
     const url = `https://www.youtube.com/watch?v=${id}`
@@ -180,36 +158,23 @@ const YoutubeLink = Node.create({
   },
 })
 
-// `li::marker { color }` (the first attempt at pink bullets/numbers) relies
-// on the CSS ::marker pseudo-element, which isn't reliably supported across
-// email clients — on a real test send in Gmail neither the bullet nor the
-// number showed up at all, not just in the wrong color. `color` set
-// directly on the <li> itself is far older, plainer CSS that reliably
-// colors the native marker in effectively every renderer — the tradeoff is
-// that marker color and text color can't differ that way (a <li>'s color
-// is one value), so the actual text is wrapped in its own span forcing it
-// back to the body's dark color, leaving only the marker glyph pink.
+// `li::marker { color }` (the first attempt at pink bullets/numbers) isn't
+// reliably supported in email — a real Gmail test showed no bullet/number
+// at all. Plain `color` on the <li> itself reliably colors the marker
+// everywhere, but also colors the text (a <li>'s color is one value), so
+// the text is re-wrapped in its own span to force it back to dark.
 const PinkMarkerListItem = ListItem.extend({
   renderHTML({ HTMLAttributes }) {
     return ['li', mergeAttributes(HTMLAttributes, { style: 'color:#FF99D8;' }), ['span', { style: 'color:#131718;' }, 0]]
   },
 })
 
-// Same checklist block as the blog post editor (src/lib/tiptap/
-// extensions.js) — a real <input type="checkbox"> (disabled, so it can't
-// be toggled from inside a sent email, just shows its checked/unchecked
-// state).
-//
-// First attempt used a real <input type="checkbox"> styled with
-// accent-color — same failure mode as object-fit/position/::marker before
-// it: accent-color is modern CSS and Gmail doesn't render it, so the
-// checkbox showed with no pink at all. Replaced with a plain bordered span
-// standing in for the box. The checkmark itself is a hosted PNG referenced
-// via background-image — the same background-image + https url technique
-// already confirmed working for the YouTube thumbnail overlay — rather
-// than a data-URI (an unconfirmed, separately-sanitized code path in
-// Gmail) or a Unicode glyph (the YouTube link's "▶" rendered as an
-// unexpected emoji, so a literal check character risked the same).
+// Checklist checkbox. First attempt used a real <input type="checkbox">
+// styled with accent-color — unsupported in Gmail, so it showed no color at
+// all. Replaced with a plain bordered span; the checkmark is a hosted PNG
+// via background-image (not a data-URI, an unconfirmed code path in Gmail,
+// or a Unicode glyph — the YouTube link's "▶" rendered as an unexpected
+// emoji, so a literal check character risked the same).
 const CHECKBOX_BASE_STYLE =
   'display:inline-block;width:14px;height:14px;margin-right:8px;vertical-align:middle;border:2px solid #FF99D8;border-radius:2px;background-repeat:no-repeat;background-position:center;background-size:10px 10px;'
 const NewsletterTaskItem = BaseTaskItem.extend({
@@ -227,15 +192,11 @@ const NewsletterTaskItem = BaseTaskItem.extend({
   },
 })
 
-// Multiple images side by side — the blog editor's Gallery achieves this
-// with a plain CSS grid div, which isn't reliable in email (same class of
-// problem as flex/position everywhere else in this file). A real <table>
-// with one <td> per image is the one layout mechanism that's always worked
-// in email (it predates CSS entirely), so this stores the image URLs as a
-// plain attribute array (an atom node, not real child nodes) and builds the
-// row by hand in renderHTML — simpler and more reliable than trying to
-// route a dynamic number of per-image cells through ProseMirror's generic
-// single content-hole mechanism.
+// Multiple images side by side, via a real <table> (one <td> per image) —
+// the blog editor's CSS-grid Gallery isn't reliable in email. Stores image
+// URLs as a plain attribute array (an atom node, not real child nodes),
+// since ProseMirror only supports one content hole per node, not a dynamic
+// number of per-image cells.
 const Gallery = Node.create({
   name: 'gallery',
   group: 'block',
@@ -279,15 +240,11 @@ const Gallery = Node.create({
   },
 })
 
-// A styled "callout" block for calling out a side note — modeled on the
-// blog editor's collapsible Details/DetailsSummary/DetailsContent, but it
-// can't actually collapse here: that feature depends on JavaScript (a click
-// listener BlogPost.jsx attaches after the page loads) to toggle it open and
-// closed, and email cannot run JavaScript at all — a harder, more total
-// restriction than even the video limitation. So this renders the summary
-// and content both always visible, in the editor and in the sent email
-// alike, styled as a bordered box rather than implying an interaction that
-// doesn't exist once it's actually emailed.
+// A styled "callout" box, modeled on the blog editor's collapsible Details
+// block — but it can't actually collapse here, since that depends on JS
+// (BlogPost.jsx's click listener) and email can't run JS at all. Summary and
+// content both render always-visible instead, in the editor and the sent
+// email alike.
 const Callout = Node.create({
   name: 'details',
   group: 'block',
@@ -330,14 +287,10 @@ const CalloutContent = Node.create({
   },
 })
 
-// Deliberately restricted compared to the blog post editor's extension set
-// (src/lib/tiptap/extensions.js) — only block types that actually render
-// reliably across email clients: paragraphs, headings, bold/italic, links,
-// blockquotes, images, lists (including checklists), dividers, tables,
-// multi-image galleries, a callout box, plus the two custom nodes above
-// (button, YouTube-as-thumbnail). No font/color controls at all, matching
-// "my aesthetics, hardcoded" — this is a content editor within a
-// brand-locked template, not a design tool.
+// Deliberately restricted vs. the blog editor's extension set (src/lib/
+// tiptap/extensions.js) — only block types that render reliably in email.
+// No font/color controls at all, matching "my aesthetics, hardcoded" — a
+// content editor within a brand-locked template, not a design tool.
 export const newsletterEditorExtensions = [
   StarterKit.configure({
     codeBlock: false,

@@ -46,38 +46,19 @@ const SOCIAL_LINKS = [
 ]
 
 // Same fixed brand shell as the confirmation email (send-confirmation) —
-// forced-light-mode meta/CSS for Gmail (the "only light" value and the
-// data-ogsc/u+.gmail-fix fallbacks, all confirmed working there), Geist
-// with a close fallback — with the issue's own TipTap-rendered body HTML
-// dropped into the content area. `.nl-content` styles the handful of tags
-// newsletterEditorExtensions can actually produce (h2, p, a, blockquote,
-// ul/ol/li, img, hr, plus the ctaButton/youtubeLink nodes which render
-// their own inline styles directly) — nothing else is possible to author,
-// so nothing else needs a rule here.
+// forced-light-mode meta/CSS for Gmail ("only light", plus the data-ogsc/
+// u+.gmail-fix fallbacks), Geist with a close fallback — with the issue's
+// own TipTap-rendered body HTML dropped into the content area. `.nl-content`
+// styles exactly the tags newsletterEditorExtensions can produce; nothing
+// else is possible to author, so nothing else needs a rule.
 //
-// Changed after the first real send (feedback from actually using it):
-// - The hero image leads, full-bleed at the very top — "I'm a designer,
-//   visuals are what we do" — with the wordmark moved down into the
-//   footer instead of leading.
-// - The hero sits in its own full-width <tr>, outside (above) the
-//   max-width:640px content table entirely, so it genuinely spans the
-//   whole rendered width rather than just the 640px card — a prior
-//   attempt kept it inside that table, which only ever bled to the edge
-//   of the card, not the real email canvas. It's a plain width:100%
-//   height:auto <img>, not a cropped fixed-height box: hero uploads are
-//   authored at a fixed 2160x1080 (2:1), so letting the image's own
-//   aspect ratio drive the height already reproduces that ratio exactly
-//   at any width, with no cropping needed.
-// - Subject is uppercased in JS (escapeHtml(subject).toUpperCase()), not
-//   left to the text-transform:uppercase CSS alone — belt-and-suspenders
-//   against any client that ignores that rule, same class of risk as
-//   position/::marker/accent-color elsewhere in this file.
-// - li::marker colors the bullet/number itself pink-dwarf, not just the
-//   list text (plain `color` on an <li> only reaches its own text, not the
-//   marker glyph, in most renderers).
-// - hr styled as a plain thin divider, matching the site's own separator
-//   line convention (border/divide-neutron tokens in index.css) as closely
-//   as literal hex allows in email.
+// The hero image sits in its own full-width <tr>, outside the
+// max-width:640px content table, so it spans the whole rendered width
+// rather than just the card — and as a plain width:100% height:auto <img>,
+// not a cropped box, since hero uploads are authored at a fixed 2160x1080
+// (2:1) and the image's own aspect ratio already reproduces that at any
+// width. Subject is uppercased in JS as well as via CSS, in case a client
+// ignores text-transform.
 function newsletterEmailHtml(heroImageUrl, subject, bodyHtml, unsubscribeUrl) {
   const bodyFont = `'Geist', Helvetica, Arial, sans-serif`
   const fontStyle = `font-family:${bodyFont};`

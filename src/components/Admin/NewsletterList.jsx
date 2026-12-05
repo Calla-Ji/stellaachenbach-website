@@ -25,7 +25,7 @@ export function NewsletterList() {
   useEffect(() => {
     supabase
       .from('newsletter_sends')
-      .select('*')
+      .select('*, posts(title)')
       .order('created_at', { ascending: false })
       .then(({ data, error: fetchError }) => {
         if (fetchError) setLoadError(fetchError.message)
@@ -108,10 +108,11 @@ export function NewsletterList() {
               >
                 <div className="min-w-0 flex-1">
                   <p className="truncate text-sm text-neutron">{issue.subject || 'Untitled newsletter'}</p>
-                  <p className="mt-0.5 text-xs text-wormhole">
+                  <p className="mt-0.5 truncate text-xs text-wormhole">
                     {issue.sent_at
                       ? `Sent ${formatDate(new Date(issue.sent_at).getTime())} to ${issue.recipient_count ?? 0} subscriber${issue.recipient_count === 1 ? '' : 's'}`
                       : `Created ${formatDate(new Date(issue.created_at).getTime())}`}
+                    {issue.posts?.title && ` · Drafted from: ${issue.posts.title}`}
                   </p>
                 </div>
                 <span className={`font-display shrink-0 text-[11px] uppercase tracking-[0.15em] ${STATUS_STYLES[issue.status] ?? 'text-wormhole'}`}>

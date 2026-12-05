@@ -12,6 +12,10 @@ dist
 dist-ssr
 *.local
 
+# Supabase CLI's own local cache (project ref, DB connection string
+# skeleton, version info) — regenerates automatically, machine-specific.
+supabase/.temp/
+
 # Paragraph backup images — large binaries, re-downloadable from meta.json's
 # `images[].url`, not needed in git history. The JSON/HTML/MD backup is kept.
 content/posts/*/images/
