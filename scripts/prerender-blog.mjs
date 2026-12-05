@@ -60,6 +60,21 @@ function buildHead({ url, title, description, image, isDefaultImage, publishedAt
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
   }
 
+  // Lets Google show "stellaachenbach.com › Blog › <title>" as the search
+  // result's breadcrumb trail instead of the raw URL — a click-through-rate
+  // nicety only, no effect on indexing or ranking. No per-category route
+  // exists on this site (just /blog and /blog/:slug), so the trail is
+  // always this same three-level shape.
+  const breadcrumbJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE_URL}/blog` },
+      { '@type': 'ListItem', position: 3, name: title, item: url },
+    ],
+  }
+
   return `<!-- SEO:START -->
     <title>${safeTitle}</title>
     <meta name="description" content="${safeDescription}" />
@@ -78,6 +93,7 @@ function buildHead({ url, title, description, image, isDefaultImage, publishedAt
     <meta name="twitter:image" content="${safeImage}" />
 
     <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
+    <script type="application/ld+json">${JSON.stringify(breadcrumbJsonLd)}</script>
     <!-- SEO:END -->`
 }
 
