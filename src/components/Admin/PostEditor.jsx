@@ -344,6 +344,11 @@ export function PostEditor() {
   // freely rather than always just re-advertising the post verbatim.
   async function handleDraftNewsletter() {
     const postUrl = `${SITE_URL}/blog/${slug}`
+    // A few real sentences of the post itself, not just the (often thin or
+    // missing) subtitle — same helper the blog index's own hero blurb uses,
+    // just pulling more sentences since there's no card-sized space
+    // constraint in an email body.
+    const bodyExcerpt = excerptFromHtml(editor.getHTML(), 4)
     // No heading here for the title — the sent email already always
     // displays the subject as a title right under "// Newsletter" (see
     // send-newsletter), so repeating it in the body would be redundant.
@@ -351,6 +356,7 @@ export function PostEditor() {
       type: 'doc',
       content: [
         ...(subtitle ? [{ type: 'paragraph', content: [{ type: 'text', text: subtitle }] }] : []),
+        ...(bodyExcerpt ? [{ type: 'paragraph', content: [{ type: 'text', text: bodyExcerpt }] }] : []),
         { type: 'ctaButton', attrs: { label: 'Read Now', href: postUrl } },
       ],
     }

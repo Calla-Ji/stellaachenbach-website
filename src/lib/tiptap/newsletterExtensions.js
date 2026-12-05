@@ -18,8 +18,14 @@ export function extractYoutubeId(input) {
   return match ? match[1] : null
 }
 
+// Matches buttonClasses' real proportions (h-10/px-5/text-xs/tracking-
+// [0.15em]) rather than an arbitrary size — this used to run noticeably
+// bigger than every other button on the site. font-family is Geist (the
+// email's own body font, loaded via the <head> Google Fonts link) rather
+// than the site's actual --font-display ("AG Stella"), since a custom,
+// non-Google-Fonts face has no reliable way to load in email at all.
 const BUTTON_STYLE =
-  'display:inline-block;background-color:#131718;color:#FEE6EA;text-decoration:none;font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;padding:16px 28px;border-radius:4px;font-family:Geist,Helvetica,Arial,sans-serif;'
+  'display:inline-block;background-color:#131718;color:#FEE6EA;text-decoration:none;font-weight:700;font-size:12px;line-height:16px;letter-spacing:1.8px;text-transform:uppercase;padding:12px 20px;border:1px solid #FEE6EA;border-radius:4px;font-family:Geist,Helvetica,Arial,sans-serif;'
 
 // A styled CTA button, e.g. linking out to a post — renderHTML produces the
 // exact same bordered/filled pill style used everywhere else (buttonClasses'
