@@ -84,6 +84,19 @@ const YoutubeLink = Node.create({
   parseHTML() {
     return [{ tag: 'div[data-type="youtube-link"]' }]
   },
+  // Researched properly rather than guessed twice: YouTube's hqdefault/
+  // sddefault thumbnails are baked onto a 4:3 canvas with black letterbox
+  // bars above/below any real 16:9 video — mqdefault (and maxresdefault,
+  // when it exists) are the only sizes that are genuinely 16:9 with no
+  // bars, but mqdefault is guaranteed to exist for every public video,
+  // unlike maxresdefault. The outer div + padding-top:56.25% + absolutely
+  // positioned, object-fit:cover img is the standard "bulletproof" email
+  // aspect-ratio box (modern `aspect-ratio` CSS isn't reliably supported in
+  // older email clients; this percentage-padding technique is) — a second,
+  // belt-and-suspenders layer against letterboxing even if a specific video
+  // somehow isn't true 16:9. Dropped the "▶" prefix on the link text — on
+  // Stella's own test send it rendered as a large colorful emoji glyph
+  // rather than a plain triangle, not the plain icon intended.
   renderHTML({ node }) {
     const id = node.attrs.videoId
     const url = `https://www.youtube.com/watch?v=${id}`
@@ -93,7 +106,18 @@ const YoutubeLink = Node.create({
       [
         'a',
         { href: url, style: 'display:block;text-decoration:none;margin:0 0 8px;' },
-        ['img', { src: `https://img.youtube.com/vi/${id}/hqdefault.jpg`, alt: 'Video thumbnail', style: 'display:block;width:100%;border-radius:4px;' }],
+        [
+          'div',
+          { style: 'position:relative;width:100%;padding-top:56.25%;border-radius:4px;overflow:hidden;background-color:#131718;' },
+          [
+            'img',
+            {
+              src: `https://img.youtube.com/vi/${id}/mqdefault.jpg`,
+              alt: 'Video thumbnail',
+              style: 'position:absolute;top:0;left:0;display:block;width:100%;height:100%;object-fit:cover;',
+            },
+          ],
+        ],
       ],
       [
         'a',
@@ -102,7 +126,7 @@ const YoutubeLink = Node.create({
           style:
             'display:inline-block;font-family:Geist,Helvetica,Arial,sans-serif;font-weight:700;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#131718;text-decoration:none;',
         },
-        '▶ Watch on YouTube',
+        'Watch on YouTube',
       ],
     ]
   },

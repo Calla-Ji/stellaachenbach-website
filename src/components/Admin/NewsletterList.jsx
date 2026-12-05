@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { buttonClasses } from '../../lib/buttonStyles'
 import { formatDate } from '../../lib/formatDate'
 import { supabase } from '../../lib/supabaseClient'
 import { PageHeader } from '../PageHeader'
@@ -14,6 +13,8 @@ const STATUS_STYLES = {
   failed: 'text-pink-dwarf',
 }
 
+const ROW_BUTTON_CLASSES = 'font-display shrink-0 text-[11px] uppercase tracking-[0.15em] text-wormhole hover:text-neutron'
+
 export function NewsletterList() {
   const [issues, setIssues] = useState(null)
   const [error, setError] = useState(null)
@@ -23,7 +24,7 @@ export function NewsletterList() {
   useEffect(() => {
     supabase
       .from('newsletter_sends')
-      .select('id, subject, status, recipient_count, sent_at, created_at')
+      .select('*')
       .order('created_at', { ascending: false })
       .then(({ data, error: fetchError }) => {
         if (fetchError) setError(fetchError.message)
@@ -31,10 +32,19 @@ export function NewsletterList() {
       })
   }, [])
 
-  async function handleNew() {
+  async function handleDuplicate(event, issue) {
+    event.preventDefault()
+    event.stopPropagation()
     const { data, error: insertError } = await supabase
       .from('newsletter_sends')
-      .insert({ subject: '', body_json: { type: 'doc', content: [{ type: 'paragraph' }] }, body_html: '', status: 'draft' })
+      .insert({
+        subject: issue.subject ? `${issue.subject} (copy)` : '',
+        hero_image_url: issue.hero_image_url,
+        post_id: issue.post_id,
+        body_json: issue.body_json,
+        body_html: issue.body_html,
+        status: 'draft',
+      })
       .select('id')
       .single()
     if (insertError) {
@@ -44,16 +54,23 @@ export function NewsletterList() {
     navigate(`/admin/newsletter/${data.id}`)
   }
 
+  async function handleDelete(event, issue) {
+    event.preventDefault()
+    event.stopPropagation()
+    if (!window.confirm(`Permanently delete "${issue.subject || 'Untitled newsletter'}"? This can't be undone.`)) return
+    const { error: deleteError } = await supabase.from('newsletter_sends').delete().eq('id', issue.id)
+    if (deleteError) {
+      setError(deleteError.message)
+      return
+    }
+    setIssues((prev) => prev.filter((i) => i.id !== issue.id))
+  }
+
   const visibleIssues = issues ? (filter === 'all' ? issues : issues.filter((i) => i.status === filter)) : []
 
   return (
     <div>
-      <div className="mb-6 flex items-start justify-between gap-4">
-        <PageHeader topic="Admin" title="Newsletter" />
-        <button type="button" onClick={handleNew} className={buttonClasses('dark', 'shrink-0')}>
-          New newsletter
-        </button>
-      </div>
+      <PageHeader topic="Admin" title="Newsletter Overview" />
 
       {error && <p className="text-sm text-pink-dwarf">Couldn't load newsletters ({error}).</p>}
       {!error && !issues && <p className="text-sm text-wormhole">Loading...</p>}
@@ -97,6 +114,16 @@ export function NewsletterList() {
                 <span className={`font-display shrink-0 text-[11px] uppercase tracking-[0.15em] ${STATUS_STYLES[issue.status] ?? 'text-wormhole'}`}>
                   {issue.status}
                 </span>
+                <button type="button" onClick={(e) => handleDuplicate(e, issue)} className={ROW_BUTTON_CLASSES}>
+                  Duplicate
+                </button>
+                <button
+                  type="button"
+                  onClick={(e) => handleDelete(e, issue)}
+                  className="font-display shrink-0 text-[11px] uppercase tracking-[0.15em] text-pink-dwarf hover:text-neutron"
+                >
+                  Delete
+                </button>
               </Link>
             ))}
           </div>

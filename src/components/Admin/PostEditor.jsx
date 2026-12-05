@@ -344,10 +344,12 @@ export function PostEditor() {
   // freely rather than always just re-advertising the post verbatim.
   async function handleDraftNewsletter() {
     const postUrl = `${SITE_URL}/blog/${slug}`
+    // No heading here for the title — the sent email already always
+    // displays the subject as a title right under "// Newsletter" (see
+    // send-newsletter), so repeating it in the body would be redundant.
     const content = {
       type: 'doc',
       content: [
-        { type: 'heading', attrs: { level: 2 }, content: [{ type: 'text', text: composeTitle(pillar, titleText) }] },
         ...(subtitle ? [{ type: 'paragraph', content: [{ type: 'text', text: subtitle }] }] : []),
         { type: 'ctaButton', attrs: { label: 'Read Now', href: postUrl } },
       ],

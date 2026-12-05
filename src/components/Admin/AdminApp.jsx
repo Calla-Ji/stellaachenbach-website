@@ -5,6 +5,7 @@ import { supabase } from '../../lib/supabaseClient'
 import { LoadingScreen } from '../LoadingScreen'
 import { AdminLayout } from './AdminLayout'
 import { AdminLogin } from './AdminLogin'
+import { NewNewsletterRedirect } from './NewNewsletterRedirect'
 import { NewPostRedirect } from './NewPostRedirect'
 import { NewsletterEditor } from './NewsletterEditor'
 import { NewsletterList } from './NewsletterList'
@@ -54,6 +55,7 @@ export default function AdminApp() {
         <Route path="/admin/posts/:id" element={<PostEditor />} />
         <Route path="/admin/subscribers" element={<SubscriberList />} />
         <Route path="/admin/newsletter" element={<NewsletterList />} />
+        <Route path="/admin/newsletter/new" element={<NewNewsletterRedirect />} />
         <Route path="/admin/newsletter/:id" element={<NewsletterEditor />} />
       </Routes>
     </AdminLayout>

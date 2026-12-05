@@ -433,3 +433,66 @@ body {
   border-color: var(--color-pink-dwarf);
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M3 8.5l3 3L13 5' stroke='%23131718' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
 }
+
+/* Admin-only preview of a sent newsletter (NewsletterPreview.jsx) — a real
+   browser context, so this uses real CSS (custom properties, color-mix)
+   rather than the literal hex/inline-style rules send-newsletter's own
+   template needs for actual email clients. Same brand intent as that
+   template: pink-dwarf blockquote border and bullet markers, grey-stroked
+   images matching the site's established image-border convention. */
+.prose-newsletter h2 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  color: var(--color-neutron);
+  margin: 0 0 0.75rem;
+}
+
+.prose-newsletter p {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--color-neutron);
+  margin: 0 0 1rem;
+}
+
+.prose-newsletter a {
+  color: var(--color-neutron);
+  text-decoration: underline;
+}
+
+.prose-newsletter blockquote {
+  margin: 0 0 1rem;
+  padding-left: 1rem;
+  border-left: 3px solid var(--color-pink-dwarf);
+  font-style: italic;
+  color: var(--color-wormhole);
+}
+
+.prose-newsletter ul,
+.prose-newsletter ol {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--color-neutron);
+  margin: 0 0 1rem;
+  padding-left: 1.25rem;
+}
+
+.prose-newsletter li::marker {
+  color: var(--color-pink-dwarf);
+}
+
+.prose-newsletter img {
+  max-width: 100%;
+  display: block;
+  border-radius: 4px;
+  margin: 0 0 1rem;
+  border: 1px solid color-mix(in srgb, var(--color-neutron) 10%, transparent);
+}
+
+.prose-newsletter hr {
+  border: none;
+  border-top: 1px solid color-mix(in srgb, var(--color-neutron) 15%, transparent);
+  margin: 1.5rem 0;
+}

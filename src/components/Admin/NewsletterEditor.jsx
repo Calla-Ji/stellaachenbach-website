@@ -8,6 +8,7 @@ import { uploadPostImage } from '../../lib/postImages'
 import { supabase } from '../../lib/supabaseClient'
 import { newsletterEditorExtensions } from '../../lib/tiptap/newsletterExtensions'
 import { PageHeader } from '../PageHeader'
+import { NewsletterPreview } from './NewsletterPreview'
 import { NewsletterToolbar } from './NewsletterToolbar'
 
 const AUTOSAVE_DELAY_MS = 1500
@@ -83,10 +84,13 @@ export function NewsletterEditor() {
     if (!issue || !editor) return
     setSubject(issue.subject ?? '')
     setHeroImageUrl(issue.hero_image_url ?? '')
-    editor.commands.setContent(issue.body_json ?? '')
-    // Locks the record of what was actually emailed — editing after send
-    // wouldn't resend anything, just quietly falsify the audit trail.
-    editor.setEditable(issue.status !== 'sent')
+    // A sent issue renders as a static NewsletterPreview below instead (see
+    // the render branch) — the editor never even receives its content, so
+    // there's nothing for the autosave effect to pick up and overwrite the
+    // sent record with. Loading content into the editor fires its own
+    // 'update' event, which is exactly what caused that bug in the first
+    // place when this unconditionally called setContent for every issue.
+    if (issue.status !== 'sent') editor.commands.setContent(issue.body_json ?? '')
   }, [issue, editor])
 
   async function save(extra = {}) {
@@ -108,7 +112,7 @@ export function NewsletterEditor() {
   }
 
   useEffect(() => {
-    if (!issue) return
+    if (!issue || issue.status === 'sent') return
     const timeout = setTimeout(() => save(), AUTOSAVE_DELAY_MS)
     return () => clearTimeout(timeout)
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -216,42 +220,47 @@ export function NewsletterEditor() {
         </div>
       </div>
 
-      <div className="mb-8 grid gap-4 rounded-[8px] border border-neutron/10 p-5">
-        <input
-          value={subject}
-          onChange={(e) => setSubject(e.target.value)}
-          placeholder="Subject"
-          disabled={sent}
-          className="font-display border-b border-neutron/10 pb-2 text-xl uppercase tracking-tight text-neutron outline-none focus:border-neutron/30 disabled:opacity-60"
-        />
-        <div>
-          {/* Always rendered first in the sent email — a dedicated field
-              rather than relying on remembering to insert an image at the
-              top of the body content. */}
-          <p className="mb-1 text-xs text-wormhole">Hero image</p>
-          <div className="flex items-center gap-3">
-            {heroImageUrl && <img src={heroImageUrl} alt="" className="h-14 w-24 rounded object-cover" />}
-            <button
-              type="button"
-              onClick={() => heroFileInputRef.current?.click()}
-              disabled={uploadingHero || sent}
-              className="font-display rounded-[4px] border border-neutron/20 px-3 py-1.5 text-xs uppercase tracking-[0.1em] text-wormhole hover:border-neutron/40 disabled:opacity-50"
-            >
-              {uploadingHero ? 'Uploading...' : heroImageUrl ? 'Replace' : 'Upload'}
-            </button>
-            <input ref={heroFileInputRef} type="file" accept="image/*" className="hidden" onChange={handleHeroUpload} />
+      {sent ? (
+        <NewsletterPreview subject={issue.subject} heroImageUrl={issue.hero_image_url} bodyHtml={issue.body_html} />
+      ) : (
+        <>
+          <div className="mb-8 grid gap-4 rounded-[8px] border border-neutron/10 p-5">
+            <input
+              value={subject}
+              onChange={(e) => setSubject(e.target.value)}
+              placeholder="Subject"
+              className="font-display border-b border-neutron/10 pb-2 text-xl uppercase tracking-tight text-neutron outline-none focus:border-neutron/30"
+            />
+            <div>
+              {/* Always rendered first in the sent email — a dedicated field
+                  rather than relying on remembering to insert an image at the
+                  top of the body content. */}
+              <p className="mb-1 text-xs text-wormhole">Hero image</p>
+              <div className="flex items-center gap-3">
+                {heroImageUrl && <img src={heroImageUrl} alt="" className="h-14 w-24 rounded object-cover" />}
+                <button
+                  type="button"
+                  onClick={() => heroFileInputRef.current?.click()}
+                  disabled={uploadingHero}
+                  className="font-display rounded-[4px] border border-neutron/20 px-3 py-1.5 text-xs uppercase tracking-[0.1em] text-wormhole hover:border-neutron/40 disabled:opacity-50"
+                >
+                  {uploadingHero ? 'Uploading...' : heroImageUrl ? 'Replace' : 'Upload'}
+                </button>
+                <input ref={heroFileInputRef} type="file" accept="image/*" className="hidden" onChange={handleHeroUpload} />
+              </div>
+            </div>
           </div>
-        </div>
-      </div>
 
-      <input ref={fileInputRef} type="file" accept="image/*" className="hidden" onChange={handleInsertImage} />
+          <input ref={fileInputRef} type="file" accept="image/*" className="hidden" onChange={handleInsertImage} />
 
-      <div className="-ml-16 flex w-[calc(100%+4rem)] min-h-[48rem] items-start gap-4">
-        <NewsletterToolbar editor={editor} onInsertImage={() => fileInputRef.current?.click()} />
-        <div className="prose-blog min-w-0 flex-1 rounded-[8px] border border-neutron/10 px-6 py-8 text-sm leading-relaxed text-wormhole">
-          <EditorContent editor={editor} />
-        </div>
-      </div>
+          <div className="-ml-16 flex w-[calc(100%+4rem)] min-h-[48rem] items-start gap-4">
+            <NewsletterToolbar editor={editor} onInsertImage={() => fileInputRef.current?.click()} />
+            <div className="prose-blog min-w-0 flex-1 rounded-[8px] border border-neutron/10 px-6 py-8 text-sm leading-relaxed text-wormhole">
+              <EditorContent editor={editor} />
+            </div>
+          </div>
+        </>
+      )}
     </div>
   )
 }

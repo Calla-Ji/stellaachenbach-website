@@ -25,6 +25,14 @@ function jsonResponse(body, status = 200) {
   return new Response(JSON.stringify(body), { status, headers: { ...CORS_HEADERS, 'Content-Type': 'application/json' } })
 }
 
+function escapeHtml(value) {
+  return String(value ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+}
+
 // Social links, same set/order/URLs as src/components/About.jsx's
 // EXTERNAL_LINKS (plus Bluesky, not yet on that page either) — kept in
 // sync by hand since About.jsx is a public React component and this is a
@@ -57,7 +65,7 @@ const SOCIAL_LINKS = [
 // - hr styled as a plain thin divider, matching the site's own separator
 //   line convention (border/divide-neutron tokens in index.css) as closely
 //   as literal hex allows in email.
-function newsletterEmailHtml(heroImageUrl, bodyHtml, unsubscribeUrl) {
+function newsletterEmailHtml(heroImageUrl, subject, bodyHtml, unsubscribeUrl) {
   const bodyFont = `'Geist', Helvetica, Arial, sans-serif`
   const fontStyle = `font-family:${bodyFont};`
   const socialLinksHtml = SOCIAL_LINKS.map(
@@ -91,7 +99,7 @@ function newsletterEmailHtml(heroImageUrl, bodyHtml, unsubscribeUrl) {
       .nl-content blockquote { margin: 0 0 16px; padding-left: 16px; border-left: 3px solid #FF99D8; font-style: italic; color: #4E5455; }
       .nl-content ul, .nl-content ol { font-family: 'Geist', Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.7; color: #131718; margin: 0 0 16px; padding-left: 20px; }
       .nl-content li::marker { color: #FF99D8; }
-      .nl-content img { max-width: 100%; display: block; border-radius: 4px; margin: 0 0 16px; }
+      .nl-content img { max-width: 100%; display: block; border-radius: 4px; margin: 0 0 16px; border: 1px solid rgba(19,23,24,0.1); }
       .nl-content hr { border: none; border-top: 1px solid rgba(19,23,24,0.15); margin: 24px 0; }
     </style>
   </head>
@@ -106,7 +114,7 @@ function newsletterEmailHtml(heroImageUrl, bodyHtml, unsubscribeUrl) {
               heroImageUrl
                 ? `<tr>
               <td bgcolor="#FEE6EA" class="force-bg" style="padding-bottom:32px;background-color:#FEE6EA;">
-                <img src="${heroImageUrl}" alt="" style="display:block;width:100%;height:auto;border-radius:8px;" />
+                <img src="${heroImageUrl}" alt="" style="display:block;width:100%;height:auto;border-radius:8px;border:1px solid rgba(19,23,24,0.1);" />
               </td>
             </tr>`
                 : ''
@@ -114,6 +122,11 @@ function newsletterEmailHtml(heroImageUrl, bodyHtml, unsubscribeUrl) {
             <tr>
               <td bgcolor="#FEE6EA" class="force-bg" style="padding:0 24px 10px;background-color:#FEE6EA;">
                 <span class="force-accent" style="${fontStyle}font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#FF99D8;">// Newsletter</span>
+              </td>
+            </tr>
+            <tr>
+              <td bgcolor="#FEE6EA" class="force-bg" style="padding:0 24px 20px;background-color:#FEE6EA;">
+                <span class="force-text" style="${fontStyle}font-size:24px;font-weight:700;letter-spacing:0.3px;text-transform:uppercase;color:#131718;">${escapeHtml(subject)}</span>
               </td>
             </tr>
             <tr>
@@ -125,7 +138,7 @@ function newsletterEmailHtml(heroImageUrl, bodyHtml, unsubscribeUrl) {
               <td bgcolor="#FEE6EA" class="force-bg" style="padding:24px 24px 0;border-top:1px solid rgba(19,23,24,0.15);background-color:#FEE6EA;">
                 <img src="https://stellaachenbach.com/brand/wordmark-email.png" width="200" height="14" alt="Stella Achenbach" style="display:block;border:0;margin-bottom:16px;" />
                 <p style="${fontStyle}margin:0 0 12px;font-size:11px;letter-spacing:0.5px;text-transform:uppercase;line-height:1.8;">
-                  <a href="${SITE_URL}/blog" class="force-text" style="${fontStyle}color:#131718;text-decoration:none;">Blog</a>&nbsp;&middot;&nbsp;${socialLinksHtml}
+                  <a href="${SITE_URL}/" class="force-text" style="${fontStyle}color:#131718;text-decoration:none;">Website</a>&nbsp;&middot;&nbsp;<a href="${SITE_URL}/blog" class="force-text" style="${fontStyle}color:#131718;text-decoration:none;">Blog</a>&nbsp;&middot;&nbsp;${socialLinksHtml}
                 </p>
                 <p style="${fontStyle}margin:0;font-size:11px;color:#4E5455;">
                   <a href="${unsubscribeUrl}" class="force-text" style="${fontStyle}color:#4E5455;text-decoration:underline;">Unsubscribe</a>
@@ -184,7 +197,7 @@ Deno.serve(async (req) => {
   let failedCount = 0
   for (const recipient of recipients) {
     const unsubscribeUrl = `${Deno.env.get('SUPABASE_URL')}/functions/v1/unsubscribe?token=${recipient.unsubscribe_token}`
-    const html = newsletterEmailHtml(issue.hero_image_url, issue.body_html, unsubscribeUrl)
+    const html = newsletterEmailHtml(issue.hero_image_url, issue.subject, issue.body_html, unsubscribeUrl)
     const resendRes = await fetch('https://api.resend.com/emails', {
       method: 'POST',
       headers: {
