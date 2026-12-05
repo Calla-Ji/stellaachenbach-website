@@ -138,7 +138,20 @@ const YoutubeLink = Node.create({
               background: thumbnailUrl,
               style: `height:288px;background-image:url('${thumbnailUrl}');background-size:cover;background-position:center;background-repeat:no-repeat;border-radius:4px;`,
             },
-            ['img', { src: 'https://stellaachenbach.com/brand/play-icon.png', alt: 'Play video', width: '64', height: '64', style: 'display:inline-block;border:0;' }],
+            [
+              'img',
+              {
+                // A ?v= query bump forces Gmail's own image proxy/cache
+                // (keyed by URL, not content) to refetch — without it, a
+                // stable filename at a changed-content URL keeps serving
+                // whatever bytes Gmail first cached for it.
+                src: 'https://stellaachenbach.com/brand/play-icon.png?v=2',
+                alt: 'Play video',
+                width: '64',
+                height: '64',
+                style: 'display:inline-block;border:0;',
+              },
+            ],
           ],
         ],
       ],
@@ -197,7 +210,7 @@ const NewsletterTaskItem = BaseTaskItem.extend({
   renderHTML({ node, HTMLAttributes }) {
     const checked = node.attrs.checked
     const boxStyle = `${CHECKBOX_BASE_STYLE}background-color:${checked ? '#FF99D8' : 'transparent'};${
-      checked ? "background-image:url('https://stellaachenbach.com/brand/check-icon.png');" : ''
+      checked ? "background-image:url('https://stellaachenbach.com/brand/check-icon.png?v=2');" : ''
     }`
     return [
       'li',
