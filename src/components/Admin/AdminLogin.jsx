@@ -29,13 +29,11 @@ export function AdminLogin() {
         <h1 className="font-display mb-6 text-xl uppercase tracking-tight text-neutron">Sign in</h1>
 
         {status === 'sent' ? (
-          <p className="text-sm leading-relaxed text-wormhole">
-            Check <span className="text-neutron">{ADMIN_EMAIL}</span> for a sign-in link.
-          </p>
+          <p className="text-sm leading-relaxed text-wormhole">Check your inbox for a sign-in link.</p>
         ) : (
           <>
             <p className="mb-6 text-sm leading-relaxed text-wormhole">
-              We'll email a one-time sign-in link to <span className="text-neutron">{ADMIN_EMAIL}</span>.
+              We'll email a one-time sign-in link to the admin address on file.
             </p>
             <button
               type="button"
