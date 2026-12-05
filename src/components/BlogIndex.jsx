@@ -1,8 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
-import { excerptFromHtml } from '../lib/excerpt'
 import { formatDate } from '../lib/formatDate'
-import { getBlogPost, listBlogPosts } from '../lib/blogApi'
+import { listBlogPosts } from '../lib/blogApi'
 import { splitCategoryFromTitle } from '../lib/postTitle'
 import { useDocumentMeta } from '../lib/useDocumentMeta'
 import { BlogHero } from './BlogHero'
@@ -12,7 +11,6 @@ import { WipeReveal } from './WipeReveal'
 
 export function BlogIndex() {
   const [posts, setPosts] = useState(null)
-  const [bodiesBySlug, setBodiesBySlug] = useState({})
   const [error, setError] = useState(null)
   const [searchParams] = useSearchParams()
 
@@ -21,19 +19,14 @@ export function BlogIndex() {
     description: 'Writing on design, technology, and the projects in between.',
   })
 
+  // listBlogPosts already includes each post's excerpt (computed once, on
+  // save, in the admin editor — see migration 0009) — this used to also
+  // fetch every single post's full body_html here just to derive the same
+  // few sentences, an N+1 request that grew with every post published.
   useEffect(() => {
     listBlogPosts()
-      .then(async (items) => {
-        const sorted = items.sort((a, b) => Number(b.publishedAt) - Number(a.publishedAt))
-        const bodies = await Promise.all(
-          sorted.map((post) =>
-            getBlogPost(post.slug)
-              .then((full) => full.staticHtml)
-              .catch(() => ''),
-          ),
-        )
-        setPosts(sorted)
-        setBodiesBySlug(Object.fromEntries(sorted.map((post, i) => [post.slug, bodies[i]])))
+      .then((items) => {
+        setPosts(items.sort((a, b) => Number(b.publishedAt) - Number(a.publishedAt)))
       })
       .catch((err) => setError(err.message))
   }, [])
@@ -64,9 +57,7 @@ export function BlogIndex() {
   return (
     <WipeReveal>
       <section>
-        {pinned && (
-          <PinnedPost post={pinned} excerpt={excerptFromHtml(bodiesBySlug[pinned.slug]) || pinned.subtitle || ''} />
-        )}
+        {pinned && <PinnedPost post={pinned} excerpt={pinned.excerpt || pinned.subtitle || ''} />}
 
         {hasActiveFilter && filtered.length === 0 && (
           <p className="mx-auto max-w-3xl px-6 py-16 text-sm text-wormhole">No articles match that topic.</p>
@@ -81,7 +72,7 @@ export function BlogIndex() {
           <div className="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
             {rest.map((post) => {
               const { category, title } = splitCategoryFromTitle(post.title)
-              const excerpt = excerptFromHtml(bodiesBySlug[post.slug], 3) || post.subtitle || ''
+              const excerpt = post.excerpt || post.subtitle || ''
               return (
                 <article
                   key={post.id}

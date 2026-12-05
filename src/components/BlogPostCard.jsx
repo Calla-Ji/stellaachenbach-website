@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react'
-import { excerptFromHtml } from '../lib/excerpt'
 import { formatDate } from '../lib/formatDate'
 import { getBlogPost } from '../lib/blogApi'
 import { splitCategoryFromTitle } from '../lib/postTitle'
@@ -26,7 +25,7 @@ export function BlogPostCard({ slug }) {
   if (!post) return <div className="py-6 first:pt-0" />
 
   const { category, title } = splitCategoryFromTitle(post.title)
-  const excerpt = excerptFromHtml(post.staticHtml, 3) || post.subtitle || ''
+  const excerpt = post.excerpt || post.subtitle || ''
 
   return (
     <div className="flex items-start gap-5 py-6 first:pt-0">

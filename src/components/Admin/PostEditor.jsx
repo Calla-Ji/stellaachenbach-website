@@ -2,6 +2,7 @@ import { EditorContent, useEditor } from '@tiptap/react'
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { buttonClasses } from '../../lib/buttonStyles'
+import { excerptFromHtml } from '../../lib/excerpt'
 import { blogEditorExtensions } from '../../lib/tiptap/extensions'
 import { formatDate } from '../../lib/formatDate'
 import { uploadPostImage } from '../../lib/postImages'
@@ -182,6 +183,7 @@ export function PostEditor() {
   async function save(extra = {}) {
     if (!editor || !postData) return
     setSaveState('saving')
+    const bodyHtml = editor.getHTML()
     const payload = {
       title: composeTitle(pillar, titleText),
       subtitle: subtitle || null,
@@ -195,7 +197,11 @@ export function PostEditor() {
       seo_description: seoDescription || null,
       seo_image_url: seoImageUrl || null,
       body_json: editor.getJSON(),
-      body_html: editor.getHTML(),
+      body_html: bodyHtml,
+      // Computed here (once, on save) rather than by every reader of the
+      // blog index re-fetching this post's full body just to derive the
+      // same 3 sentences — see migration 0009.
+      excerpt: excerptFromHtml(bodyHtml, 3) || null,
       updated_at: new Date().toISOString(),
       ...extra,
     }

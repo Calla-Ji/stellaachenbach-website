@@ -37,15 +37,6 @@ function escapeHtml(value) {
     .replace(/"/g, '&quot;')
 }
 
-// No DOM in Node — a regex tag-strip is good enough for a plain-text excerpt
-// from Paragraph's rendered HTML, without pulling in a real parser for it.
-function excerptFromHtml(html, sentenceCount = 2) {
-  if (!html) return ''
-  const text = html.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim()
-  const sentences = text.match(/[^.!?]+[.!?]+/g) || [text]
-  return sentences.slice(0, sentenceCount).join(' ').trim()
-}
-
 function buildHead({ url, title, description, image, isDefaultImage, publishedAt }) {
   const safeTitle = escapeHtml(`${title} — Stella Achenbach`)
   const safeDescription = escapeHtml(description)
@@ -273,7 +264,7 @@ async function main() {
     try {
       const full = await getBlogPost(post.slug)
       const { category, title } = splitCategoryFromTitle(full.title)
-      const description = full.seoDescription || full.subtitle || excerptFromHtml(full.staticHtml) || title
+      const description = full.seoDescription || full.subtitle || full.excerpt || title
       const image = full.seoImageUrl || full.imageUrl || DEFAULT_OG_IMAGE
       const url = `${SITE_URL}/blog/${full.slug}`
 

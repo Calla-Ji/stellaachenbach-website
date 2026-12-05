@@ -3,7 +3,7 @@
 // (scripts/lib/blogApiNode.mjs, using a client built from process.env) —
 // the Supabase client is passed in rather than imported here so this module
 // has no environment-specific code in it.
-const LIST_COLUMNS = 'id, title, subtitle, slug, categories, hero_image_url, published_at, updated_at'
+const LIST_COLUMNS = 'id, title, subtitle, slug, categories, hero_image_url, excerpt, published_at, updated_at'
 const POST_COLUMNS = `${LIST_COLUMNS}, body_html, seo_title, seo_description, seo_image_url`
 
 function toEpochMs(isoString) {
@@ -18,6 +18,7 @@ function mapRow(row, { includeBody = false } = {}) {
     slug: row.slug,
     categories: row.categories,
     imageUrl: row.hero_image_url,
+    excerpt: row.excerpt,
     publishedAt: toEpochMs(row.published_at),
     updatedAt: toEpochMs(row.updated_at),
   }
