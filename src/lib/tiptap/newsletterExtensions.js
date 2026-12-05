@@ -184,17 +184,21 @@ const PinkMarkerListItem = ListItem.extend({
 // First attempt used a real <input type="checkbox"> styled with
 // accent-color — same failure mode as object-fit/position/::marker before
 // it: accent-color is modern CSS and Gmail doesn't render it, so the
-// checkbox showed with no pink at all. Replaced with a plain bordered
-// span standing in for the box — border-color and background-color are
-// about as old and universally supported as CSS gets, so there's nothing
-// left for a client to selectively ignore. No Unicode check/box glyph
-// either, after the YouTube link's "▶" rendered as an unexpected emoji —
-// filled-vs-empty square communicates checked state without needing a
-// character at all.
-const CHECKBOX_BASE_STYLE = 'display:inline-block;width:14px;height:14px;margin-right:8px;vertical-align:middle;border:2px solid #FF99D8;border-radius:2px;'
+// checkbox showed with no pink at all. Replaced with a plain bordered span
+// standing in for the box. The checkmark itself is a hosted PNG referenced
+// via background-image — the same background-image + https url technique
+// already confirmed working for the YouTube thumbnail overlay — rather
+// than a data-URI (an unconfirmed, separately-sanitized code path in
+// Gmail) or a Unicode glyph (the YouTube link's "▶" rendered as an
+// unexpected emoji, so a literal check character risked the same).
+const CHECKBOX_BASE_STYLE =
+  'display:inline-block;width:14px;height:14px;margin-right:8px;vertical-align:middle;border:2px solid #FF99D8;border-radius:2px;background-repeat:no-repeat;background-position:center;background-size:10px 10px;'
 const NewsletterTaskItem = BaseTaskItem.extend({
   renderHTML({ node, HTMLAttributes }) {
-    const boxStyle = `${CHECKBOX_BASE_STYLE}background-color:${node.attrs.checked ? '#FF99D8' : 'transparent'};`
+    const checked = node.attrs.checked
+    const boxStyle = `${CHECKBOX_BASE_STYLE}background-color:${checked ? '#FF99D8' : 'transparent'};${
+      checked ? "background-image:url('https://stellaachenbach.com/brand/check-icon.png');" : ''
+    }`
     return [
       'li',
       mergeAttributes(HTMLAttributes, { 'data-checked': node.attrs.checked }),
@@ -289,7 +293,7 @@ const CalloutSummary = Node.create({
       {
         'data-type': 'detailsSummary',
         style:
-          'margin:0;padding:12px 16px;background-color:rgba(19,23,24,0.04);font-family:Geist,Helvetica,Arial,sans-serif;font-weight:700;font-size:13px;letter-spacing:0.5px;text-transform:uppercase;color:#131718;',
+          'margin:0;padding:12px 16px;background-color:#FF99D8;font-family:Geist,Helvetica,Arial,sans-serif;font-weight:700;font-size:13px;letter-spacing:0.5px;text-transform:uppercase;color:#131718;',
       },
       0,
     ]

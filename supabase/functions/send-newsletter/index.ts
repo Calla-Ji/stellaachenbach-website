@@ -59,6 +59,12 @@ const SOCIAL_LINKS = [
 // - The hero image leads, full-bleed at the very top — "I'm a designer,
 //   visuals are what we do" — with the wordmark moved down into the
 //   footer instead of leading.
+// - The hero renders at a fixed 360px height via the same
+//   background-image + table-cell technique as the YouTube thumbnail
+//   (bulletproof in email, no CSS a client can strip), cover-cropped
+//   regardless of the uploaded image's own aspect ratio, and spans the
+//   full 640px card edge to edge — a real "hero," not a bordered photo
+//   the width of the body text column.
 // - li::marker colors the bullet/number itself pink-dwarf, not just the
 //   list text (plain `color` on an <li> only reaches its own text, not the
 //   marker glyph, in most renderers).
@@ -117,18 +123,22 @@ function newsletterEmailHtml(heroImageUrl, subject, bodyHtml, unsubscribeUrl) {
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#FEE6EA" class="force-bg" style="background-color:#FEE6EA;">
       <tr>
         <td align="center" bgcolor="#FEE6EA" class="force-bg" style="padding:0 0 56px;background-color:#FEE6EA;">
-          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#FEE6EA" class="force-bg" style="max-width:560px;background-color:#FEE6EA;">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#FEE6EA" class="force-bg" style="max-width:640px;background-color:#FEE6EA;">
             ${
               heroImageUrl
                 ? `<tr>
-              <td bgcolor="#FEE6EA" class="force-bg" style="padding-bottom:32px;background-color:#FEE6EA;">
-                <img src="${heroImageUrl}" alt="" style="display:block;width:100%;height:auto;border-radius:8px;border:1px solid rgba(19,23,24,0.1);" />
+              <td bgcolor="#FEE6EA" class="force-bg" style="background-color:#FEE6EA;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="width:100%;">
+                  <tr>
+                    <td align="center" valign="middle" height="360" background="${heroImageUrl}" style="height:360px;background-image:url('${heroImageUrl}');background-size:cover;background-position:center;background-repeat:no-repeat;"></td>
+                  </tr>
+                </table>
               </td>
             </tr>`
                 : ''
             }
             <tr>
-              <td bgcolor="#FEE6EA" class="force-bg" style="padding:0 24px 10px;background-color:#FEE6EA;">
+              <td bgcolor="#FEE6EA" class="force-bg" style="padding:${heroImageUrl ? '32px' : '0'} 24px 10px;background-color:#FEE6EA;">
                 <span class="force-accent" style="${fontStyle}font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#FF99D8;">// Newsletter</span>
               </td>
             </tr>
