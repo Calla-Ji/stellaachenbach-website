@@ -32,7 +32,6 @@ supabase/
   functions/            Deno edge functions (see "Edge functions" below)
   config.toml           Local Supabase CLI config — which functions skip
                          gateway-level JWT verification, and why
-.github/workflows/      Scheduled Netlify rebuild (see "Known rough edge" below)
 ```
 
 ## Local setup
@@ -123,7 +122,3 @@ If you're forking this rather than just reading it, these are hardcoded to Stell
 - **Brand colors/fonts** — CSS custom properties in `src/index.css` (`--color-*`, `--font-display`) drive the live site; the email template in `send-newsletter/index.ts` repeats the same hex values as literals, since an email can't read a CSS variable file.
 - **Supabase project ref** — hardcoded in the cron job's URL inside `supabase/migrations/0004_scheduled_publish.sql`; edit it before running that migration against a new project.
 - **Resend secret name** — see step 4 of the Supabase setup above.
-
-## Known rough edge
-
-`.github/workflows/scheduled-rebuild.yml` hits a Netlify build hook every Wednesday, originally so a new post published on an external platform ("Paragraph," this blog's previous home before it moved to this project's own Supabase-backed admin) would eventually get picked up even though nothing in this repo changed. The blog has been fully Supabase-backed since late November 2026, and every publish/unpublish already triggers an immediate rebuild via `trigger-build` — so this weekly job's original reason no longer applies. It may still be worth keeping as a periodic safety net in case an on-demand trigger is ever missed, but that's a different justification than the one in its current comment. Worth a deliberate decision (keep as a safety net, or remove) rather than leaving the stale reasoning in place.
