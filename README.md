@@ -53,7 +53,7 @@ SUPABASE_SERVICE_ROLE_KEY=<your project's service_role key — used only by scri
 
 These three also need to be set as real environment variables in Netlify's site settings (Site configuration → Environment variables) for production builds — `.env.local` only covers local dev and locally-run scripts.
 
-`npm run build` runs `vite build` and then `scripts/prerender-blog.mjs`, which needs `VITE_SUPABASE_URL`/`VITE_SUPABASE_ANON_KEY` to fetch published posts (via `scripts/lib/env.mjs`, which reads `.env.local` locally or real platform env vars on Netlify). A Supabase outage during a build doesn't fail the whole deploy — the prerender step logs and exits cleanly, so the rest of the site still ships; the blog just keeps its last-prerendered snapshot until the next successful build.
+`npm run build` runs `vite build` and then `scripts/prerender-blog.mjs`, which needs `VITE_SUPABASE_URL`/`VITE_SUPABASE_ANON_KEY` to fetch published posts (via `scripts/lib/env.mjs`, which reads `.env.local` locally or real platform env vars on Netlify). A Supabase outage during a build doesn't fail the whole deploy — the prerender step logs and exits cleanly, so the rest of the site still ships. That specific deploy just won't have the blog's static SEO snapshot (real visitors are unaffected either way, since the client-side app renders posts normally; it only matters to crawlers that don't execute JS) until the next build succeeds.
 
 ## Setting up your own Supabase project
 
