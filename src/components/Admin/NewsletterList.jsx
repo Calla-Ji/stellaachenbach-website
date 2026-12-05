@@ -17,7 +17,8 @@ const ROW_BUTTON_CLASSES = 'font-display shrink-0 text-[11px] uppercase tracking
 
 export function NewsletterList() {
   const [issues, setIssues] = useState(null)
-  const [error, setError] = useState(null)
+  const [loadError, setLoadError] = useState(null)
+  const [actionError, setActionError] = useState(null)
   const [filter, setFilter] = useState('all')
   const navigate = useNavigate()
 
@@ -27,7 +28,7 @@ export function NewsletterList() {
       .select('*')
       .order('created_at', { ascending: false })
       .then(({ data, error: fetchError }) => {
-        if (fetchError) setError(fetchError.message)
+        if (fetchError) setLoadError(fetchError.message)
         else setIssues(data)
       })
   }, [])
@@ -48,7 +49,7 @@ export function NewsletterList() {
       .select('id')
       .single()
     if (insertError) {
-      setError(insertError.message)
+      setActionError(`Couldn't duplicate that newsletter (${insertError.message}).`)
       return
     }
     navigate(`/admin/newsletter/${data.id}`)
@@ -58,9 +59,10 @@ export function NewsletterList() {
     event.preventDefault()
     event.stopPropagation()
     if (!window.confirm(`Permanently delete "${issue.subject || 'Untitled newsletter'}"? This can't be undone.`)) return
+    setActionError(null)
     const { error: deleteError } = await supabase.from('newsletter_sends').delete().eq('id', issue.id)
     if (deleteError) {
-      setError(deleteError.message)
+      setActionError(`Couldn't delete that newsletter (${deleteError.message}).`)
       return
     }
     setIssues((prev) => prev.filter((i) => i.id !== issue.id))
@@ -72,8 +74,9 @@ export function NewsletterList() {
     <div>
       <PageHeader topic="Admin" title="Newsletter Overview" />
 
-      {error && <p className="text-sm text-pink-dwarf">Couldn't load newsletters ({error}).</p>}
-      {!error && !issues && <p className="text-sm text-wormhole">Loading...</p>}
+      {loadError && <p className="text-sm text-pink-dwarf">Couldn't load newsletters ({loadError}).</p>}
+      {actionError && <p className="text-sm text-pink-dwarf">{actionError}</p>}
+      {!loadError && !issues && <p className="text-sm text-wormhole">Loading...</p>}
 
       {issues && (
         <>
