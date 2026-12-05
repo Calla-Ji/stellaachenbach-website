@@ -1,4 +1,5 @@
 import checklistSvg from '@material-design-icons/svg/round/checklist.svg?raw'
+import collectionsSvg from '@material-design-icons/svg/round/collections.svg?raw'
 import boldSvg from '@material-design-icons/svg/round/format_bold.svg?raw'
 import italicSvg from '@material-design-icons/svg/round/format_italic.svg?raw'
 import bulletedSvg from '@material-design-icons/svg/round/format_list_bulleted.svg?raw'
@@ -8,12 +9,17 @@ import horizontalRuleSvg from '@material-design-icons/svg/round/horizontal_rule.
 import imageSvg from '@material-design-icons/svg/round/image.svg?raw'
 import linkSvg from '@material-design-icons/svg/round/link.svg?raw'
 import looksTwoSvg from '@material-design-icons/svg/round/looks_two.svg?raw'
+import looks3Svg from '@material-design-icons/svg/round/looks_3.svg?raw'
+import looks4Svg from '@material-design-icons/svg/round/looks_4.svg?raw'
 import smartButtonSvg from '@material-design-icons/svg/round/smart_button.svg?raw'
 import youtubeSvg from '@material-design-icons/svg/round/smart_display.svg?raw'
+import tableSvg from '@material-design-icons/svg/round/table_chart.svg?raw'
+import unfoldMoreSvg from '@material-design-icons/svg/round/unfold_more.svg?raw'
 import { extractYoutubeId } from '../../lib/tiptap/newsletterExtensions'
 
 const ICONS = {
   checklist: checklistSvg,
+  collections: collectionsSvg,
   format_bold: boldSvg,
   format_italic: italicSvg,
   format_list_bulleted: bulletedSvg,
@@ -22,9 +28,13 @@ const ICONS = {
   link: linkSvg,
   image: imageSvg,
   looks_two: looksTwoSvg,
+  looks_3: looks3Svg,
+  looks_4: looks4Svg,
   horizontal_rule: horizontalRuleSvg,
   smart_button: smartButtonSvg,
   smart_display: youtubeSvg,
+  table_chart: tableSvg,
+  unfold_more: unfoldMoreSvg,
 }
 
 const BUTTON_CLASS =
@@ -54,10 +64,7 @@ function ToolbarButton({ active, onClick, title, icon }) {
   )
 }
 
-// Only buttons for exactly what newsletterEditorExtensions supports — no
-// underline/strikethrough/table/gallery/details buttons like the blog post
-// toolbar has, since none of those extensions are loaded here.
-export function NewsletterToolbar({ editor, onInsertImage }) {
+export function NewsletterToolbar({ editor, onInsertImage, onInsertGallery }) {
   if (!editor) return null
 
   function insertButton() {
@@ -79,6 +86,24 @@ export function NewsletterToolbar({ editor, onInsertImage }) {
     editor.chain().focus().insertContent({ type: 'youtubeLink', attrs: { videoId } }).run()
   }
 
+  function insertTable() {
+    editor.chain().focus().insertTable({ rows: 3, cols: 3, withHeaderRow: true }).run()
+  }
+
+  function insertCallout() {
+    editor
+      .chain()
+      .focus()
+      .insertContent({
+        type: 'details',
+        content: [
+          { type: 'detailsSummary', content: [{ type: 'text', text: 'Summary' }] },
+          { type: 'detailsContent', content: [{ type: 'paragraph' }] },
+        ],
+      })
+      .run()
+  }
+
   return (
     <div className="sticky top-4 z-20 flex w-12 shrink-0 flex-col items-center gap-1.5 self-start rounded-[8px] border border-neutron bg-supernova p-1.5">
       <ToolbarButton title="Bold" icon="format_bold" active={editor.isActive('bold')} onClick={() => editor.chain().focus().toggleBold().run()} />
@@ -86,12 +111,20 @@ export function NewsletterToolbar({ editor, onInsertImage }) {
 
       <div className="h-px w-full bg-neutron" />
 
-      <ToolbarButton
-        title="Heading"
-        icon="looks_two"
-        active={editor.isActive('heading', { level: 2 })}
-        onClick={() => editor.chain().focus().toggleHeading({ level: 2 }).run()}
-      />
+      {/* Circled-number icons stand in for heading levels — tooltip spells out "Heading N". */}
+      {[
+        [2, 'looks_two'],
+        [3, 'looks_3'],
+        [4, 'looks_4'],
+      ].map(([level, icon]) => (
+        <ToolbarButton
+          key={level}
+          title={`Heading ${level}`}
+          icon={icon}
+          active={editor.isActive('heading', { level })}
+          onClick={() => editor.chain().focus().toggleHeading({ level }).run()}
+        />
+      ))}
 
       <div className="h-px w-full bg-neutron" />
 
@@ -135,6 +168,13 @@ export function NewsletterToolbar({ editor, onInsertImage }) {
         }}
       />
       <ToolbarButton title="Image" icon="image" onClick={onInsertImage} />
+      <ToolbarButton title="Gallery (multiple images side by side)" icon="collections" onClick={onInsertGallery} />
+      <ToolbarButton title="Table" icon="table_chart" onClick={insertTable} />
+      <ToolbarButton
+        title="Callout box (always fully visible once emailed — email can't run the JavaScript a real collapsible needs)"
+        icon="unfold_more"
+        onClick={insertCallout}
+      />
       <ToolbarButton title="Button with a link" icon="smart_button" onClick={insertButton} />
       <ToolbarButton title="YouTube video (thumbnail + link — can't play in email)" icon="smart_display" onClick={insertYoutube} />
     </div>

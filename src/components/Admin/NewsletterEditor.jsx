@@ -10,6 +10,7 @@ import { newsletterEditorExtensions } from '../../lib/tiptap/newsletterExtension
 import { PageHeader } from '../PageHeader'
 import { NewsletterPreview } from './NewsletterPreview'
 import { NewsletterToolbar } from './NewsletterToolbar'
+import { TableBubbleMenu } from './TableBubbleMenu'
 
 const AUTOSAVE_DELAY_MS = 1500
 const SAVE_LABELS = { idle: '', saving: 'Saving...', saved: 'Saved', error: "Couldn't save" }
@@ -28,6 +29,7 @@ const STATUS_STYLES = {
 export function NewsletterEditor() {
   const { id } = useParams()
   const fileInputRef = useRef(null)
+  const galleryInputRef = useRef(null)
   const heroFileInputRef = useRef(null)
 
   const [issue, setIssue] = useState(null)
@@ -176,6 +178,22 @@ export function NewsletterEditor() {
     }
   }
 
+  async function handleInsertGallery(event) {
+    const files = Array.from(event.target.files ?? [])
+    event.target.value = ''
+    if (!files.length || !editor) return
+    try {
+      const urls = []
+      for (const file of files) {
+        const flattened = await flattenImageBackground(file, EMAIL_BACKGROUND)
+        urls.push(await uploadPostImage(`newsletter/${id}`, flattened))
+      }
+      editor.chain().focus().insertContent({ type: 'gallery', attrs: { images: urls } }).run()
+    } catch (err) {
+      window.alert(`Image upload failed: ${err.message}`)
+    }
+  }
+
   if (loadError) return <p className="text-sm text-pink-dwarf">Couldn't load this newsletter ({loadError}).</p>
   if (!issue || !editor) return <p className="text-sm text-wormhole">Loading...</p>
 
@@ -252,10 +270,16 @@ export function NewsletterEditor() {
           </div>
 
           <input ref={fileInputRef} type="file" accept="image/*" className="hidden" onChange={handleInsertImage} />
+          <input ref={galleryInputRef} type="file" accept="image/*" multiple className="hidden" onChange={handleInsertGallery} />
 
           <div className="-ml-16 flex w-[calc(100%+4rem)] min-h-[48rem] items-start gap-4">
-            <NewsletterToolbar editor={editor} onInsertImage={() => fileInputRef.current?.click()} />
+            <NewsletterToolbar
+              editor={editor}
+              onInsertImage={() => fileInputRef.current?.click()}
+              onInsertGallery={() => galleryInputRef.current?.click()}
+            />
             <div className="prose-blog min-w-0 flex-1 rounded-[8px] border border-neutron/10 px-6 py-8 text-sm leading-relaxed text-wormhole">
+              <TableBubbleMenu editor={editor} />
               <EditorContent editor={editor} />
             </div>
           </div>

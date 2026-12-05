@@ -450,6 +450,25 @@ body {
   margin: 0 0 0.75rem;
 }
 
+.prose-newsletter h3 {
+  font-family: var(--font-display);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  text-transform: uppercase;
+  color: var(--color-neutron);
+  margin: 0 0 0.75rem;
+}
+
+.prose-newsletter h4 {
+  font-family: var(--font-display);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  color: var(--color-neutron);
+  margin: 0 0 0.75rem;
+}
+
 .prose-newsletter p {
   font-size: 0.9375rem;
   line-height: 1.7;
@@ -483,8 +502,12 @@ body {
   color: var(--color-pink-dwarf);
 }
 
-/* Checklist items (NewsletterTaskItem) render their own checkbox directly,
-   so the native li bullet would just be a redundant second marker. */
+/* Checklist items (NewsletterTaskItem) render their own bordered-square
+   checkbox stand-in directly in body_html (a real <input> styled with
+   accent-color didn't render any color at all in Gmail — see
+   newsletterExtensions.js), so no checkbox-specific rule is needed here;
+   just hiding the native li bullet, which would otherwise be a redundant
+   second marker next to that square. */
 .prose-newsletter .task-list {
   list-style: none;
   padding-left: 0;
@@ -492,11 +515,6 @@ body {
 
 .prose-newsletter .task-list-item {
   list-style: none;
-}
-
-.prose-newsletter .task-list-item input[type='checkbox'] {
-  accent-color: var(--color-pink-dwarf);
-  margin-right: 0.5rem;
 }
 
 .prose-newsletter img {
@@ -511,4 +529,34 @@ body {
   border: none;
   border-top: 1px solid color-mix(in srgb, var(--color-neutron) 15%, transparent);
   margin: 1.5rem 0;
+}
+
+.prose-newsletter .nl-table {
+  width: 100%;
+  margin: 0 0 1rem;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.prose-newsletter .nl-table th,
+.prose-newsletter .nl-table td {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid color-mix(in srgb, var(--color-neutron) 15%, transparent);
+  text-align: left;
+  vertical-align: top;
+}
+
+.prose-newsletter .nl-table th {
+  background-color: var(--color-twinkling);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 0.75rem;
+}
+
+.prose-newsletter .nl-table p {
+  margin: 0;
+}
+
+.prose-newsletter [data-type='detailsContent'] p:last-child {
+  margin-bottom: 0;
 }

@@ -94,6 +94,8 @@ function newsletterEmailHtml(heroImageUrl, subject, bodyHtml, unsubscribeUrl) {
         .force-accent { color: #FF99D8 !important; }
       }
       .nl-content h2 { font-family: 'Geist', Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 700; letter-spacing: 0.3px; text-transform: uppercase; color: #131718; margin: 0 0 12px; }
+      .nl-content h3 { font-family: 'Geist', Helvetica, Arial, sans-serif; font-size: 17px; font-weight: 700; letter-spacing: 0.2px; text-transform: uppercase; color: #131718; margin: 0 0 12px; }
+      .nl-content h4 { font-family: 'Geist', Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 0.2px; color: #131718; margin: 0 0 12px; }
       .nl-content p { font-family: 'Geist', Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.7; color: #131718; margin: 0 0 16px; }
       .nl-content a { color: #131718; text-decoration: underline; }
       .nl-content blockquote { margin: 0 0 16px; padding-left: 16px; border-left: 3px solid #FF99D8; font-style: italic; color: #4E5455; }
@@ -102,6 +104,11 @@ function newsletterEmailHtml(heroImageUrl, subject, bodyHtml, unsubscribeUrl) {
       .nl-content .task-list-item { list-style: none; }
       .nl-content img { max-width: 100%; display: block; border-radius: 4px; margin: 0 0 16px; border: 1px solid rgba(19,23,24,0.1); }
       .nl-content hr { border: none; border-top: 1px solid rgba(19,23,24,0.15); margin: 24px 0; }
+      .nl-content .nl-table { width: 100%; margin: 0 0 16px; border-collapse: collapse; font-family: 'Geist', Helvetica, Arial, sans-serif; font-size: 14px; }
+      .nl-content .nl-table th, .nl-content .nl-table td { padding: 8px 12px; border: 1px solid rgba(19,23,24,0.15); text-align: left; vertical-align: top; }
+      .nl-content .nl-table th { background-color: rgba(19,23,24,0.04); text-transform: uppercase; letter-spacing: 0.04em; font-size: 12px; color: #131718; }
+      .nl-content .nl-table p { margin: 0; }
+      .nl-content [data-type="detailsContent"] p:last-child { margin-bottom: 0; }
     </style>
   </head>
   <body class="force-bg" style="margin:0;padding:0;background-color:#FEE6EA;" bgcolor="#FEE6EA">

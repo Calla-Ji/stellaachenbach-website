@@ -2,6 +2,10 @@ import { mergeAttributes, Node } from '@tiptap/core'
 import { Image } from '@tiptap/extension-image'
 import { ListItem, TaskItem as BaseTaskItem, TaskList as BaseTaskList } from '@tiptap/extension-list'
 import Placeholder from '@tiptap/extension-placeholder'
+import { Table } from '@tiptap/extension-table'
+import TableCell from '@tiptap/extension-table-cell'
+import TableHeader from '@tiptap/extension-table-header'
+import TableRow from '@tiptap/extension-table-row'
 import StarterKit from '@tiptap/starter-kit'
 
 const YOUTUBE_ID_RE = /^[\w-]{11}$/
@@ -99,30 +103,44 @@ const YoutubeLink = Node.create({
   // inline styles outright, so the image fell back to a normal block
   // element below the now-unfilled padded box instead of filling it,
   // producing exactly the large blank gap Stella saw. Since mqdefault
-  // doesn't actually need cropping, the fix is just not adding fragile
-  // CSS on top of an already-correct image.
+  // doesn't actually need cropping, no overlay trick was needed for that.
   //
-  // Dropped the "▶" prefix on the link text too — on a real test send it
-  // rendered as a large colorful emoji glyph rather than a plain triangle.
+  // The play-icon overlay (replacing a separate "Watch on YouTube" text
+  // link) can't reuse that same position:absolute technique for the same
+  // reason it just failed. Email's actual bulletproof way to lay one image
+  // over another is much older: a <td background="..."> with a foreground
+  // <img> centered inside the same cell via align/valign — this has been
+  // the standard email technique for exactly this (banner text/icon over a
+  // photo) since long before CSS positioning was usable in email at all,
+  // because it needs no positioning context whatsoever. background-size is
+  // included for clients that render it (stretches the thumbnail to fill
+  // the fixed-height cell); the plain `background` attribute is the much
+  // older fallback every client honors at minimum.
   renderHTML({ node }) {
     const id = node.attrs.videoId
     const url = `https://www.youtube.com/watch?v=${id}`
+    const thumbnailUrl = `https://img.youtube.com/vi/${id}/mqdefault.jpg`
     return [
-      'div',
-      { 'data-type': 'youtube-link' },
+      'a',
+      { href: url, style: 'display:block;text-decoration:none;margin:0 0 16px;' },
       [
-        'a',
-        { href: url, style: 'display:block;text-decoration:none;margin:0 0 8px;' },
-        ['img', { src: `https://img.youtube.com/vi/${id}/mqdefault.jpg`, alt: 'Video thumbnail', style: 'display:block;width:100%;height:auto;' }],
-      ],
-      [
-        'a',
-        {
-          href: url,
-          style:
-            'display:inline-block;font-family:Geist,Helvetica,Arial,sans-serif;font-weight:700;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#131718;text-decoration:none;',
-        },
-        'Watch on YouTube',
+        'table',
+        { role: 'presentation', width: '100%', cellpadding: '0', cellspacing: '0', style: 'width:100%;' },
+        [
+          'tr',
+          {},
+          [
+            'td',
+            {
+              align: 'center',
+              valign: 'middle',
+              height: '288',
+              background: thumbnailUrl,
+              style: `height:288px;background-image:url('${thumbnailUrl}');background-size:cover;background-position:center;background-repeat:no-repeat;border-radius:4px;`,
+            },
+            ['img', { src: 'https://stellaachenbach.com/brand/play-icon.png', alt: 'Play video', width: '64', height: '64', style: 'display:inline-block;border:0;' }],
+          ],
+        ],
       ],
     ]
   },
@@ -161,34 +179,142 @@ const PinkMarkerListItem = ListItem.extend({
 // Same checklist block as the blog post editor (src/lib/tiptap/
 // extensions.js) — a real <input type="checkbox"> (disabled, so it can't
 // be toggled from inside a sent email, just shows its checked/unchecked
-// state) rather than a text glyph, since any Unicode box/check character
-// risks the same "renders as an unexpected emoji on some platform" problem
-// already hit with the YouTube link's "▶". Checkbox color matches the rest
-// of the site's checkbox styling (accent-color, see .checkbox-pink/
-// .prose-blog .task-list-item input in index.css) — some very old clients
-// may strip the input entirely, which just leaves the text with no marker,
-// a plain fallback rather than a broken one.
+// state).
+//
+// First attempt used a real <input type="checkbox"> styled with
+// accent-color — same failure mode as object-fit/position/::marker before
+// it: accent-color is modern CSS and Gmail doesn't render it, so the
+// checkbox showed with no pink at all. Replaced with a plain bordered
+// span standing in for the box — border-color and background-color are
+// about as old and universally supported as CSS gets, so there's nothing
+// left for a client to selectively ignore. No Unicode check/box glyph
+// either, after the YouTube link's "▶" rendered as an unexpected emoji —
+// filled-vs-empty square communicates checked state without needing a
+// character at all.
+const CHECKBOX_BASE_STYLE = 'display:inline-block;width:14px;height:14px;margin-right:8px;vertical-align:middle;border:2px solid #FF99D8;border-radius:2px;'
 const NewsletterTaskItem = BaseTaskItem.extend({
   renderHTML({ node, HTMLAttributes }) {
+    const boxStyle = `${CHECKBOX_BASE_STYLE}background-color:${node.attrs.checked ? '#FF99D8' : 'transparent'};`
     return [
       'li',
       mergeAttributes(HTMLAttributes, { 'data-checked': node.attrs.checked }),
-      ['label', {}, ['input', { type: 'checkbox', disabled: 'disabled', checked: node.attrs.checked ? 'checked' : null, style: 'accent-color:#FF99D8;margin-right:8px;' }]],
+      ['span', { style: boxStyle }],
       ['span', { style: 'color:#131718;' }, 0],
     ]
   },
 })
 
+// Multiple images side by side — the blog editor's Gallery achieves this
+// with a plain CSS grid div, which isn't reliable in email (same class of
+// problem as flex/position everywhere else in this file). A real <table>
+// with one <td> per image is the one layout mechanism that's always worked
+// in email (it predates CSS entirely), so this stores the image URLs as a
+// plain attribute array (an atom node, not real child nodes) and builds the
+// row by hand in renderHTML — simpler and more reliable than trying to
+// route a dynamic number of per-image cells through ProseMirror's generic
+// single content-hole mechanism.
+const Gallery = Node.create({
+  name: 'gallery',
+  group: 'block',
+  atom: true,
+  addAttributes() {
+    return { images: { default: [] } }
+  },
+  parseHTML() {
+    return [{ tag: 'table[data-type="gallery"]' }]
+  },
+  renderHTML({ node }) {
+    const images = node.attrs.images || []
+    const cellWidth = `${Math.floor(100 / Math.max(images.length, 1))}%`
+    return [
+      'table',
+      { 'data-type': 'gallery', role: 'presentation', width: '100%', cellpadding: '0', cellspacing: '0', style: 'width:100%;margin:0 0 16px;' },
+      [
+        'tr',
+        {},
+        ...images.map((src) => [
+          'td',
+          { width: cellWidth, valign: 'top', style: 'padding:0 4px;' },
+          ['img', { src, alt: '', style: 'display:block;width:100%;height:auto;border-radius:4px;border:1px solid rgba(19,23,24,0.1);' }],
+        ]),
+      ],
+    ]
+  },
+  addNodeView() {
+    return ({ node }) => {
+      const dom = document.createElement('div')
+      dom.contentEditable = 'false'
+      dom.style.cssText = 'display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px;margin:8px 0;'
+      ;(node.attrs.images || []).forEach((src) => {
+        const img = document.createElement('img')
+        img.src = src
+        img.style.cssText = 'display:block;width:100%;height:auto;border-radius:4px;'
+        dom.appendChild(img)
+      })
+      return { dom }
+    }
+  },
+})
+
+// A styled "callout" block for calling out a side note — modeled on the
+// blog editor's collapsible Details/DetailsSummary/DetailsContent, but it
+// can't actually collapse here: that feature depends on JavaScript (a click
+// listener BlogPost.jsx attaches after the page loads) to toggle it open and
+// closed, and email cannot run JavaScript at all — a harder, more total
+// restriction than even the video limitation. So this renders the summary
+// and content both always visible, in the editor and in the sent email
+// alike, styled as a bordered box rather than implying an interaction that
+// doesn't exist once it's actually emailed.
+const Callout = Node.create({
+  name: 'details',
+  group: 'block',
+  content: 'detailsSummary detailsContent',
+  parseHTML() {
+    return [{ tag: 'div[data-type="details"]' }]
+  },
+  renderHTML() {
+    return ['div', { 'data-type': 'details', style: 'border:1px solid rgba(19,23,24,0.15);border-radius:4px;margin:0 0 16px;overflow:hidden;' }, 0]
+  },
+})
+
+const CalloutSummary = Node.create({
+  name: 'detailsSummary',
+  content: 'inline*',
+  parseHTML() {
+    return [{ tag: 'p[data-type="detailsSummary"]' }]
+  },
+  renderHTML() {
+    return [
+      'p',
+      {
+        'data-type': 'detailsSummary',
+        style:
+          'margin:0;padding:12px 16px;background-color:rgba(19,23,24,0.04);font-family:Geist,Helvetica,Arial,sans-serif;font-weight:700;font-size:13px;letter-spacing:0.5px;text-transform:uppercase;color:#131718;',
+      },
+      0,
+    ]
+  },
+})
+
+const CalloutContent = Node.create({
+  name: 'detailsContent',
+  content: 'block+',
+  parseHTML() {
+    return [{ tag: 'div[data-type="detailsContent"]' }]
+  },
+  renderHTML() {
+    return ['div', { 'data-type': 'detailsContent', style: 'padding:16px;' }, 0]
+  },
+})
+
 // Deliberately restricted compared to the blog post editor's extension set
 // (src/lib/tiptap/extensions.js) — only block types that actually render
-// reliably across email clients: paragraphs, one heading level, bold/
-// italic, links, blockquotes, images, lists (including checklists),
-// dividers, plus the two custom nodes above (button, YouTube-as-thumbnail).
-// No tables, galleries, or collapsible sections — none of those survive
-// real email HTML, confirmed repeatedly while building the confirmation
-// email. A single fixed heading level (rather than the blog's 2/3/4) and no
-// font/color controls at all, matching "my aesthetics, hardcoded" — this is
-// a content editor within a brand-locked template, not a design tool.
+// reliably across email clients: paragraphs, headings, bold/italic, links,
+// blockquotes, images, lists (including checklists), dividers, tables,
+// multi-image galleries, a callout box, plus the two custom nodes above
+// (button, YouTube-as-thumbnail). No font/color controls at all, matching
+// "my aesthetics, hardcoded" — this is a content editor within a
+// brand-locked template, not a design tool.
 export const newsletterEditorExtensions = [
   StarterKit.configure({
     codeBlock: false,
@@ -196,12 +322,20 @@ export const newsletterEditorExtensions = [
     strike: false,
     underline: false,
     listItem: false,
-    heading: { levels: [2] },
+    heading: { levels: [2, 3, 4] },
   }),
   PinkMarkerListItem,
   BaseTaskList.configure({ HTMLAttributes: { class: 'task-list' } }),
   NewsletterTaskItem.configure({ nested: true, HTMLAttributes: { class: 'task-list-item' } }),
   Image,
+  Table.configure({ resizable: false, HTMLAttributes: { class: 'nl-table' } }),
+  TableRow,
+  TableHeader,
+  TableCell,
+  Gallery,
+  Callout,
+  CalloutSummary,
+  CalloutContent,
   CtaButton,
   YoutubeLink,
   Placeholder.configure({ placeholder: 'Write your newsletter...' }),
