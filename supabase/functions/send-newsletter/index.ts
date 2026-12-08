@@ -157,7 +157,12 @@ function newsletterEmailHtml(heroImageUrl, subject, bodyHtml, unsubscribeUrl) {
               </td>
             </tr>
             <tr>
-              <td bgcolor="#FEE6EA" class="force-bg" style="padding:24px 24px 0;border-top:1px solid rgba(19,23,24,0.15);background-color:#FEE6EA;">
+              <td bgcolor="#FEE6EA" class="force-bg" style="padding:0 24px;background-color:#FEE6EA;">
+                <div style="border-top:1px solid rgba(19,23,24,0.15);font-size:0;line-height:0;">&nbsp;</div>
+              </td>
+            </tr>
+            <tr>
+              <td bgcolor="#FEE6EA" class="force-bg" style="padding:24px 24px 0;background-color:#FEE6EA;">
                 <img src="https://stellaachenbach.com/brand/wordmark-email.png" width="200" height="14" alt="Stella Achenbach" style="display:block;border:0;margin-bottom:16px;" />
                 <p style="${fontStyle}margin:0 0 12px;font-size:11px;letter-spacing:0.5px;text-transform:uppercase;line-height:1.8;">
                   <a href="${SITE_URL}/" class="force-text" style="${fontStyle}color:#131718;text-decoration:none;">Website</a>&nbsp;&middot;&nbsp;<a href="${SITE_URL}/blog" class="force-text" style="${fontStyle}color:#131718;text-decoration:none;">Blog</a>&nbsp;&middot;&nbsp;${socialLinksHtml}

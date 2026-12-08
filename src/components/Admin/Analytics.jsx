@@ -120,7 +120,7 @@ export function Analytics() {
 
       <div className="mb-10 flex justify-end">
         <a href="https://analytics.google.com/" target="_blank" rel="noopener noreferrer" className={buttonClasses('dark')}>
-          Open Google Analytics ↗
+          Open Google Analytics
         </a>
       </div>
 
