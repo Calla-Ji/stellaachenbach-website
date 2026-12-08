@@ -25,6 +25,21 @@ function jsonResponse(body, status = 200) {
   return new Response(JSON.stringify(body), { status, headers: { ...CORS_HEADERS, 'Content-Type': 'application/json' } })
 }
 
+// Routes every link inside the TipTap-authored body (CTA buttons, inline
+// marks, the YouTube thumbnail) through track-click before it reaches the
+// real target, so /admin/analytics can show a click count per send. Safe as
+// a plain regex here, unlike arbitrary HTML, because body_html only ever
+// contains NewsletterEditor's own rendered output — never third-party input.
+// The wrapper's own social/site/unsubscribe links live outside body_html
+// (added separately in newsletterEmailHtml) and are intentionally left
+// untracked.
+function trackLinks(bodyHtml, sendId) {
+  return bodyHtml.replace(/href="([^"]+)"/g, (match, href) => {
+    const trackedUrl = `${Deno.env.get('SUPABASE_URL')}/functions/v1/track-click?send=${sendId}&url=${encodeURIComponent(href)}`
+    return `href="${trackedUrl}"`
+  })
+}
+
 function escapeHtml(value) {
   return String(value ?? '')
     .replace(/&/g, '&amp;')
@@ -196,6 +211,8 @@ Deno.serve(async (req) => {
 
   await supabase.from('newsletter_sends').update({ status: 'sending' }).eq('id', issueId)
 
+  const trackedBodyHtml = trackLinks(issue.body_html, issueId)
+
   // One-by-one rather than Resend's batch endpoint — simplest option, fine
   // at current list sizes (low hundreds at most); worth revisiting for
   // Resend's /emails/batch endpoint if the active list grows enough that a
@@ -204,7 +221,7 @@ Deno.serve(async (req) => {
   let failedCount = 0
   for (const recipient of recipients) {
     const unsubscribeUrl = `${Deno.env.get('SUPABASE_URL')}/functions/v1/unsubscribe?token=${recipient.unsubscribe_token}`
-    const html = newsletterEmailHtml(issue.hero_image_url, issue.subject, issue.body_html, unsubscribeUrl)
+    const html = newsletterEmailHtml(issue.hero_image_url, issue.subject, trackedBodyHtml, unsubscribeUrl)
     const resendRes = await fetch('https://api.resend.com/emails', {
       method: 'POST',
       headers: {

@@ -6,6 +6,7 @@ import { supabase } from '../../lib/supabaseClient'
 const TABS = [
   { to: '/admin', label: 'Post Overview', end: true },
   { to: '/admin/posts/new', label: 'New Post' },
+  { to: '/admin/analytics', label: 'Analytics' },
   { to: '/admin/subscribers', label: 'Subscribers' },
   { to: '/admin/newsletter', label: 'Newsletter Overview', end: true },
   { to: '/admin/newsletter/new', label: 'New Newsletter' },

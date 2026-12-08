@@ -4,6 +4,7 @@ import { ADMIN_EMAIL } from '../../lib/adminConfig'
 import { supabase } from '../../lib/supabaseClient'
 import { LoadingScreen } from '../LoadingScreen'
 import { AdminLayout } from './AdminLayout'
+import { Analytics } from './Analytics'
 import { AdminLogin } from './AdminLogin'
 import { NewNewsletterRedirect } from './NewNewsletterRedirect'
 import { NewPostRedirect } from './NewPostRedirect'
@@ -53,6 +54,7 @@ export default function AdminApp() {
         <Route path="/admin" element={<PostList />} />
         <Route path="/admin/posts/new" element={<NewPostRedirect />} />
         <Route path="/admin/posts/:id" element={<PostEditor />} />
+        <Route path="/admin/analytics" element={<Analytics />} />
         <Route path="/admin/subscribers" element={<SubscriberList />} />
         <Route path="/admin/newsletter" element={<NewsletterList />} />
         <Route path="/admin/newsletter/new" element={<NewNewsletterRedirect />} />

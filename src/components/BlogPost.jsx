@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useParams } from 'react-router-dom'
 import { getBlogPost } from '../lib/blogApi'
 import { splitCategoryFromTitle } from '../lib/postTitle'
+import { supabase } from '../lib/supabaseClient'
 import { useDocumentMeta } from '../lib/useDocumentMeta'
 import { BlogHero } from './BlogHero'
 import { LoadingScreen } from './LoadingScreen'
@@ -36,7 +37,14 @@ export function BlogPost() {
     setPost(null)
     setError(null)
     getBlogPost(slug)
-      .then((data) => setPost(data))
+      .then((data) => {
+        setPost(data)
+        // Fire-and-forget, anonymous (no cookie/visitor ID) — getBlogPost
+        // only ever resolves for a published post, so no status check is
+        // needed here. Errors are swallowed; a missed view log shouldn't
+        // affect the reading experience.
+        supabase.from('post_views').insert({ post_id: data.id, path: `/blog/${slug}`, referrer: document.referrer || null }).then(() => {})
+      })
       .catch((err) => setError(err.message))
   }, [slug])
 

@@ -26,3 +26,8 @@ verify_jwt = false
 # happens inside the function itself.
 [functions.send-newsletter]
 verify_jwt = false
+
+# Clicked straight from a newsletter link in an email client — same reasoning
+# as unsubscribe/confirm-subscriber, no Authorization header to verify.
+[functions.track-click]
+verify_jwt = false

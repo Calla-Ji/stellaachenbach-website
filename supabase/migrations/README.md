@@ -18,6 +18,7 @@ Applied in order, `0001` first. Each file is self-contained and safe to re-run (
 | `0010_newsletter_drafts.sql` | Repurposes `newsletter_sends` from a pure send-event log into also holding the draft itself before it's ever sent (`body_json`, `body_html`, proper timestamps, a `status` check constraint covering `draft`/`sending`/`sent`/`failed`). |
 | `0011_newsletter_hero_image.sql` | Adds `hero_image_url` to `newsletter_sends` — a dedicated hero image slot, separate from one inserted into the body content. |
 | `0012_send_log_cascade.sql` | Bugfix — `send_log`'s foreign key to `newsletter_sends` had no `ON DELETE` behavior, so deleting a sent newsletter was blocked by its own per-recipient tracking rows. Now cascades. |
+| `0013_analytics.sql` | `post_views` (public insert, admin select) and `newsletter_clicks` (admin select only — written by the `track-click` Edge Function via the service_role key) for the admin `/admin/analytics` page. No cookies/visitor ID/PII, separate from the existing consent-gated GA tag. |
 
 ## Adding a new migration
 
