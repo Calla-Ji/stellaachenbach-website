@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { useParams } from 'react-router-dom'
+import { useParams, useSearchParams } from 'react-router-dom'
 import { getBlogPost } from '../lib/blogApi'
 import { splitCategoryFromTitle } from '../lib/postTitle'
 import { supabase } from '../lib/supabaseClient'
@@ -29,6 +29,7 @@ const YOUTUBE_ID_RE = /^[\w-]{11}$/
 //   actual click-to-collapse toggle
 export function BlogPost() {
   const { slug } = useParams()
+  const [searchParams] = useSearchParams()
   const [post, setPost] = useState(null)
   const [error, setError] = useState(null)
   const contentRef = useRef(null)
@@ -42,10 +43,17 @@ export function BlogPost() {
         // Fire-and-forget, anonymous (no cookie/visitor ID) — getBlogPost
         // only ever resolves for a published post, so no status check is
         // needed here. Errors are swallowed; a missed view log shouldn't
-        // affect the reading experience.
-        supabase.from('post_views').insert({ post_id: data.id, path: `/blog/${slug}`, referrer: document.referrer || null }).then(() => {})
+        // affect the reading experience. Links inside a test-send newsletter
+        // (see send-newsletter's trackLinks) carry ?preview=1 so clicking
+        // "Read Now" while previewing doesn't inflate the real view count.
+        if (searchParams.get('preview') !== '1') {
+          supabase.from('post_views').insert({ post_id: data.id, path: `/blog/${slug}`, referrer: document.referrer || null }).then(() => {})
+        }
       })
       .catch((err) => setError(err.message))
+    // searchParams is only read once, at insert-time, to decide whether to
+    // log this load — it shouldn't itself trigger a full post reload.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [slug])
 
   useEffect(() => {

@@ -33,11 +33,25 @@ function jsonResponse(body, status = 200) {
 // The wrapper's own social/site/unsubscribe links live outside body_html
 // (added separately in newsletterEmailHtml) and are intentionally left
 // untracked.
-// sendId is omitted (not just empty) for test sends, so a preview click
-// logs with no send_id rather than inflating the real issue's click count.
-function trackLinks(bodyHtml, sendId) {
+// sendId is omitted (not just empty) for test sends, so a preview click logs
+// with no send_id rather than inflating the real issue's click count.
+// linkParams additionally tags each link's real (post-redirect) target —
+// test sends add preview=1, which BlogPost.jsx reads to skip logging a
+// post_views row, so clicking "Read Now" while proofreading a test doesn't
+// inflate the real view count either.
+function trackLinks(bodyHtml, sendId, linkParams = {}) {
   return bodyHtml.replace(/href="([^"]+)"/g, (match, href) => {
-    const params = new URLSearchParams({ url: href })
+    let target = href
+    if (Object.keys(linkParams).length) {
+      try {
+        const targetUrl = new URL(href)
+        Object.entries(linkParams).forEach(([key, value]) => targetUrl.searchParams.set(key, value))
+        target = targetUrl.toString()
+      } catch {
+        // Not an absolute URL (e.g. a stray mailto: link) — leave as-is.
+      }
+    }
+    const params = new URLSearchParams({ url: target })
     if (sendId) params.set('send', sendId)
     const trackedUrl = `${Deno.env.get('SUPABASE_URL')}/functions/v1/track-click?${params.toString()}`
     return `href="${trackedUrl}"`
@@ -215,7 +229,7 @@ Deno.serve(async (req) => {
   // on an already-sent issue, so it doubles as a "see exactly what went out"
   // check after the fact.
   if (test) {
-    const trackedBodyHtml = trackLinks(issue.body_html, null)
+    const trackedBodyHtml = trackLinks(issue.body_html, null, { preview: '1' })
     const html = newsletterEmailHtml(issue.hero_image_url, issue.subject, trackedBodyHtml, `${SITE_URL}/blog`)
     const resendRes = await fetch('https://api.resend.com/emails', {
       method: 'POST',
