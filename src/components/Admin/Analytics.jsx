@@ -6,8 +6,10 @@ import { formatDate } from '../../lib/formatDate'
 import { supabase } from '../../lib/supabaseClient'
 import { PageHeader } from '../PageHeader'
 
-const CHART_DAYS = 30
-const VIEWS_WINDOW_DAYS = 90
+// post_views rows are never deleted, so any of these is just how far back
+// the page queries/charts — not a retention limit on the underlying data.
+const RANGE_OPTIONS = [30, 90, 180, 365]
+const DEFAULT_RANGE_DAYS = 90
 const TOP_POSTS_LIMIT = 10
 const RECENT_SENDS_LIMIT = 10
 
@@ -42,6 +44,7 @@ function ChartTooltip({ active, payload, label }) {
 }
 
 export function Analytics() {
+  const [rangeDays, setRangeDays] = useState(DEFAULT_RANGE_DAYS)
   const [posts, setPosts] = useState(null)
   const [postViews, setPostViews] = useState(null)
   const [sends, setSends] = useState(null)
@@ -49,7 +52,8 @@ export function Analytics() {
   const [error, setError] = useState(null)
 
   useEffect(() => {
-    const sinceIso = new Date(Date.now() - VIEWS_WINDOW_DAYS * 24 * 60 * 60 * 1000).toISOString()
+    setPostViews(null)
+    const sinceIso = new Date(Date.now() - rangeDays * 24 * 60 * 60 * 1000).toISOString()
 
     Promise.all([
       supabase.from('posts').select('id, title, slug, arweave_tx_id').is('deleted_at', null),
@@ -67,7 +71,7 @@ export function Analytics() {
       setSends(sendsRes.data)
       setClicks(clicksRes.data)
     })
-  }, [])
+  }, [rangeDays])
 
   const loaded = posts && postViews && sends && clicks
 
@@ -76,13 +80,13 @@ export function Analytics() {
 
   const postsById = new Map(posts.map((p) => [p.id, p]))
 
-  // Daily counts for the chart window, zero-filled so a quiet day shows as a
-  // real dip rather than a gap.
+  // Daily counts across the whole selected range, zero-filled so a quiet day
+  // shows as a real dip rather than a gap.
   const chartStart = new Date()
   chartStart.setHours(0, 0, 0, 0)
-  chartStart.setDate(chartStart.getDate() - (CHART_DAYS - 1))
+  chartStart.setDate(chartStart.getDate() - (rangeDays - 1))
   const dailyCounts = new Map()
-  for (let i = 0; i < CHART_DAYS; i++) {
+  for (let i = 0; i < rangeDays; i++) {
     const d = new Date(chartStart)
     d.setDate(d.getDate() + i)
     dailyCounts.set(dayKey(d), 0)
@@ -92,9 +96,11 @@ export function Analytics() {
     if (dailyCounts.has(key)) dailyCounts.set(key, dailyCounts.get(key) + 1)
   })
   const chartData = [...dailyCounts.entries()].map(([key, views]) => ({ key, label: shortLabel(key), views }))
-  const viewsLast30 = chartData.reduce((sum, d) => sum + d.views, 0)
+  // Keeps roughly 10 labeled ticks regardless of range length, instead of
+  // cramming 365 labels on a year view.
+  const tickInterval = Math.max(0, Math.ceil(chartData.length / 10) - 1)
 
-  // Top posts by view count within the fetched (90-day) window.
+  // Top posts by view count within the selected range.
   const viewCountsByPost = new Map()
   postViews.forEach((v) => {
     if (!v.post_id) return
@@ -118,26 +124,39 @@ export function Analytics() {
     <div>
       <PageHeader topic="Admin" title="Analytics" description="Blog-specific metrics — general traffic lives in Google Analytics." />
 
-      <div className="mb-10 flex justify-end">
+      <div className="mb-10 flex flex-wrap items-center justify-between gap-3">
+        <div className="flex gap-1">
+          {RANGE_OPTIONS.map((days) => (
+            <button
+              key={days}
+              type="button"
+              onClick={() => setRangeDays(days)}
+              className={`font-display rounded-[4px] border px-3 py-1 text-xs uppercase tracking-[0.1em] transition-colors ${
+                rangeDays === days ? 'border-neutron bg-neutron text-supernova' : 'border-neutron/20 text-wormhole hover:border-neutron/40'
+              }`}
+            >
+              {days}d
+            </button>
+          ))}
+        </div>
         <a href="https://analytics.google.com/" target="_blank" rel="noopener noreferrer" className={buttonClasses('dark')}>
           Open Google Analytics
         </a>
       </div>
 
-      <div className="mb-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
-        <StatTile label={`Views, last ${CHART_DAYS}d`} value={viewsLast30} />
-        <StatTile label="Views, 90d window" value={postViews.length} />
+      <div className="mb-10 grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <StatTile label={`Views, last ${rangeDays}d`} value={postViews.length} />
         <StatTile label="Last send clicks" value={mostRecentClickRate === null ? mostRecentClicks : `${mostRecentClicks} (${mostRecentClickRate}%)`} />
         <StatTile label="Posts archived" value={`${archivedCount} / ${posts.length}`} />
       </div>
 
       <div className="mb-10">
-        <h2 className="font-display mb-4 text-sm uppercase tracking-[0.15em] text-neutron">Post views — last {CHART_DAYS} days</h2>
+        <h2 className="font-display mb-4 text-sm uppercase tracking-[0.15em] text-neutron">Post views — last {rangeDays} days</h2>
         <div className="h-64 rounded-[8px] border border-neutron/10 p-4">
           <ResponsiveContainer width="100%" height="100%">
             <LineChart data={chartData} margin={{ top: 8, right: 8, left: 0, bottom: 0 }}>
               <CartesianGrid vertical={false} stroke="#131718" strokeOpacity={0.08} />
-              <XAxis dataKey="label" interval={4} tick={{ fontSize: 11, fill: '#4E5455' }} axisLine={{ stroke: '#131718', strokeOpacity: 0.15 }} tickLine={false} />
+              <XAxis dataKey="label" interval={tickInterval} tick={{ fontSize: 11, fill: '#4E5455' }} axisLine={{ stroke: '#131718', strokeOpacity: 0.15 }} tickLine={false} />
               <YAxis allowDecimals={false} width={28} tick={{ fontSize: 11, fill: '#4E5455' }} axisLine={false} tickLine={false} />
               <Tooltip content={<ChartTooltip />} />
               <Line type="monotone" dataKey="views" stroke="#131718" strokeWidth={2} dot={false} activeDot={{ r: 4, fill: '#131718' }} />
@@ -147,7 +166,7 @@ export function Analytics() {
       </div>
 
       <div className="mb-10">
-        <h2 className="font-display mb-4 text-sm uppercase tracking-[0.15em] text-neutron">Top posts (90 days)</h2>
+        <h2 className="font-display mb-4 text-sm uppercase tracking-[0.15em] text-neutron">Top posts ({rangeDays} days)</h2>
         <div className="divide-y divide-neutron/10 rounded-[8px] border border-neutron/10">
           {topPosts.length === 0 && <p className="px-5 py-6 text-sm text-wormhole">No views logged yet.</p>}
           {topPosts.map(({ post, count }) => (

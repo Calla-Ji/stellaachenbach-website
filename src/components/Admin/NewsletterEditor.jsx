@@ -40,6 +40,8 @@ export function NewsletterEditor() {
   const [saveState, setSaveState] = useState('idle')
   const [sendState, setSendState] = useState('idle') // idle | working | error
   const [sendMessage, setSendMessage] = useState('')
+  const [testState, setTestState] = useState('idle') // idle | working | error
+  const [testMessage, setTestMessage] = useState('')
   const [activeCount, setActiveCount] = useState(null)
   const [contentVersion, setContentVersion] = useState(0)
 
@@ -150,6 +152,34 @@ export function NewsletterEditor() {
     setSendMessage(`Sent to ${data.recipientCount} subscriber${data.recipientCount === 1 ? '' : 's'}.`)
   }
 
+  async function handleSendTest() {
+    if (!subject.trim()) {
+      setTestState('error')
+      setTestMessage('Give it a subject before sending a test.')
+      return
+    }
+    setTestState('working')
+    setTestMessage('')
+    const { error } = await save()
+    if (error) {
+      setTestState('error')
+      setTestMessage(error.message)
+      return
+    }
+    const { error: fnError } = await supabase.functions.invoke('send-newsletter', { body: { issueId: id, test: true } })
+    if (fnError) {
+      const serverMessage = await fnError.context
+        ?.json()
+        .then((body) => body?.error)
+        .catch(() => null)
+      setTestState('error')
+      setTestMessage(serverMessage || 'Something went wrong — try again in a moment.')
+      return
+    }
+    setTestState('idle')
+    setTestMessage('Test sent to your inbox.')
+  }
+
   async function handleHeroUpload(event) {
     const file = event.target.files?.[0]
     event.target.value = ''
@@ -235,9 +265,18 @@ export function NewsletterEditor() {
               <span className={`text-xs ${sendState === 'error' ? 'text-pink-dwarf' : 'text-wormhole'}`}>{sendMessage}</span>
             </span>
           )}
+          {testMessage && (
+            <span className="flex items-center gap-2">
+              <span className="text-wormhole/40">|</span>
+              <span className={`text-xs ${testState === 'error' ? 'text-pink-dwarf' : 'text-wormhole'}`}>{testMessage}</span>
+            </span>
+          )}
         </div>
 
         <div className="flex flex-wrap items-center justify-end gap-2">
+          <button type="button" onClick={handleSendTest} disabled={testState === 'working'} className={buttonClasses('light')}>
+            {testState === 'working' ? 'Sending test...' : 'Send test to yourself'}
+          </button>
           {!sent && (
             <button type="button" onClick={handleSend} disabled={sendState === 'working'} className={buttonClasses('dark')}>
               {sendState === 'working' ? 'Sending...' : `Send to ${activeCount ?? '...'} subscriber${activeCount === 1 ? '' : 's'}`}

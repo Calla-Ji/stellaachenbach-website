@@ -33,9 +33,13 @@ function jsonResponse(body, status = 200) {
 // The wrapper's own social/site/unsubscribe links live outside body_html
 // (added separately in newsletterEmailHtml) and are intentionally left
 // untracked.
+// sendId is omitted (not just empty) for test sends, so a preview click
+// logs with no send_id rather than inflating the real issue's click count.
 function trackLinks(bodyHtml, sendId) {
   return bodyHtml.replace(/href="([^"]+)"/g, (match, href) => {
-    const trackedUrl = `${Deno.env.get('SUPABASE_URL')}/functions/v1/track-click?send=${sendId}&url=${encodeURIComponent(href)}`
+    const params = new URLSearchParams({ url: href })
+    if (sendId) params.set('send', sendId)
+    const trackedUrl = `${Deno.env.get('SUPABASE_URL')}/functions/v1/track-click?${params.toString()}`
     return `href="${trackedUrl}"`
   })
 }
@@ -196,15 +200,36 @@ Deno.serve(async (req) => {
   } = await supabaseAuth.auth.getUser()
   if (authError || user?.email !== ADMIN_EMAIL) return jsonResponse({ error: 'Forbidden' }, 403)
 
-  const { issueId } = await req.json().catch(() => ({}))
+  const { issueId, test } = await req.json().catch(() => ({}))
   if (!issueId) return jsonResponse({ error: 'issueId required' }, 400)
 
   const supabase = createClient(Deno.env.get('SUPABASE_URL'), Deno.env.get('SUPABASE_SERVICE_ROLE_KEY'))
 
   const { data: issue, error: issueError } = await supabase.from('newsletter_sends').select('*').eq('id', issueId).single()
   if (issueError || !issue) return jsonResponse({ error: 'Newsletter not found' }, 404)
-  if (issue.status === 'sent') return jsonResponse({ error: 'This newsletter was already sent.' }, 400)
   if (!issue.subject?.trim()) return jsonResponse({ error: 'Give it a subject before sending.' }, 400)
+
+  // A test send always goes to the logged-in admin's own address (the same
+  // one just authenticated above) — never touches newsletter_sends' status/
+  // recipient_count, send_log, or the real subscriber list, and works even
+  // on an already-sent issue, so it doubles as a "see exactly what went out"
+  // check after the fact.
+  if (test) {
+    const trackedBodyHtml = trackLinks(issue.body_html, null)
+    const html = newsletterEmailHtml(issue.hero_image_url, issue.subject, trackedBodyHtml, `${SITE_URL}/blog`)
+    const resendRes = await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${Deno.env.get('RESEND_stellaachenbach_subscribers')}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ from: FROM_ADDRESS, to: [user.email], subject: `[TEST] ${issue.subject}`, html }),
+    })
+    if (!resendRes.ok) {
+      const body = await resendRes.json().catch(() => ({}))
+      return jsonResponse({ error: body.message || 'Test send failed.' }, 500)
+    }
+    return jsonResponse({ ok: true, test: true })
+  }
+
+  if (issue.status === 'sent') return jsonResponse({ error: 'This newsletter was already sent.' }, 400)
 
   const { data: recipients, error: recipientsError } = await supabase
     .from('subscribers')
