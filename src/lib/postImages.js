@@ -31,7 +31,12 @@ export async function uploadPostImage(slug, file) {
   const compressed = await compressToWebP(file)
   const ext = compressed.name.split('.').pop() || 'jpg'
   const path = `${slug}/${Date.now()}-${Math.random().toString(36).slice(2, 8)}.${ext}`
-  const { error } = await supabase.storage.from('post-images').upload(path, compressed, { contentType: compressed.type })
+  // Supabase Storage stamps every public object with X-Robots-Tag: none by
+  // default, which Telegram/Signal's link-preview bots treat as "don't use
+  // this image" (WhatsApp's bot ignores it) — override it at upload time.
+  const { error } = await supabase.storage
+    .from('post-images')
+    .upload(path, compressed, { contentType: compressed.type, headers: { 'x-robots-tag': 'all' } })
   if (error) throw new Error(error.message)
   const { data } = supabase.storage.from('post-images').getPublicUrl(path)
   return data.publicUrl

@@ -46,9 +46,13 @@ async function uploadPostImages(supabase, slug, images) {
   for (const { url, file } of images) {
     const bytes = await readFile(path.join(POSTS_DIR, slug, 'images', file))
     const storagePath = `${slug}/${file}`
+    // Supabase Storage stamps every public object with X-Robots-Tag: none by
+    // default, which Telegram/Signal's link-preview bots treat as "don't use
+    // this image" (WhatsApp's bot ignores it) — override it at upload time.
     const { error } = await supabase.storage.from(BUCKET).upload(storagePath, bytes, {
       upsert: true,
       contentType: file.endsWith('.png') ? 'image/png' : 'image/jpeg',
+      headers: { 'x-robots-tag': 'all' },
     })
     if (error) throw new Error(`Upload failed for ${storagePath}: ${error.message}`)
     const { data } = supabase.storage.from(BUCKET).getPublicUrl(storagePath)
