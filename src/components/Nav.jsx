@@ -119,8 +119,12 @@ function TopicDropdown({ topics, value, onChange }) {
 // the topic filter only makes sense on the index itself, not a single post.
 export function Nav() {
   const location = useLocation()
-  const isBlogIndex = location.pathname === '/blog'
-  const isBlogPost = location.pathname.startsWith('/blog/')
+  // Netlify serves /blog's static index with a trailing slash
+  // (dist/blog/index.html resolves to the URL /blog/, not /blog) — strip it
+  // before comparing so the index isn't mistaken for a post page.
+  const path = location.pathname.replace(/\/$/, '') || '/'
+  const isBlogIndex = path === '/blog'
+  const isBlogPost = path.startsWith('/blog/')
   const [searchParams, setSearchParams] = useSearchParams()
   const [topics, setTopics] = useState([])
   const [subscribeOpen, setSubscribeOpen] = useState(false)

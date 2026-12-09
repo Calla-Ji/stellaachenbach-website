@@ -9,10 +9,47 @@ import { LoadingScreen } from './LoadingScreen'
 import { ReadNowButton } from './ReadNowButton'
 import { WipeReveal } from './WipeReveal'
 
+// Debounced so every keystroke doesn't push a new history entry via the URL
+// param — matches the topic filter's use of `?q=` for a shareable/bookmarkable
+// search, without spamming back/forward history while typing.
+const SEARCH_DEBOUNCE_MS = 250
+
+function SearchBar({ value, onChange }) {
+  const [draft, setDraft] = useState(value)
+
+  useEffect(() => setDraft(value), [value])
+
+  useEffect(() => {
+    const id = setTimeout(() => {
+      if (draft !== value) onChange(draft)
+    }, SEARCH_DEBOUNCE_MS)
+    return () => clearTimeout(id)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [draft])
+
+  return (
+    <div className="mx-auto max-w-6xl px-6 pt-10 sm:px-14">
+      <div className="flex h-11 items-center gap-2.5 rounded-[4px] border border-white/25 bg-white/24 px-3.5 backdrop-blur-[8px]">
+        <svg width="15" height="15" viewBox="0 0 16 16" className="shrink-0 text-wormhole">
+          <circle cx="7" cy="7" r="5.5" stroke="currentColor" strokeWidth="1.4" fill="none" />
+          <path d="M11.5 11.5L15 15" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
+        </svg>
+        <input
+          type="search"
+          value={draft}
+          onChange={(e) => setDraft(e.target.value)}
+          placeholder="Search articles…"
+          className="h-full w-full bg-transparent text-sm text-neutron outline-none placeholder:text-wormhole/70"
+        />
+      </div>
+    </div>
+  )
+}
+
 export function BlogIndex() {
   const [posts, setPosts] = useState(null)
   const [error, setError] = useState(null)
-  const [searchParams] = useSearchParams()
+  const [searchParams, setSearchParams] = useSearchParams()
 
   useDocumentMeta({
     title: 'Blog — Stella Achenbach',
@@ -44,13 +81,26 @@ export function BlogIndex() {
   }
 
   const topicFilter = searchParams.get('topic') || ''
-  const hasActiveFilter = Boolean(topicFilter)
+  const searchQuery = searchParams.get('q') || ''
+  const hasActiveFilter = Boolean(topicFilter || searchQuery)
+
+  function setSearchQuery(value) {
+    const next = new URLSearchParams(searchParams)
+    if (value) next.set('q', value)
+    else next.delete('q')
+    setSearchParams(next, { replace: true })
+  }
 
   // The first result keeps the pinned-hero treatment even under a filter —
   // it's just "whichever result is first" instead of "most recent overall".
-  const filtered = hasActiveFilter
-    ? posts.filter((post) => splitCategoryFromTitle(post.title).category === topicFilter)
-    : posts
+  const normalizedQuery = searchQuery.trim().toLowerCase()
+  const filtered = posts.filter((post) => {
+    const { category, title } = splitCategoryFromTitle(post.title)
+    if (topicFilter && category !== topicFilter) return false
+    if (!normalizedQuery) return true
+    const haystack = `${title} ${post.excerpt || ''} ${post.subtitle || ''}`.toLowerCase()
+    return haystack.includes(normalizedQuery)
+  })
 
   const [pinned, ...rest] = filtered
 
@@ -59,8 +109,10 @@ export function BlogIndex() {
       <section>
         {pinned && <PinnedPost post={pinned} excerpt={pinned.excerpt || pinned.subtitle || ''} />}
 
+        <SearchBar value={searchQuery} onChange={setSearchQuery} />
+
         {hasActiveFilter && filtered.length === 0 && (
-          <p className="mx-auto max-w-3xl px-6 py-16 text-sm text-wormhole">No articles match that topic.</p>
+          <p className="mx-auto max-w-3xl px-6 py-16 text-sm text-wormhole">No articles match{topicFilter ? ' that topic' : ''}{searchQuery ? ` "${searchQuery}"` : ''}.</p>
         )}
 
         {/* A bounded-card grid rather than a single-column list — each story
